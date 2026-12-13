@@ -15,66 +15,34 @@
 
 ---
 
-# TFOC 繁中專案（Transformers: Fall of Cybertron 繁中化）
+## 📊 專案特色與翻譯規格
 
-## 專案結構
+| 項目 | 規格說明 |
+| :--- | :--- |
+| **完整文本漢化** | 共收錄 **7,621 條** 遊戲內可翻譯文本，涵蓋主線劇情字幕、系統介面（UI）、武器與技能說明、多人與逃亡模式（Escalation）詞條 |
+| **自訂繁體字庫** | 針對 UDK 引擎與 Scaleform 介面重製字型，內嵌 **2,153 字** 精準字集（含 2,041 個繁體漢字與全形標點），確保遊戲內零缺字、零口字 |
+| **統一術語標準** | 建立 **412 筆** 角色、陣營、武器與技能專有名詞對照表（`角色與術語對照表_定稿.tsv`），貼近台灣變形金剛社群習慣譯名 |
 
-```
-D:\DFU\TFOC_繁中專案\
-├─ 02_最終定稿文本_INT\        從 能玩的最重要兩個\Coalesced.int 解包的最終繁中定稿（30 檔，12 檔已翻）
-├─ 03_翻譯與打包工具區\
-│   ├─ tools\                  intloc.py 等翻譯／校驗工具
-│   ├─ pack_work\              字集、封裝驗證腳本、pack_tree / unpack_tree
-│   └─ loc\                    翻譯工作區（batches、t3–t6 譯文、glossary、規則、報告）
-├─ 角色與術語對照表_定稿.tsv    UTF-8 with BOM，Excel 可直接開
-├─ 字集防呆比對工具.pyw         GUI 字集比對工具
-└─ README.md
-```
+## 📖 重點譯名對照（節錄）
 
-## 資料流
+| 原文 | 繁中定稿譯名 | 原文 | 繁中定稿譯名 |
+| :--- | :--- | :--- | :--- |
+| **Optimus Prime** | 柯博文 | **Megatron** | 密卡登 |
+| **Bumblebee** | 大黃蜂 | **Starscream** | 天王星 |
+| **Shockwave** | 震盪波 | **Soundwave** | 音波 |
+| **Brawl** | 轟天雷 | **Onslaught** | 突擊 |
+| **Metroplex** | 猛大帥 | **Grimlock** | 鋼鎖 |
+| **Sideswipe** | 斯偉伯 | **Swoop** | 飛鏢 |
+| **Warpath** | 戰戟 | **Cliffjumper** | 跳崖者 |
+| **Jazz** | 爵士 | **Teletraan 1** | 顯像一號 |
 
-```
-EN原檔\Coalesced.int ──unpack_tree_v2.py──▶ 01_英文原版_INT
-能玩的最重要兩個\Coalesced.int ──unpack_tree_v2.py──▶ 02_最終定稿文本_INT
-02_最終定稿文本_INT ──gen_charset.py──▶ 03_翻譯與打包工具區\pack_work\udk_charset_utf16_singleline.txt
-01 + 02 ──tools\intloc.py scan──▶ 03_翻譯與打包工具區\loc\units.jsonl
-02 ──pack_tree.py（解包目錄 + _manifest.json）──▶ Coalesced 封包
-```
+## 🛠️ 儲存庫內含工具（供技術同好參考）
 
-## 本次收尾成果
-
-| 項目 | 結果 |
-|---|---|
-| 反解最終封包 | 30 檔全部解出，12 個定稿 .int 與封裝紀錄的大小完全一致（UIText 39,683／TransGame 181,930／Switchboard 242,306 …） |
-| `loc/t3/b016_zh.jsonl` | 以 EN 原版逐條比對重建 **54 筆**（原紀錄 48 筆；多出的 6 筆是同一英文原文的重複條目，收錄後不影響套用） |
-| `角色與術語對照表_定稿.tsv` | **412 筆**（角色 44、陣營 10、武器 31、技能 11、地點 23、UI術語 121、品牌 14、章節 13、模式 13、裝備 12、自動比對專名 120） |
-| `udk_charset_utf16_singleline.txt` | **2,153 字**（漢字 2,041／全形標點 14／特殊符號 3／ASCII 95，UTF-16 LE + BOM 單行） |
-| `intloc.py scan` | 7,621 條可翻譯單位、6,198 條唯一原文、2,160 次重複出現 |
-
-## 術語表重點校正（以定稿文本為準）
-
-| 原文 | 舊詞表 | 定稿 |
-|---|---|---|
-| Shockwave | 震波 | 震盪波 |
-| Brawl | 吵鬧 | 轟天雷 |
-| Metroplex | 大都會 | 猛大帥 |
-| Sideswipe | 側擊 | 斯偉伯 |
-| Swoop | 飛撲 | 飛鏢 |
-| Warpath | 戰徑 | 戰戟 |
-| Cliffjumper | 崖跳 | 跳崖者 |
-| Onslaught | 猛攻 | 突擊 |
-| Teletraan 1 | 電腦一號 | 顯像一號 |
-
-## 路徑變更說明
-
-`tools\intloc.py` 已改為自動推算專案根目錄：
-- 來源（英文）＝`01_英文原版_INT\%ROOTDIR%TransGame\Localization\INT`
-- 輸出（繁中）＝`02_最終定稿文本_INT\%ROOTDIR%TransGame\Localization\INT`
-- 工作區（loc）＝`03_翻譯與打包工具區\loc`
-
-`pack_work\gen_charset.py`、`scan_charset.py`、`verify_final.py`、`tools\_repair.py`、`tools\_fix_terms.py` 與 `字集防呆比對工具.pyw` 的寫死路徑也都同步更新，搬移後可直接執行。
-
-另修正兩處原有缺陷：`intloc.py` 缺少 `import datetime`；`read_lines` 無法讀取 LF 換行、含 ANSI 位元組（如 `®` 的 0xAE）的英文原檔。
+本專案同時公開漢化過程中使用的 Python 文本處理與防呆驗證工具：
+- `02_最終定稿文本_INT\`：解包後的 12 份繁體中文定稿 `.int` 本地化文本檔。
+- `03_翻譯與打包工具區\tools\intloc.py`：`.int` 文本解包、封裝與長度／格式自動校驗腳本。
+- `03_翻譯與打包工具區\pack_work\`：UDK 點陣字集抽取（`gen_charset.py`）、缺字掃描（`scan_charset.py`）與封包驗證工具。
+- `字集防呆比對工具.pyw`：Tkinter 圖形介面缺字比對小工具，可直接檢查修改後的文本是否超出字集範圍。
 
 ## 🏆 聯合製作名單
 
