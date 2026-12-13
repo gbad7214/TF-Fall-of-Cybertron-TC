@@ -1,20 +1,31 @@
+# 《變形金剛：賽博坦殞落》PC 版繁體中文補丁
+**Transformers: Fall of Cybertron — Traditional Chinese Localization Patch**
+
+## 📥 玩家下載與安裝方式
+
+1. **下載補丁**：點擊本頁面右側欄位的 **[Releases](https://github.com/gbad7214/TF-Fall-of-Cybertron-TC/releases)**，下載最新版本的 `TFOC_TC_Patch_v1.0.zip` 並解壓縮。
+2. **覆蓋檔案**（覆蓋前請先備份原版同名檔案）：
+   - 將 **`Startup_int.xxx`** 放入：`<遊戲根目錄>\TransGame\CookedPC\`
+   - 將 **`Coalesced.int`** 放入：`<遊戲根目錄>\TransGame\Localization\Cooked\PC\`
+
+> **什麼是遊戲根目錄？** 打開後直接看得到 `TransGame` 資料夾的那一層（例如 `...\Transformers Fall of Cybertron\`）。若遊戲內找不到上述資料夾結構，請先確認遊戲版本是否正確。
+
+## ⚠️ 免責聲明
+本補丁僅包含繁體中文翻譯文本與重製字型檔，**不包含任何遊戲本體與官方原始程式**，請自行準備原版遊戲。本專案僅供語言學習與技術交流，遊戲版權歸原開發商與發行商所有。
+
+---
+
 # TFOC 繁中專案（Transformers: Fall of Cybertron 繁中化）
 
 ## 專案結構
 
 ```
 D:\DFU\TFOC_繁中專案\
-├─ 01_英文原版_INT\            從 EN原檔\Coalesced.int 解包的英文原版（30 檔，含 12 個定稿對應檔）
 ├─ 02_最終定稿文本_INT\        從 能玩的最重要兩個\Coalesced.int 解包的最終繁中定稿（30 檔，12 檔已翻）
 ├─ 03_翻譯與打包工具區\
 │   ├─ tools\                  intloc.py 等翻譯／校驗工具
 │   ├─ pack_work\              字集、封裝驗證腳本、pack_tree / unpack_tree
 │   └─ loc\                    翻譯工作區（batches、t3–t6 譯文、glossary、規則、報告）
-├─ 04_紀錄救援原始檔\
-│   ├─ _raw\                   從對話紀錄抽出的原始指令與 edit 內容
-│   └─ _salvage\               原始 session transcript（zstd 解壓後）與處理腳本
-├─ 能玩的最重要兩個\            可直接覆蓋進遊戲的 Coalesced.int 與 Startup_int.xxx（原封不動）
-├─ EN原檔\                     英文原始封包 Coalesced.int（你提供的來源）
 ├─ 角色與術語對照表_定稿.tsv    UTF-8 with BOM，Excel 可直接開
 ├─ 字集防呆比對工具.pyw         GUI 字集比對工具
 └─ README.md
@@ -65,9 +76,12 @@ EN原檔\Coalesced.int ──unpack_tree_v2.py──▶ 01_英文原版_INT
 
 另修正兩處原有缺陷：`intloc.py` 缺少 `import datetime`；`read_lines` 無法讀取 LF 換行、含 ANSI 位元組（如 `®` 的 0xAE）的英文原檔。
 
-## 為什麼會有 04_紀錄救援原始檔
+## 🏆 聯合製作名單
 
-2026-12-13 17:27，DeepSeek Harness 自動更新時要把整個 `D:\DeepSeekHarness` 改名備份失敗
-（installer log 連續 10 次 `Windows error: 5 存取被拒`），17:30 改為直接覆蓋安裝目錄，
-放在 `D:\DeepSeekHarness\work` 的工作內容被刪除。這裡的 `loc`、`tools`、`pack_work`
-是從 DSH session 對話紀錄反推還原的版本；`_raw`、`_salvage` 保存了當時的原始材料。
+| 成員 | 擔當職務 |
+| :--- | :--- |
+| **我** | 專案總監、使喚 AI、檔案沒放好搞炸了 |
+| **Claude** | 拆解封包邏輯、寫程式勞工、腳本重構 |
+| **ChatGPT** | 語氣潤飾、術語校對、名詞查詢 |
+| **Gemini** | 動嘴 QA 監工、寫咒語使喚大肥魚、抓翻譯蟲 |
+| **DeepSeek Harness（大肥魚）** | 頭號翻譯苦力、全檔安檢、搶救炸開的檔案 |
