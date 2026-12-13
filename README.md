@@ -12,9 +12,11 @@
    - 將 **`Startup_int.xxx`** 放入：`<遊戲根目錄>\TransGame\CookedPC\`
    - 將 **`Coalesced.int`** 放入：`<遊戲根目錄>\TransGame\Localization\Cooked\PC\`
 
+> [!NOTE]
 > **什麼是遊戲根目錄？** 打開後直接看得到 `TransGame` 資料夾的那一層（例如 `...\Transformers Fall of Cybertron\`）。若遊戲內找不到上述資料夾結構，請先確認遊戲版本是否正確。
->
-> **目前已知狀況**：關卡讀取畫面（Loading Screen）使用的是獨立內嵌的 Scaleform 向量字型（`LoadScreen_GFX`），目前尚未替換為繁中字形，因此讀取畫面的關卡名與載入提示暫時保留英文原文，避免顯示成方塊字。
+
+> [!WARNING]
+> **目前已知狀況（待後續更新補齊）**：關卡讀取畫面（Loading Screen）使用的是獨立內嵌的 Scaleform 向量字型（`LoadScreen_GFX`），目前尚未替換為繁中字形，因此讀取畫面的關卡名與提示暫時保留英文原文，避免顯示成方塊字。
 
 ## ⚠️ 免責聲明
 本補丁僅包含繁體中文翻譯文本與重製字型檔，**不包含任何遊戲本體與官方原始程式**，請自行準備原版遊戲。本專案僅供語言學習與技術交流，遊戲版權歸原開發商與發行商所有。
