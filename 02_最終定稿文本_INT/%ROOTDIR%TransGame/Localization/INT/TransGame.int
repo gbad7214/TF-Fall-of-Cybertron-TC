@@ -1,0 +1,3706 @@
+[GameSettingsShared]
+MapSelection=地圖選擇
+HostChoice=房主選擇
+MapVoting=地圖投票
+TimeLimit=時間限制
+10mins=10 分鐘
+15mins=15 分鐘
+20mins=20 分鐘
+TeamBalance=隊伍平衡
+Manual=手動
+Autobalance=自動平衡
+[TnGameReplicationInfoLobby]
+WaitingForPlayersStatus=正在尋找另外 `p 名玩家
+WaitingForOnePlayerStatus=正在尋找另外 `p 名玩家
+WaitingForCharacterChoiceStatus=等待所有玩家選擇角色
+WaitingForHostToStartStatus=等待房主開始遊戲
+WaitingForBalancedTeamsStatus=等待隊伍平衡
+WaitingForHostToReturnStatus=等待玩家返回
+[TnCheckpointManager]
+PS3GameName=變形金剛：賽博坦殞落
+CheckpointFileDescriptions[0]=(CheckpointSubtitle="檢查點", CheckpointDetail="")
+[TnPlayerFileHandler]
+FileDescriptions[0]=(GameName="變形金剛：賽博坦殞落", Subtitle="自訂角色", Detail="")
+[TnOnlineActionScriptBinding]
+GameInviteTitle=變形金剛：賽博坦殞落
+GameInviteMessage=加入我的遊戲。
+PoorBandwidthMessage=為獲得最佳遊戲體驗，請務必確保本場對戰由具備高上行頻寬的網路連線主持。
+[TnFreeForAllGame TnDataProvider_GameModeInfo]
+FriendlyName=死鬥
+[TnTeamGame TnDataProvider_GameModeInfo]
+FriendlyName=團隊死鬥
+[TnKOTHGame TnDataProvider_GameModeInfo]
+FriendlyName=權力爭奪
+[TnCTFGame TnDataProvider_GameModeInfo]
+FriendlyName=搶旗
+[TnHHGame TnDataProvider_GameModeInfo]
+FriendlyName=獵頭
+[TnDOMGame TnDataProvider_GameModeInfo]
+FriendlyName=征服
+[TnSVGame TnDataProvider_GameModeInfo]
+FriendlyName=升級戰
+[DeathmatchPlaylistData TnDataProvider_OnlinePlaylist]
+DisplayName=死鬥
+[CivilWarPlaylistData TnDataProvider_OnlinePlaylist]
+DisplayName=團隊死鬥
+[PowerStrugglePlaylistData TnDataProvider_OnlinePlaylist]
+DisplayName=權力爭奪
+[CaptureTheFlagPlaylistData TnDataProvider_OnlinePlaylist]
+DisplayName=搶旗
+[HeadHunterPlaylistData TnDataProvider_OnlinePlaylist]
+DisplayName=獵頭
+[ConquestPlaylistData TnDataProvider_OnlinePlaylist]
+DisplayName=征服
+[SurvivalPlaylistData TnDataProvider_OnlinePlaylist]
+DisplayName=升級戰
+[CoopPlaylist TnDataProvider_OnlinePlaylist]
+DisplayName=合作
+[CompetitiveCoopPlaylist TnDataProvider_OnlinePlaylist]
+DisplayName=競爭合作
+[TnCoop TnDataprovider_GameModeInfo]
+FriendlyName=合作
+[TnCCP TnDataprovider_GameModeInfo]
+FriendlyName=競爭合作
+[TnOnlineGameSettingsBase]
+EngageText[0]=主要彈藥補給會同時補充你的主要武器與載具武器彈藥。
+EngageText[1]=靈活交替運用機器人型態與載具型態，能大幅提升你的生存機率。
+EngageText[2]=善用機器人技能來強化戰鬥能力，或逃離激烈的戰局。
+EngageText[3]=瞄準武器時切換鏡頭左右側，就能從掩體後方射擊。
+EngageText[4]=賽博坦重型武器以獨特而驚人的火力聞名。
+EngageText[5]=在空中衝刺可延長跳躍距離，或閃避來襲火力。
+EngageText[6]=在載具型態下使用跳躍，可避開障礙物，或趁加速衝上斜坡時爭取更多滯空時間。
+EngageText[7]=使用精準瞄準可拉近並放大敵人，同時降低武器的散射與後座力。
+EngageText[8]=戰鬥中不小心變形？到設定選單調整你的控制方式。
+EngageText[9]=受到傷害時，畫面上會出現指示器，顯示攻擊來襲的方向。
+EngageText[10]=能量晶護盾耗盡時，先找掩護，等它重新生成。
+EngageText[11]=停止受到傷害後，能量晶護盾會自動重新生成，但生命值不會。請尋找能量晶方塊來恢復生命值。
+EngageText[12]=由於功能高度專精，主要武器與重型武器各有獨立的彈藥補給。
+EngageText[13]=機器人技能使用後需要冷卻。畫面上的技能圖示會在可再次使用時提醒你。
+EngageText[14]=每次交火後，記得重新裝填機器人與載具武器，為下一場戰鬥做好準備。
+EngageText[15]=使用衝刺迅速進入掩護，或脫離險境。
+EngageText[16]=`q我唯一欣賞博派的地方，就是他們的熔點。`q 雷射鷹
+EngageText[17]=`q好槍法勝過好心意。`q 戰戟
+EngageText[18]=在顯像一號商店為武器、升級與 T.E.C.H. 裝備評分，讓你的意見在變形金剛社群中被聽見。
+EngageText[19]=部分武器具備次要射擊模式，可讓你先蓄力，或讓彈藥在半空中引爆。
+EngageText[20]=`q先看清楚，才敢縱身一躍。`q 空襲
+EngageText[21]=判官是最嫻熟的狂派駕駛，靠著撞穿博派路障贏得這個名號。
+EngageText[22]=`q我毀滅博派是出於自願，不是聽命行事。`q 爆炸
+EngageText[23]=轟天雷是脾氣一觸即發的狂派，在戰場上是個凶猛的對手。
+EngageText[24]=`q征服之路是用博派殘骸鋪成的。`q 混天豹
+EngageText[25]=飛鏢是恐龍金剛，經常擔任恐龍金剛與博派之間的聯絡人。他也是個轟炸專家。
+EngageText[26]=反衝是專精諜報的昆蟲金剛。
+EngageText[27]=`q低等生物不過是我意志的玩物。`q 密卡登
+EngageText[28]=`q先發制人，快、狠、準。`q 跳崖者
+EngageText[29]=`q我就是自主進化的完美結晶！`q 密卡登
+EngageText[30]=`q油快見底了……但運氣還沒用完！`q 大黃蜂
+EngageText[31]=`q博派，變形，出發！`q 柯博文
+EngageText[32]=`q別擔心，密卡登。賽博坦會保持你離開時的模樣。`q 震盪波
+EngageText[33]=`q機器恐龍也許能派上用場。`q 柯博文
+EngageText[34]=`q我才是未來的領袖！`q 天王星
+EngageText[35]=`q搞垮博派就是我的人生！`q 天王星
+EngageText[36]=`q先想清楚，再行動。`q 震盪波
+EngageText[37]=`q做生意，別打仗。`q 詐騙
+EngageText[38]=`q我是旋風，有種就來駕駛我！`q 旋風
+EngageText[39]=`q最不起眼的，往往最危險。`q 大黃蜂
+EngageText[40]=`q萬物皆為炮灰。`q 密卡登
+EngageText[41]=`q為了自由，任何犧牲都值得。`q 柯博文
+EngageText[42]=`q鋼鎖來拯救宇宙。`q 鋼鎖
+EngageText[43]=`q鋼鎖不是傻瓜，鋼鎖是國王！`q 鋼鎖
+EngageText[44]=`q要嘛做得有型，要嘛就別做。`q 爵士
+EngageText[45]=`q你的推論完全不合邏輯。`q 震盪波
+EngageText[46]=`q自由是所有有知覺生命應有的權利。`q 柯博文
+EngageText[47]=大黃蜂是體型最小、卻最堅韌也最受敬重的博派之一。他同時也是博派的頭號間諜與偵察兵。
+EngageText[48]=爵士臨機應變、適應各種戰況的能力，使他成為最偉大的博派戰士之一。
+EngageText[49]=音波不僅是最忠誠可靠的戰將之一，也是狂派的通訊官。
+EngageText[50]=震盪波是冷酷精算的狂派科學家，視情感為弱點。
+EngageText[51]=「毀滅一切之拳」是超強的近戰攻擊，但因 `q毀滅一切`q 功能有瑕疵，至今仍在測試中。
+EngageText[52]=詐騙的人格元件天生內建貪婪。他以能用頂級價格賣出劣質備料而自豪。
+EngageText[53]=儘管屢戰屢敗，天王星仍相信自己命中注定要成為狂派領袖。
+EngageText[54]=旋風是戰鬥金剛，也是狂派的審問官。只要他在場，博派就沒有守得住的秘密。
+EngageText[55]=鋼鎖有許多深藏不露的才華。他最了不起的，或許是能把領結戴得有模有樣。
+EngageText[56]=`q看看密卡登。我要把他臉上那抹笑給轟掉。`q 跳崖者
+EngageText[57]=`q征服，是用敵人的灰燼堆砌而成的。`q 天王星
+[TnOnlineGameSettingsCPSolo]
+FriendlyName=戰役
+Description=戰役
+RulesFormat=戰役
+LocalizedSettingsMappings[1]=(ColumnHeaderText="$TransGame.GameSettingsShared.MapSelection", ValueMappings=((Name="$TransGame.GameSettingsShared.HostChoice")))
+EngageText[0]=擊敗的敵人會掉落能量晶碎片，可在顯像一號商店用來升級武器與購買 T.E.C.H. 裝備。
+EngageText[1]=散落在賽博坦各地的資料掃描藍圖，可在顯像一號商店解鎖新武器與裝備。
+EngageText[2]=使用衝刺迅速進入掩護，或與近戰銜接，施展兇猛的衝刺攻擊。
+EngageText[3]=多數載具武器傷害中等，但彈藥無限。
+EngageText[4]=善用機器人技能來強化戰鬥能力，或逃離激烈的戰局。
+EngageText[5]=瞄準武器時切換鏡頭左右側，就能從掩體後方射擊。
+EngageText[6]=賽博坦重型武器以獨特而驚人的火力聞名。
+EngageText[7]=在空中衝刺可延長跳躍距離，或閃避來襲火力。
+EngageText[8]=載具氮氣技能可瞬間提升速度。
+EngageText[9]=在載具型態下使用跳躍，可避開障礙物，或趁加速衝上斜坡時爭取更多滯空時間。
+EngageText[10]=T.E.C.H. 裝備只能在機器人型態下啟動，可提供額外火力、防禦與戰場感知能力。
+EngageText[11]=戰鬥中不小心變形？到設定選單調整你的控制方式。
+EngageText[12]=探索你周遭的世界。賽博坦藏有許多不為人知的秘密。
+EngageText[13]=特殊擊殺，例如潛行制伏與爆頭，可獲得額外能量晶碎片。
+EngageText[14]=在機器人型態下，你可攜帶一把主要武器與一把重型武器，以及一個突擊 T.E.C.H. 與一個輔助 T.E.C.H.。
+EngageText[15]=能量晶護盾耗盡時，先找掩護，等它重新生成。
+EngageText[16]=收集到的能量晶碎片由所有角色共用，貫穿整個戰役。
+EngageText[17]=所有武器升級與技能強化都是永久的，並會持續保留到整個戰役結束。
+EngageText[18]=主要武器的基本升級全部購買後，就能選用特殊升級。
+EngageText[19]=在顯像一號商店為武器、升級與 T.E.C.H. 裝備評分，讓你的意見在變形金剛社群中被聽見。
+EngageText[20]=停止受到傷害後，能量晶護盾會自動重新生成，但生命值不會。請尋找能量晶方塊來恢復生命值。
+EngageText[21]=軍械補給箱是來歷不明的分子組裝器。你可以用能量晶碎片解鎖，取得裡面的物品。
+EngageText[22]=在戰機型態下，按住技能鍵的同時將移動搖桿向左或向右推，即可進行桶滾。
+EngageText[23]=顯像一號能辨識個別人士，但因為資料迴圈切換器有瑕疵，無法判定機器人的陣營。
+EngageText[24]=機器人技能使用後需要冷卻。畫面上的技能圖示會在可再次使用時提醒你。
+EngageText[25]=敵人投擲手榴彈時，畫面上會出現指示器。強烈建議你往反方向跑。
+EngageText[26]=每次交火後，記得重新裝填機器人與載具武器，為下一場戰鬥做好準備。
+EngageText[27]=由於功能高度專精，主要武器與重型武器各有獨立的彈藥補給。
+EngageText[28]=T.E.C.H. 裝備只能使用一次，用完後必須到顯像一號商店重新購買。
+EngageText[29]=`q征服，是用敵人的灰燼堆砌而成的。`q 天王星
+EngageText[30]=快到附近的顯像一號商店，升級你的總生命值、載具裝甲、移動速度等能力！垃圾星不適用本優惠。
+EngageText[31]=使用精準瞄準可拉近並放大敵人，同時降低武器的散射與後座力。
+EngageText[32]=詐騙的人格元件天生內建貪婪。他以能用頂級價格賣出劣質備料而自豪。
+EngageText[33]=儘管屢戰屢敗，天王星仍相信自己命中注定要成為狂派領袖。
+EngageText[34]=旋風是戰鬥金剛，也是狂派的審問官。只要他在場，博派就沒有守得住的秘密。
+EngageText[35]=鋼鎖有許多深藏不露的才華。他最了不起的，或許是能把領結戴得有模有樣。
+EngageText[36]=`q看看密卡登。我要把他臉上那抹笑給轟掉。`q 跳崖者
+EngageText[37]=如果你碰上一隻拿著霰彈槍、又壯又暴躁的機器人，千萬別讓牠靠近。從遠處攻擊。
+EngageText[38]=`q要嘛做得有型，要嘛就別做。`q 爵士
+EngageText[39]=`q你的推論完全不合邏輯。`q 震盪波
+EngageText[40]=`q自由是所有有知覺生命應有的權利。`q 柯博文
+EngageText[41]=大黃蜂是體型最小、卻最堅韌也最受敬重的博派之一。他同時也是博派的頭號間諜與偵察兵。
+EngageText[42]=爵士臨機應變、適應各種戰況的能力，使他成為最偉大的博派戰士之一。
+EngageText[43]=音波不僅是最忠誠可靠的戰將之一，也是狂派的通訊官。
+EngageText[44]=震盪波是冷酷精算的狂派科學家，視情感為弱點。
+EngageText[45]=「毀滅一切之拳」是超強的近戰攻擊，但因 `q毀滅一切`q 功能有瑕疵，至今仍在測試中。
+EngageText[46]=跳崖者是無所畏懼的博派，總以第一個衝進戰場來彌補自己嬌小的體型。
+EngageText[47]=完成關卡時，未使用的 T.E.C.H. 裝備會退還能量晶碎片，因為 T.E.C.H. 無法沿用到下一個關卡。
+EngageText[48]=`q鋼鎖來拯救宇宙。`q 鋼鎖
+EngageText[49]=`q鋼鎖不是傻瓜，鋼鎖是國王！`q 鋼鎖
+EngageText[50]=守護者在附近時請謹慎。牠們的掃描光束可以癱瘓你的技能。
+EngageText[51]=`q最不起眼的，往往最危險。`q 大黃蜂
+EngageText[52]=`q萬物皆為炮灰。`q 密卡登
+EngageText[53]=`q為了自由，任何犧牲都值得。`q 柯博文
+EngageText[54]=別忘了到顯像一號商店升級武器，提升操控性與威力。
+EngageText[55]=`q我就是自主進化的完美結晶！`q 密卡登
+EngageText[56]=`q油快見底了……但運氣還沒用完！`q 大黃蜂
+EngageText[57]=`q博派，變形，出發！`q 柯博文
+EngageText[58]=`q別擔心，密卡登。賽博坦會保持你離開時的模樣。`q 震盪波
+EngageText[59]=`q機器恐龍也許能派上用場。`q 柯博文
+EngageText[60]=`q我才是未來的領袖！`q 天王星
+EngageText[61]=`q搞垮博派就是我的人生！`q 天王星
+EngageText[62]=`q先想清楚，再行動。`q 震盪波
+EngageText[63]=`q做生意，別打仗。`q 詐騙
+EngageText[64]=`q我是旋風，有種就來駕駛我！`q 旋風
+EngageText[65]=顯像一號商店顯示的武器數值，能幫你挑選適合下一場戰鬥的武器。
+EngageText[66]=靈活交替運用機器人型態與載具型態，能大幅提升你的生存機率。
+EngageText[67]=受到傷害時，畫面上會出現指示器，顯示攻擊來襲的方向。
+EngageText[68]=`q低等生物不過是我意志的玩物。`q 密卡登
+EngageText[69]=`q先發制人，快、狠、準。`q 跳崖者
+EngageText[70]=`q贏家之中，容不下弱者。`q 鋼鎖
+EngageText[71]=主要彈藥補給會同時補充你的主要武器與載具武器彈藥。
+EngageText[72]=敵方狙擊手開火前會試著用光束鎖定你。保持移動，並利用他們的光束追蹤位置。
+EngageText[73]=守護者若用掃描器發現你，就會變形成戰鬥型態，防禦力大幅提升，更難擊敗。
+EngageText[74]=敵方士兵經常利用掩護。繞到側翼，或發射爆炸性武器把他們逼出來。
+EngageText[75]=狙擊手不在設法轟穿你的時候，會飛往下一個射擊位置。他們在飛行途中最脆弱。
+EngageText[76]=善用跳躍者的衝鋒攻擊。當他們朝你衝來時，迅速閃避，再從背後射擊。
+EngageText[77]=泰坦會用護盾無人機讓自己刀槍不入。摧毀無人機就能打破泰坦屏障。
+EngageText[78]=若被黏性熱能手榴彈纏上，在爆炸前變形把它弄掉。
+EngageText[79]=敵方戰機會切換成機器人型態施展震波攻擊，暫時干擾你的技能。
+EngageText[80]=生命值低時切換成載具型態。載具因為有晶鎂裝甲防護，受到的傷害比機器人型態少。
+EngageText[81]=到顯像一號商店購買 T.E.C.H. 裝備，在戰鬥中助你一臂之力。
+EngageText[82]=如果在戰場上遇到困難，就買些 T.E.C.H. 裝備。你的攻擊與防禦能力將立刻提升。
+EngageText[83]=賭一把，解鎖軍械補給箱。說不定能拿到你從未見過的強力武器。
+EngageText[84]=部分武器具備次要射擊模式，可讓你先蓄力，或讓彈藥在半空中引爆。
+EngageText[85]=`q先看清楚，才敢縱身一躍。`q 空襲
+EngageText[86]=判官是最嫻熟的狂派駕駛，靠著撞穿博派路障贏得這個名號。
+EngageText[87]=`q我毀滅博派是出於自願，不是聽命行事。`q 爆炸
+EngageText[88]=轟天雷是脾氣一觸即發的狂派，在戰場上是個凶猛的對手。
+EngageText[89]=`q征服之路是用博派殘骸鋪成的。`q 混天豹
+EngageText[90]=飛鏢是恐龍金剛，經常擔任恐龍金剛與博派之間的聯絡人。他也是個轟炸專家。
+EngageText[91]=反衝是專精諜報的昆蟲金剛。
+EngageText[92]=`q我唯一欣賞博派的地方，就是他們的熔點。`q 雷射鷹
+EngageText[93]=`q好槍法勝過好心意。`q 戰戟
+EngageText[94]=顯像一號商店預設會解鎖部分武器與 T.E.C.H. 裝備。
+[TnOnlineGameSettingsDM]
+FriendlyName=死鬥
+Description=自由混戰的死鬥模式。
+RulesFormat=擊殺 `p 名敵人即可獲勝。
+LocalizedSettingsMappings[1]=(ColumnHeaderText="$TransGame.GameSettingsShared.MapSelection", ValueMappings=((Name="$TransGame.GameSettingsShared.MapVoting"),(Name="$TransGame.GameSettingsShared.HostChoice")))
+LocalizedSettingsMappings[2]=(ColumnHeaderText="$TransGame.GameSettingsShared.TimeLimit", ValueMappings=((Name="$TransGame.GameSettingsShared.10mins"),(Name="$TransGame.GameSettingsShared.15mins"),(Name="$TransGame.GameSettingsShared.20mins")))
+EngageText[0]=身上有黃色光環的玩家，是被腐蝕黏液加農砲等武器緩速了。好好利用這點。
+EngageText[1]=善用機器人技能來強化戰鬥能力，或逃離激烈的戰局。
+EngageText[2]=瞄準武器時切換鏡頭左右側，就能從掩體後方射擊。
+EngageText[3]=滲透者比其他職業跳得更高、跑得更快。
+EngageText[4]=在空中衝刺可延長跳躍距離，或閃避來襲火力。
+EngageText[5]=在載具型態下使用跳躍，可避開障礙物，或趁加速衝上斜坡時爭取更多滯空時間。
+EngageText[6]=戰鬥中不小心變形？到設定選單調整你的控制方式。
+EngageText[7]=泰坦的生命值比其他職業都高，這表示他們能一邊挨打、一邊繼續向前衝鋒。
+EngageText[8]=用毀滅者威力驚人的爆裂武器轟擊敵人附近的地面，以破片殲滅他們。
+EngageText[9]=科學家靠著便利的戰機型態，能比任何職業更快穿梭地圖。
+EngageText[10]=儘管怒火沖天，連鋼鎖都覺得輸了就中離是弱者的行為。學學鋼鎖！永不放棄，絕不投降！
+EngageText[11]=能量晶護盾耗盡時，先找掩護，等它重新生成。
+EngageText[12]=鎖定飛彈只能追蹤載具。變形就能解除飛彈鎖定！
+EngageText[13]=停止受到傷害後，能量晶護盾會自動重新生成，但生命值不會。請尋找能量晶方塊來恢復生命值。
+EngageText[14]=每次交火後，記得重新裝填機器人與載具武器，為下一場戰鬥做好準備。
+EngageText[15]=靈活交替運用機器人型態與載具型態，能大幅提升你的生存機率。
+EngageText[16]=機器人技能使用後需要冷卻。畫面上的技能圖示會在可再次使用時提醒你。
+EngageText[17]=儘管怒火沖天，連鋼鎖都覺得輸了就中離是弱者的行為。學學鋼鎖！永不放棄，絕不投降！
+PropertyMappings[2]=(ColumnHeaderText="勝利分數")
+[TnOnlineGameSettingsTDM]
+FriendlyName=團隊死鬥
+Description=殲滅敵方隊伍。
+RulesFormat=擊殺 `p 名敵隊成員即可獲勝。
+LocalizedSettingsMappings[1]=(ColumnHeaderText="$TransGame.GameSettingsShared.TeamBalance", ValueMappings=((Name="$TransGame.GameSettingsShared.Manual"),(Name="$TransGame.GameSettingsShared.Autobalance")))
+LocalizedSettingsMappings[2]=(ColumnHeaderText="$TransGame.GameSettingsShared.MapSelection", ValueMappings=((Name="$TransGame.GameSettingsShared.MapVoting"),(Name="$TransGame.GameSettingsShared.HostChoice")))
+LocalizedSettingsMappings[3]=(ColumnHeaderText="$TransGame.GameSettingsShared.TimeLimit", ValueMappings=((Name="$TransGame.GameSettingsShared.10mins"),(Name="$TransGame.GameSettingsShared.15mins"),(Name="$TransGame.GameSettingsShared.20mins")))
+EngageText[0]=身上有黃色光環的玩家，是被腐蝕黏液加農砲等武器緩速了。好好利用這點。
+EngageText[1]=善用機器人技能來強化戰鬥能力，或逃離激烈的戰局。
+EngageText[2]=瞄準武器時切換鏡頭左右側，就能從掩體後方射擊。
+EngageText[3]=滲透者比其他職業跳得更高、跑得更快。
+EngageText[4]=在空中衝刺可延長跳躍距離，或閃避來襲火力。
+EngageText[5]=在載具型態下使用跳躍，可避開障礙物，或趁加速衝上斜坡時爭取更多滯空時間。
+EngageText[6]=戰鬥中不小心變形？到設定選單調整你的控制方式。
+EngageText[7]=泰坦的生命值比其他職業都高，這表示他們能一邊挨打、一邊繼續向前衝鋒。
+EngageText[8]=用毀滅者威力驚人的爆裂武器轟擊敵人附近的地面，以破片殲滅他們。
+EngageText[9]=科學家靠著便利的戰機型態，能比任何職業更快穿梭地圖。
+EngageText[10]=完成遊戲模式目標，比分數板上的擊殺數更能為你賺取分數。
+EngageText[11]=槍法不好？試著用科學家的治療技能幫隊友補血。
+EngageText[12]=儘管怒火沖天，連鋼鎖都覺得輸了就中離是弱者的行為。學學鋼鎖！永不放棄，絕不投降！
+EngageText[13]=治療隊友能扭轉大規模團戰的局勢。
+EngageText[14]=能量晶護盾耗盡時，先找掩護，等它重新生成。
+EngageText[15]=鎖定飛彈只能追蹤載具。變形就能解除飛彈鎖定！
+EngageText[16]=停止受到傷害後，能量晶護盾會自動重新生成，但生命值不會。請尋找能量晶方塊來恢復生命值。
+EngageText[17]=每次交火後，記得重新裝填機器人與載具武器，為下一場戰鬥做好準備。
+EngageText[18]=使用精準瞄準可拉近並放大敵人，同時降低武器的散射與後座力。
+EngageText[19]=靈活交替運用機器人型態與載具型態，能大幅提升你的生存機率。
+EngageText[20]=機器人技能使用後需要冷卻。畫面上的技能圖示會在可再次使用時提醒你。
+EngageText[21]=生命值和彈藥不足時，避免交戰！活著和擊殺一樣重要。
+EngageText[22]=隊友被摧毀時，他們陣亡的位置會標記在你的 HUD 上。別人失敗的地方，請小心通過。
+EngageText[23]=優先集中火力對付敵方治療者。除非你的人數壓倒性多，否則打不過他們的治療量。
+EngageText[24]=讓敵人減速，能讓他們更容易成為你與隊友的目標。
+EngageText[25]=人數劣勢時趕快脫離，與隊友重新集結。
+EngageText[26]=試著快速在地圖上移動，出其不意地偷襲沒防備的敵人。
+EngageText[27]=治療隊友能扭轉大規模團戰的局勢。
+PropertyMappings[2]=(ColumnHeaderText="勝利分數")
+[TnOnlineGameSettingsDOM]
+FriendlyName=征服
+Description=控制多個能量節點。
+RulesFormat=控制多個節點並累積 `p 分即可獲勝。
+LocalizedSettingsMappings[1]=(ColumnHeaderText="$TransGame.GameSettingsShared.TeamBalance", ValueMappings=((Name="$TransGame.GameSettingsShared.Manual"),(Name="$TransGame.GameSettingsShared.Autobalance")))
+LocalizedSettingsMappings[2]=(ColumnHeaderText="$TransGame.GameSettingsShared.MapSelection", ValueMappings=((Name="$TransGame.GameSettingsShared.MapVoting"),(Name="$TransGame.GameSettingsShared.HostChoice")))
+LocalizedSettingsMappings[3]=(ColumnHeaderText="$TransGame.GameSettingsShared.TimeLimit", ValueMappings=((Name="$TransGame.GameSettingsShared.10mins"),(Name="$TransGame.GameSettingsShared.15mins"),(Name="$TransGame.GameSettingsShared.20mins")))
+EngageText[0]=身上有黃色光環的玩家，是被腐蝕黏液加農砲等武器緩速了。好好利用這點。
+EngageText[1]=善用機器人技能來強化戰鬥能力，或逃離激烈的戰局。
+EngageText[2]=瞄準武器時切換鏡頭左右側，就能從掩體後方射擊。
+EngageText[3]=滲透者比其他職業跳得更高、跑得更快。
+EngageText[4]=在空中衝刺可延長跳躍距離，或閃避來襲火力。
+EngageText[5]=在載具型態下使用跳躍，可避開障礙物，或趁加速衝上斜坡時爭取更多滯空時間。
+EngageText[6]=戰鬥中不小心變形？到設定選單調整你的控制方式。
+EngageText[7]=泰坦的生命值比其他職業都高，這表示他們能一邊挨打、一邊繼續向前衝鋒。
+EngageText[8]=用毀滅者威力驚人的爆裂武器轟擊敵人附近的地面，以破片殲滅他們。
+EngageText[9]=科學家靠著便利的戰機型態，能比任何職業更快穿梭地圖。
+EngageText[10]=完成遊戲模式目標，比分數板上的擊殺數更能為你賺取分數。
+EngageText[11]=槍法不好？試著用科學家的治療技能幫隊友補血。
+EngageText[12]=儘管怒火沖天，連鋼鎖都覺得輸了就中離是弱者的行為。學學鋼鎖！永不放棄，絕不投降！
+EngageText[13]=利用載具型態快速在目標之間移動，並回應敵方的佔領行動。
+EngageText[14]=能量晶護盾耗盡時，先找掩護，等它重新生成。
+EngageText[15]=鎖定飛彈只能追蹤載具。變形就能解除飛彈鎖定！
+EngageText[16]=停止受到傷害後，能量晶護盾會自動重新生成，但生命值不會。請尋找能量晶方塊來恢復生命值。
+EngageText[17]=每次交火後，記得重新裝填機器人與載具武器，為下一場戰鬥做好準備。
+EngageText[18]=使用精準瞄準可拉近並放大敵人，同時降低武器的散射與後座力。
+EngageText[19]=靈活交替運用機器人型態與載具型態，能大幅提升你的生存機率。
+EngageText[20]=機器人技能使用後需要冷卻。畫面上的技能圖示會在可再次使用時提醒你。
+EngageText[21]=生命值和彈藥不足時，避免交戰！活著和擊殺一樣重要。
+EngageText[22]=隊友被摧毀時，他們陣亡的位置會標記在你的 HUD 上。別人失敗的地方，請小心通過。
+EngageText[23]=優先集中火力對付敵方治療者。除非你的人數壓倒性多，否則打不過他們的治療量。
+EngageText[24]=讓敵人減速，能讓他們更容易成為你與隊友的目標。
+EngageText[25]=人數劣勢時趕快脫離，與隊友重新集結。
+EngageText[26]=試著快速在地圖上移動，出其不意地偷襲沒防備的敵人。
+EngageText[27]=治療隊友能扭轉大規模團戰的局勢。
+EngageText[28]=儘管怒火沖天，連鋼鎖都覺得輸了就中離是弱者的行為。永不放棄！絕不投降！
+EngageText[29]=你佔領的目標越多，隊伍獲得的分數就越多。
+EngageText[30]=與一名以上隊友一起佔領目標，所需時間會更短。
+EngageText[31]=守住已佔領的目標，和奪取敵方目標一樣重要。
+EngageText[32]=科學家的哨戒砲與毀滅者的屏障等技能，非常適合用來防守目標據點。
+EngageText[33]=注意 HUD 並聽播報員提示，就能發現敵人正試圖佔領你的目標。
+EngageText[34]=利用載具型態快速在目標之間移動，並回應敵方的佔領行動。
+PropertyMappings[2]=(ColumnHeaderText="勝利分數")
+[TnOnlineGameSettingsCTF]
+FriendlyName=搶旗
+Description=奪旗、帶回基地、再來一次，或是阻止敵人搶走你的旗幟，全都行！
+RulesFormat=搶旗並累積 `p 分即可獲勝。
+LocalizedSettingsMappings[1]=(ColumnHeaderText="$TransGame.GameSettingsShared.TeamBalance", ValueMappings=((Name="$TransGame.GameSettingsShared.Manual"),(Name="$TransGame.GameSettingsShared.Autobalance")))
+LocalizedSettingsMappings[2]=(ColumnHeaderText="$TransGame.GameSettingsShared.MapSelection", ValueMappings=((Name="$TransGame.GameSettingsShared.MapVoting"),(Name="$TransGame.GameSettingsShared.HostChoice")))
+LocalizedSettingsMappings[3]=(ColumnHeaderText="$TransGame.GameSettingsShared.TimeLimit", ValueMappings=((Name="$TransGame.GameSettingsShared.10mins"),(Name="$TransGame.GameSettingsShared.15mins"),(Name="$TransGame.GameSettingsShared.20mins")))
+EngageText[0]=身上有黃色光環的玩家，是被腐蝕黏液加農砲等武器緩速了。好好利用這點。
+EngageText[1]=善用機器人技能來強化戰鬥能力，或逃離激烈的戰局。
+EngageText[2]=瞄準武器時切換鏡頭左右側，就能從掩體後方射擊。
+EngageText[3]=滲透者比其他職業跳得更高、跑得更快。
+EngageText[4]=在空中衝刺可延長跳躍距離，或閃避來襲火力。
+EngageText[5]=在載具型態下使用跳躍，可避開障礙物，或趁加速衝上斜坡時爭取更多滯空時間。
+EngageText[6]=戰鬥中不小心變形？到設定選單調整你的控制方式。
+EngageText[7]=泰坦的生命值比其他職業都高，這表示他們能一邊挨打、一邊繼續向前衝鋒。
+EngageText[8]=用毀滅者威力驚人的爆裂武器轟擊敵人附近的地面，以破片殲滅他們。
+EngageText[9]=科學家靠著便利的戰機型態，能比任何職業更快穿梭地圖。
+EngageText[10]=完成遊戲模式目標，比分數板上的擊殺數更能為你賺取分數。
+EngageText[11]=槍法不好？試著用科學家的治療技能幫隊友補血。
+EngageText[12]=儘管怒火沖天，連鋼鎖都覺得輸了就中離是弱者的行為。學學鋼鎖！永不放棄，絕不投降！
+EngageText[13]=帶著你方旗幟的敵人位置，每隔幾秒會顯示在 HUD 上。
+EngageText[14]=能量晶護盾耗盡時，先找掩護，等它重新生成。
+EngageText[15]=鎖定飛彈只能追蹤載具。變形就能解除飛彈鎖定！
+EngageText[16]=停止受到傷害後，能量晶護盾會自動重新生成，但生命值不會。請尋找能量晶方塊來恢復生命值。
+EngageText[17]=每次交火後，記得重新裝填機器人與載具武器，為下一場戰鬥做好準備。
+EngageText[18]=使用精準瞄準可拉近並放大敵人，同時降低武器的散射與後座力。
+EngageText[19]=靈活交替運用機器人型態與載具型態，能大幅提升你的生存機率。
+EngageText[20]=機器人技能使用後需要冷卻。畫面上的技能圖示會在可再次使用時提醒你。
+EngageText[21]=生命值和彈藥不足時，避免交戰！活著和擊殺一樣重要。
+EngageText[22]=隊友被摧毀時，他們陣亡的位置會標記在你的 HUD 上。別人失敗的地方，請小心通過。
+EngageText[23]=優先集中火力對付敵方治療者。除非你的人數壓倒性多，否則打不過他們的治療量。
+EngageText[24]=讓敵人減速，能讓他們更容易成為你與隊友的目標。
+EngageText[25]=人數劣勢時趕快脫離，與隊友重新集結。
+EngageText[26]=試著快速在地圖上移動，出其不意地偷襲沒防備的敵人。
+EngageText[27]=治療隊友能扭轉大規模團戰的局勢。
+EngageText[28]=儘管怒火沖天，連鋼鎖都覺得輸了就中離是弱者的行為。學學鋼鎖！永不放棄，絕不投降！
+EngageText[29]=必須在己方旗幟仍在基地的情況下，把敵方旗幟帶回基地才能得分。
+EngageText[30]=泰坦的腐蝕黏液加農砲非常適合緩速持旗者。
+EngageText[31]=旗幟只能在機器人型態下攜帶。變形會讓旗幟掉落在你目前的位置。
+EngageText[32]=旗幟掉落後，若經過一段時間仍無人拾取，就會自動回到基地。
+EngageText[33]=在搶旗模式中，防守至關重要！留在基地，阻止敵隊搶走你的旗幟。
+EngageText[34]=持旗時使用衝刺鍵提升速度，逃離敵方基地。
+EngageText[35]=切換成載具型態追上持旗者。加速永遠比衝刺快。
+PropertyMappings[2]=(ColumnHeaderText="勝利分數")
+[TnOnlineGameSettingsHH]
+FriendlyName=獵頭
+Description=摧毀敵人、收集掉落的火種，並帶到投放點。
+RulesFormat=摧毀敵人、收集掉落的火種，並累積 `p 分即可獲勝。
+LocalizedSettingsMappings[1]=(ColumnHeaderText="$TransGame.GameSettingsShared.TeamBalance", ValueMappings=((Name="$TransGame.GameSettingsShared.Manual"),(Name="$TransGame.GameSettingsShared.Autobalance")))
+LocalizedSettingsMappings[2]=(ColumnHeaderText="$TransGame.GameSettingsShared.MapSelection", ValueMappings=((Name="$TransGame.GameSettingsShared.MapVoting"),(Name="$TransGame.GameSettingsShared.HostChoice")))
+LocalizedSettingsMappings[3]=(ColumnHeaderText="$TransGame.GameSettingsShared.TimeLimit", ValueMappings=((Name="$TransGame.GameSettingsShared.10mins"),(Name="$TransGame.GameSettingsShared.15mins"),(Name="$TransGame.GameSettingsShared.20mins")))
+EngageText[0]=身上有黃色光環的玩家，是被腐蝕黏液加農砲等武器緩速了。好好利用這點。
+EngageText[1]=善用機器人技能來強化戰鬥能力，或逃離激烈的戰局。
+EngageText[2]=瞄準武器時切換鏡頭左右側，就能從掩體後方射擊。
+EngageText[3]=滲透者比其他職業跳得更高、跑得更快。
+EngageText[4]=在空中衝刺可延長跳躍距離，或閃避來襲火力。
+EngageText[5]=在載具型態下使用跳躍，可避開障礙物，或趁加速衝上斜坡時爭取更多滯空時間。
+EngageText[6]=戰鬥中不小心變形？到設定選單調整你的控制方式。
+EngageText[7]=泰坦的生命值比其他職業都高，這表示他們能一邊挨打、一邊繼續向前衝鋒。
+EngageText[8]=用毀滅者威力驚人的爆裂武器轟擊敵人附近的地面，以破片殲滅他們。
+EngageText[9]=科學家靠著便利的戰機型態，能比任何職業更快穿梭地圖。
+EngageText[10]=完成遊戲模式目標，比分數板上的擊殺數更能為你賺取分數。
+EngageText[11]=槍法不好？試著用科學家的治療技能幫隊友補血。
+EngageText[12]=儘管怒火沖天，連鋼鎖都覺得輸了就中離是弱者的行為。學學鋼鎖！永不放棄，絕不投降！
+EngageText[13]=若你以隊伍顏色輾過頭顱，該頭顱就會從場上移除，阻止敵方得分。
+EngageText[14]=能量晶護盾耗盡時，先找掩護，等它重新生成。
+EngageText[15]=鎖定飛彈只能追蹤載具。變形就能解除飛彈鎖定！
+EngageText[16]=停止受到傷害後，能量晶護盾會自動重新生成，但生命值不會。請尋找能量晶方塊來恢復生命值。
+EngageText[17]=每次交火後，記得重新裝填機器人與載具武器，為下一場戰鬥做好準備。
+EngageText[18]=使用精準瞄準可拉近並放大敵人，同時降低武器的散射與後座力。
+EngageText[19]=靈活交替運用機器人型態與載具型態，能大幅提升你的生存機率。
+EngageText[20]=機器人技能使用後需要冷卻。畫面上的技能圖示會在可再次使用時提醒你。
+EngageText[21]=生命值和彈藥不足時，避免交戰！活著和擊殺一樣重要。
+EngageText[22]=隊友被摧毀時，他們陣亡的位置會標記在你的 HUD 上。別人失敗的地方，請小心通過。
+EngageText[23]=優先集中火力對付敵方治療者。除非你的人數壓倒性多，否則打不過他們的治療量。
+EngageText[24]=讓敵人減速，能讓他們更容易成為你與隊友的目標。
+EngageText[25]=人數劣勢時趕快脫離，與隊友重新集結。
+EngageText[26]=試著快速在地圖上移動，出其不意地偷襲沒防備的敵人。
+EngageText[27]=治療隊友能扭轉大規模團戰的局勢。
+EngageText[28]=儘管怒火沖天，連鋼鎖都覺得輸了就中離是弱者的行為。學學鋼鎖！永不放棄，絕不投降！
+EngageText[29]=攜帶頭顱的玩家會出現在 HUD 上，名字上方會顯示數字。
+EngageText[30]=若投放點的 HUD 標記在閃爍，代表節點很快就會移動到新位置。
+EngageText[31]=用載具型態快速前往投放點，繳交你攜帶的頭顱。
+EngageText[32]=看到隊友攜帶大量頭顱時，幫忙護送他到投放點。
+EngageText[33]=緊跟隊友以贏得團戰，確保頭顱順利繳交。
+EngageText[34]=攜帶頭顱時，敵人很可能正朝你而來。保持移動！
+EngageText[35]=有些職業擅長運送頭顱，有些則擅長拿擊殺。發揮你職業的長處！
+PropertyMappings[2]=(ColumnHeaderText="勝利分數")
+[TnOnlineGameSettingsSV]
+FriendlyName=升級戰
+Description=在一波波攻擊中生存下來。
+RulesFormat=在攻擊波次中生存
+LocalizedSettingsMappings[1]=(ColumnHeaderText="$TransGame.GameSettingsShared.MapSelection", ValueMappings=((Name="$TransGame.GameSettingsShared.MapVoting"),(Name="$TransGame.GameSettingsShared.HostChoice")))
+EngageText[0]=主要彈藥補給會同時補充你的主要武器與載具武器彈藥。
+EngageText[1]=靈活交替運用機器人型態與載具型態，能大幅提升你的生存機率。
+EngageText[2]=善用機器人技能來強化戰鬥能力，或逃離激烈的戰局。
+EngageText[3]=瞄準武器時切換鏡頭左右側，就能從掩體後方射擊。
+EngageText[4]=賽博坦重型武器以獨特而驚人的火力聞名。
+EngageText[5]=在空中衝刺可延長跳躍距離，或閃避來襲火力。
+EngageText[6]=在載具型態下使用跳躍，可避開障礙物，或趁加速衝上斜坡時爭取更多滯空時間。
+EngageText[7]=使用精準瞄準可拉近並放大敵人，同時降低武器的散射與後座力。
+EngageText[8]=戰鬥中不小心變形？到設定選單調整你的控制方式。
+EngageText[9]=受到傷害時，畫面上會出現指示器，顯示攻擊來襲的方向
+EngageText[10]=能量晶護盾耗盡時，先找掩護，等它重新生成。
+EngageText[11]=停止受到傷害後，能量晶護盾會自動重新生成，但生命值不會。請尋找能量晶方塊來恢復生命值。
+EngageText[12]=由於功能高度專精，主要武器與重型武器各有獨立的彈藥補給。
+EngageText[13]=機器人技能使用後需要冷卻。畫面上的技能圖示會在可再次使用時提醒你。
+EngageText[14]=每次交火後，記得重新裝填機器人與載具武器，為下一場戰鬥做好準備。
+EngageText[15]=使用衝刺迅速進入掩護，或脫離險境。
+EngageText[16]=`q我唯一欣賞博派的地方，就是他們的熔點。`q 雷射鷹
+EngageText[17]=`q好槍法勝過好心意。`q 戰戟
+EngageText[18]=在顯像一號商店為武器、升級與 T.E.C.H. 裝備評分，讓你的意見在變形金剛社群中被聽見。
+EngageText[19]=部分武器具備次要射擊模式，可讓你先蓄力，或讓彈藥在半空中引爆。
+EngageText[20]=`q先看清楚，才敢縱身一躍。`q 空襲
+EngageText[21]=判官是最嫻熟的狂派駕駛，靠著撞穿博派路障贏得這個名號。
+EngageText[22]=`q我毀滅博派是出於自願，不是聽命行事。`q 爆炸
+EngageText[23]=轟天雷是脾氣一觸即發的狂派，在戰場上是個凶猛的對手。
+EngageText[24]=`q征服之路是用博派殘骸鋪成的。`q 混天豹
+EngageText[25]=飛鏢是恐龍金剛，經常擔任恐龍金剛與博派之間的聯絡人。他也是個轟炸專家。
+EngageText[26]=反衝是專精諜報的昆蟲金剛。
+EngageText[27]=`q低等生物不過是我意志的玩物。`q 密卡登
+EngageText[28]=`q先發制人，快、狠、準。`q 跳崖者
+EngageText[29]=`q我就是自主進化的完美結晶！`q 密卡登
+EngageText[30]=`q油快見底了……但運氣還沒用完！`q 大黃蜂
+EngageText[31]=`q博派，變形，出發！`q 柯博文
+EngageText[32]=`q別擔心，密卡登。賽博坦會保持你離開時的模樣。`q 震盪波
+EngageText[33]=`q機器恐龍也許能派上用場。`q 柯博文
+EngageText[34]=`q我才是未來的領袖！`q 天王星
+EngageText[35]=`q搞垮博派就是我的人生！`q 天王星
+EngageText[36]=`q先想清楚，再行動。`q 震盪波
+EngageText[37]=`q做生意，別打仗。`q 詐騙
+EngageText[38]=`q我是旋風，有種就來駕駛我！`q 旋風
+EngageText[39]=`q最不起眼的，往往最危險。`q 大黃蜂
+EngageText[40]=`q萬物皆為炮灰！`q 密卡登
+EngageText[41]=`q為了自由，任何犧牲都值得。`q 柯博文
+EngageText[42]=`q鋼鎖來拯救宇宙。`q 鋼鎖
+EngageText[43]=`q鋼鎖不是傻瓜，鋼鎖是國王！`q 鋼鎖
+EngageText[44]=`q要嘛做得有型，要嘛就別做。`q 爵士
+EngageText[45]=`q你的推論完全不合邏輯。`q 震盪波
+EngageText[46]=`q自由是所有有知覺生命應有的權利。`q 柯博文
+EngageText[47]=大黃蜂是體型最小、卻最堅韌也最受敬重的博派之一。他同時也是博派的頭號間諜與偵察兵。
+EngageText[48]=爵士臨機應變、適應各種戰況的能力，使他成為最偉大的博派戰士之一。
+EngageText[49]=音波不僅是最忠誠可靠的戰將之一，也是狂派的通訊官。
+EngageText[50]=震盪波是冷酷精算的狂派科學家，視情感為弱點。
+EngageText[51]=「毀滅一切之拳」是超強的近戰攻擊，但因 `q毀滅一切`q 功能有瑕疵，至今仍在測試中。
+EngageText[52]=詐騙的人格元件天生內建貪婪。他以能用頂級價格賣出劣質備料而自豪。
+EngageText[53]=儘管屢戰屢敗，天王星仍相信自己命中注定要成為狂派領袖。
+EngageText[54]=旋風是戰鬥金剛，也是狂派的審問官。只要他在場，博派就沒有守得住的秘密。
+EngageText[55]=鋼鎖有許多深藏不露的才華。他最了不起的，或許是能把領結戴得有模有樣。
+EngageText[56]=`q看看密卡登。我要把他臉上那抹笑給轟掉。`q 跳崖者
+EngageText[57]=`q征服，是用敵人的灰燼堆砌而成的。`q 天王星
+EngageText[58]=T.E.C.H. 裝備只能在機器人型態下啟動，可提供額外火力、防禦與戰場感知能力。
+EngageText[59]=軍械補給箱是來歷不明的分子組裝器。你可以用能量晶碎片解鎖，取得裡面的物品。
+EngageText[60]=敵方狙擊手開火前會試著用光束鎖定你。保持移動，並利用他們的光束追蹤位置。
+EngageText[61]=守護者若用掃描器發現你，就會變形成戰鬥型態，防禦力大幅提升，更難擊敗。
+EngageText[62]=敵方士兵經常利用掩護。繞到側翼，或發射爆炸性武器把他們逼出來。
+EngageText[63]=狙擊手不在設法轟穿你的時候，會飛往下一個射擊位置。他們在飛行途中最脆弱。
+EngageText[64]=善用跳躍者的衝鋒攻擊。當他們朝你衝來時，迅速閃避，再從背後射擊。
+EngageText[65]=泰坦會用護盾無人機讓自己刀槍不入。摧毀無人機就能打破泰坦屏障。
+EngageText[66]=若被黏性熱能手榴彈纏上，在爆炸前變形把它弄掉。
+EngageText[67]=敵方戰機會切換成機器人型態施展震波攻擊，暫時干擾你的技能。
+EngageText[68]=如果在戰場上遇到困難，就買些 T.E.C.H. 裝備。你的攻擊與防禦能力將立刻提升。
+EngageText[69]=賭一把，解鎖軍械補給箱。說不定能拿到你從未見過的強力武器。
+[TnStatsRead]
+TimespanFormat=`dd 天 `hh 時 `mm 分
+TimespanNoDaysFormat=`hh 時 `mm 分
+[TnStatsReadAccuracyAllTime]
+ColumnMappings[0]=(ColumnName="排名")
+ColumnMappings[1]=(ColumnName="精準度")
+ColumnMappings[2]=(ColumnName="命中數")
+ColumnMappings[3]=(ColumnName="射擊數")
+[TnStatsReadKillsAllTime]
+ColumnMappings[0]=(ColumnName="排名")
+ColumnMappings[1]=(ColumnName="擊殺數")
+ColumnMappings[2]=(ColumnName="死亡數")
+ColumnMappings[3]=(ColumnName="遊戲時間")
+ColumnMappings[4]=(ColumnName="助攻數")
+[TnStatsReadDMAllTime]
+ColumnMappings[0]=(ColumnName="排名")
+ColumnMappings[1]=(ColumnName="分數")
+ColumnMappings[2]=(ColumnName="對戰場數")
+ColumnMappings[3]=(ColumnName="遊戲時間")
+ColumnMappings[4]=(ColumnName="勝場")
+ColumnMappings[5]=(ColumnName="敗場")
+ColumnMappings[6]=(ColumnName="擊殺數")
+ColumnMappings[7]=(ColumnName="死亡數")
+[TnStatsReadTDMAllTime]
+ColumnMappings[0]=(ColumnName="排名")
+ColumnMappings[1]=(ColumnName="分數")
+ColumnMappings[2]=(ColumnName="對戰場數")
+ColumnMappings[3]=(ColumnName="遊戲時間")
+ColumnMappings[4]=(ColumnName="勝場")
+ColumnMappings[5]=(ColumnName="敗場")
+ColumnMappings[6]=(ColumnName="平局")
+ColumnMappings[7]=(ColumnName="擊殺數")
+ColumnMappings[8]=(ColumnName="死亡數")
+ColumnMappings[9]=(ColumnName="助攻數")
+[TnStatsReadKOTHAllTime]
+ColumnMappings[0]=(ColumnName="排名")
+ColumnMappings[1]=(ColumnName="分數")
+ColumnMappings[2]=(ColumnName="對戰場數")
+ColumnMappings[3]=(ColumnName="遊戲時間")
+ColumnMappings[4]=(ColumnName="勝場")
+ColumnMappings[5]=(ColumnName="敗場")
+ColumnMappings[6]=(ColumnName="擊殺數")
+ColumnMappings[7]=(ColumnName="死亡數")
+ColumnMappings[8]=(ColumnName="助攻數")
+ColumnMappings[9]=(ColumnName="節點分數")
+[TnStatsReadDOMAllTime]
+ColumnMappings[0]=(ColumnName="排名")
+ColumnMappings[1]=(ColumnName="分數")
+ColumnMappings[2]=(ColumnName="對戰場數")
+ColumnMappings[3]=(ColumnName="遊戲時間")
+ColumnMappings[4]=(ColumnName="勝場")
+ColumnMappings[5]=(ColumnName="敗場")
+ColumnMappings[6]=(ColumnName="平局")
+ColumnMappings[7]=(ColumnName="擊殺數")
+ColumnMappings[8]=(ColumnName="死亡數")
+ColumnMappings[9]=(ColumnName="助攻數")
+ColumnMappings[10]=(ColumnName="征服分數")
+[TnStatsReadHHAllTime]
+ColumnMappings[0]=(ColumnName="排名")
+ColumnMappings[1]=(ColumnName="分數")
+ColumnMappings[2]=(ColumnName="對戰場數")
+ColumnMappings[3]=(ColumnName="遊戲時間")
+ColumnMappings[4]=(ColumnName="勝場")
+ColumnMappings[5]=(ColumnName="敗場")
+ColumnMappings[6]=(ColumnName="平局")
+ColumnMappings[7]=(ColumnName="擊殺數")
+ColumnMappings[8]=(ColumnName="死亡數")
+ColumnMappings[9]=(ColumnName="助攻數")
+ColumnMappings[10]=(ColumnName="擄獲頭顱數")
+[TnStatsReadCTFAllTime]
+ColumnMappings[0]=(ColumnName="排名")
+ColumnMappings[1]=(ColumnName="分數")
+ColumnMappings[2]=(ColumnName="對戰場數")
+ColumnMappings[3]=(ColumnName="遊戲時間")
+ColumnMappings[4]=(ColumnName="勝場")
+ColumnMappings[5]=(ColumnName="敗場")
+ColumnMappings[6]=(ColumnName="平局")
+ColumnMappings[7]=(ColumnName="擊殺數")
+ColumnMappings[8]=(ColumnName="死亡數")
+ColumnMappings[9]=(ColumnName="助攻數")
+ColumnMappings[10]=(ColumnName="持旗者擊殺數")
+ColumnMappings[11]=(ColumnName="旗幟歸還次數")
+ColumnMappings[12]=(ColumnName="旗幟得分次數")
+ColumnMappings[13]=(ColumnName="旗幟拾取次數")
+ColumnMappings[14]=(ColumnName="持旗時間")
+[TnStatsReadSVAllTime]
+ColumnMappings[0]=(ColumnName="排名")
+ColumnMappings[1]=(ColumnName="分數")
+ColumnMappings[2]=(ColumnName="完成次數")
+ColumnMappings[3]=(ColumnName="遊戲時間")
+ColumnMappings[4]=(ColumnName="擊殺數")
+ColumnMappings[5]=(ColumnName="死亡數")
+[TnPlayerInputCommandDescriptions]
+CommandDescriptions[0]=(Description="跳躍")
+CommandDescriptions[1]=(Description="上升（戰機）")
+CommandDescriptions[2]=(Description="切換鏡頭")
+CommandDescriptions[3]=(Description="下降（戰機）")
+CommandDescriptions[4]=(Description="計分板（多人）")
+CommandDescriptions[5]=(Description="互動")
+CommandDescriptions[6]=(Description="切換武器")
+CommandDescriptions[7]=(Description="開火")
+CommandDescriptions[8]=(Description="精準瞄準")
+CommandDescriptions[9]=(Description="格擋")
+CommandDescriptions[10]=(Description="加速")
+CommandDescriptions[11]=(Description="技能")
+CommandDescriptions[12]=(Description="衝刺（按）／奔跑（按住）")
+CommandDescriptions[13]=(Description="近戰")
+CommandDescriptions[14]=(Description="變形")
+CommandDescriptions[15]=(Description="重新裝填")
+CommandDescriptions[16]=(Description="突擊 T.E.C.H.（單人）")
+CommandDescriptions[17]=(Description="輔助 T.E.C.H.（單人）")
+CommandDescriptions[18]=(Description="暫停")
+CommandDescriptions[19]=(Description="移動")
+CommandDescriptions[20]=(Description="鏡頭")
+CommandDescriptions[21]=(Description="處決")
+CommandDescriptions[22]=(Description="抓取／投擲")
+;========================
+;== WFC2 SP Prod. maps ==
+;========================
+[L01_TheExodus_BASE_m TnDataProvider_MapInfo]
+FriendlyName=大遷徙
+Description=大遷徙
+[L02a_DefendTheArk_BASE_m TnDataProvider_MapInfo]
+FriendlyName=保衛方舟
+Description=保衛方舟
+[L02b_DestroyAllMortars_BASE_m TnDataProvider_MapInfo]
+FriendlyName=猛大帥響應號召
+Description=猛大帥響應號召
+[L03a_EyeOfTheStorm_BASE_m TnDataProvider_MapInfo]
+FriendlyName=風暴之眼
+Description=風暴之眼
+[L03b_CutAndRun_BASE_m TnDataProvider_MapInfo]
+FriendlyName=斷尾求生
+Description=斷尾求生
+[L04a_BridgeAssault_BASE_m TnDataProvider_MapInfo]
+FriendlyName=天降死劫
+Description=天降死劫
+[L04b_StopTheTransport_BASE_m TnDataProvider_MapInfo]
+FriendlyName=深入虎穴
+Description=深入虎穴
+[L04c_FlyingFortress_BASE_m TnDataProvider_MapInfo]
+FriendlyName=戰鬥金剛合體！
+Description=戰鬥金剛合體！
+[L05_Soundwave_BASE_m TnDataProvider_MapInfo]
+FriendlyName=密卡登歸來
+Description=密卡登歸來
+[L06_Megatron_BASE_m TnDataProvider_MapInfo]
+FriendlyName=最終倒數
+Description=最終倒數
+[L08a_Starscream_BASE_m TnDataProvider_MapInfo]
+FriendlyName=天王星的背叛
+Description=天王星的背叛
+[L08b_GrimlockSmash_BASE_m TnDataProvider_MapInfo]
+FriendlyName=鋼鎖重擊
+Description=鋼鎖重擊
+[L09_FinalFight_BASE_m TnDataProvider_MapInfo]
+FriendlyName=直到萬眾一心
+Description=直到萬眾一心
+;========================
+;== WFC2 Test maps	=====
+;========================
+[Combat_m TnDataProvider_MapInfo]
+FriendlyName=戰鬥
+[Transbox_m TnDataProvider_MapInfo]
+FriendlyName=變形測試場
+[Transbox_2_BASE_m TnDataProvider_MapInfo]
+FriendlyName=變形測試場 2.0
+[TEST_neutralset_AI_m TnDataProvider_MapInfo]
+FriendlyName=AI 測試地圖
+[TEST_AIcombat_m TnDataProvider_MapInfo]
+FriendlyName=AI 戰鬥測試地圖
+[TnLeaderboardRead]
+ColumnMappings[0]=(Name="擊殺敵人數")
+ColumnMappings[1]=(Name="救贖者評分")
+[TnDataProvider_GameModeInfo]
+Description.FriendlyName=說明
+FriendlyName.FriendlyName=顯示名稱
+[TnDataProvider_MapInfo]
+Description.FriendlyName=說明
+FriendlyName.FriendlyName=顯示名稱
+[TnDataProvider_Weapon]
+DamageRating.FriendlyName=傷害
+RangeRating.FriendlyName=射程
+AccuracyRating.FriendlyName=精準度
+FireRateRating.FriendlyName=射速
+[TnFactionTeamDecepticons]
+TeamName=狂派
+[TnFactionTeamAutobots]
+TeamName=博派
+[TnFactionTeamAux1]
+TeamName=Aux1
+[TnFactionTeamAux2]
+TeamName=Aux2
+[TnFactionTeamAux3]
+TeamName=Aux3
+[TnHudDataObserverDominationCapture]
+label=佔領節點中
+[TnHudDataObserverMinigameProgressBar]
+label=這裡應該要有文字！
+[TnInputOverrideModuleMinigameStickBalance]
+DisplayLabel=讓指針保持穩定！
+[TnInputOverrideModuleMinigameTap]
+DisplayLabel=輕按按鍵
+[TnInputOverrideModuleMinigamePressAndHold]
+DisplayLabel=按住按鍵
+[TnHudDataObserverReviveBuddy]
+label=正在復活 `p
+RevivingAiLabel=正在復活
+[TnPlayerReplicationInfo]
+TeamName.FriendlyName=隊伍名稱
+MeleeKills.FriendlyName=近戰擊殺數
+PlayerLevel.FriendlyName=等級
+PlayerName.FriendlyName=名稱
+PlayerIconicCharacterName.FriendlyName=角色
+Score.FriendlyName=分數
+Kills.FriendlyName=擊殺數
+Deaths.FriendlyName=死亡數
+Ping.FriendlyName=延遲
+Assists.FriendlyName=助攻數
+[TnPlayerReplicationInfoSurvival]
+_SurvivalMoney.FriendlyName=金錢
+_Ability0.FriendlyName=技能
+_Revives.FriendlyName=救起次數
+[TutorialMessages]
+TMT_SeeHealthTutorial=生命值
+TMT_SeePickupTutorial=拾取物
+TMT_SeeCooldownAbilitiesTutorial=冷卻技能
+TMT_SeeResourceAbilitiesTutorial=能量晶技能
+TMT_ShootingTutorial=戰鬥
+TMT_FlyingTutorial=載具
+TMT_DrivingTutorial=載具
+[ContextualCommands]
+Cancel=按 <<CancelLever>> 取消
+UseInteract=按 <<UseInteract>> 互動
+RipDoor=按 <<UseInteract>> 撬開門
+GrabLever=按 <<UseInteract>> 抓住拉桿
+EnterTurret=按 <<UseInteract>> 進入砲塔
+InstallFuse=按 <<UseInteract>> 安裝分子保險絲
+PlantDetpack=按 <<UseInteract>> 放置熱核炸藥包
+PlantEMP=按 <<UseInteract>> 放置 EMP 炸藥包
+HackSentry=按 <<UseInteract>> 駭入哨戒砲控制台
+UseStore=按 <<UseInteract>> 使用顯像一號商店
+Lever=按 <<PullLever>> 拉動
+StealthKill=按 <<Assassinate>> 處決
+CliffjumperStealthKill=按 <<Assassinate>> 處決
+StarscreamStealthKill=按 <<Assassinate>> 放置熱核炸藥包
+EnforcerKill=按 <<UseInteract>> 破壞
+EndInteract=按 <<UseInteract>> 離開砲塔
+RipTurret=按 <<InteractCommand1>> 拆下砲塔
+PickupWeapon=按住 <<Pickup>> 拾取 `p
+PickupUnavailable=無法拾取 `p
+PickupAmmo=按住 <<Pickup>> 拾取 `p 的彈藥
+PickupBlueprint=按住 <<Pickup>> 拾取 <font color='#3399FF'>`p</font> 藍圖
+PickupAudioLog=按住 <<Pickup>> 播放語音紀錄
+PickupPurchasable=按住 <<Pickup>> 以 <font face='$NumberFontWide' color='#FFCC00'>*`c</font> 購買 `p
+LootBox=按 <<UseInteract>> 啟動軍械補給箱 <font face='$NumberFontWide' color='#FFCC00'>*`c</font>
+Reload=輕按 <<Reload>> 重新裝填
+Revive=按住 <<UseInteract>> 復活
+ConfirmTarget=按 <<Confirm>> 確認目標
+EnvironmentGrapple=按 <<PullObject>> 拉動物件
+FlyerRocket=按 <<Transform>> 變形以解除黏性火箭
+L01_TutorialText_Look=使用 <<aTurn>> 環顧四周
+L01_TutorialText_Invert=按 <<Confirm>> 反轉控制
+L01_TutorialText_Fire=按 <<Fire>> 發射武器
+L01_TutorialText_Move=使用 <<aBaseY>> 移動
+L01_TutorialText_AmmoPickup=拾取彈藥補給以補充備用彈藥
+L01_TutorialText_Reload=按 <<Reload>> 重新裝填
+L01_TutorialText_Aim=按 <<FineAim>> 放大瞄準
+L01_TutorialText_Cover=戰鬥中緊貼掩護
+L01_TutorialText_Jump=按 <<PressJump>> 跳躍
+L01_TutorialText_Dash=按 <<Ability1>> 衝刺
+L01_TutorialText_JumpDash=先按 <<PressJump>>，再按 <<Ability1>> 進行跳躍衝刺
+L01_TutorialText_Melee=按 <<Melee>> 近戰攻擊
+L01_TutorialText_Sprint=按住 <<Ability1>> 奔跑
+L01_TutorialText_HealthPickup=拾取能量晶補給以完全修復
+L01_TutorialText_Shoulder=按 <<ChangeHandedness>> 交換持槍手
+L01_TutorialText_SprintMelee=按住 <<Ability1>> 奔跑
+L01_TutorialText_SprintMelee2=接著按 <<Melee>> 施展衝刺近戰
+L01_TutorialText_Equipment1=按 {DpadDown} 裝備軌道信標
+L01_TutorialText_Transform=按 <<Transform>> 變形
+L01_TutorialText_Boost=按住 <<Boost>> 加速
+L01_TutorialText_VehicleFire=按 <<Fire>> 發射載具武器
+L01_TutorialText_Nitro=按住 <<Boost>> 並按 <<Ability0>> 使用氮氣
+L01_TutorialText_VehicleJump=按 <<PressJump>> 跳躍
+L01_TutorialText_HeavyWeapon=裝備 <font color="#FFCC00">重型武器</font>
+L01_TutorialText_HeavyAmmo=拾取 <font color="#FFCC00">重型彈藥</font> 以補充重型武器備用彈藥
+L01_TutorialText_SwapWeapons=按 <<NextWeapon>> 切換 <font color='#00FFFF'>主要武器</font> 與 <font color="#FFCC00">重型武器</font>
+L01_TutorialText_BumblebeeCrawl=使用 <<aBaseY>> 爬行
+L02a_DefendTheArk_HudText_Transform=按 <<Transform>> 變形
+L02a_DefendTheArk_HudText_Boost=按住 <<Boost>> 加速
+L02a_DefendTheArk_HudText_BoostDestroy=使用 <<Boost>> 撞穿殘破的牆壁
+L02a_DefendTheArk_HudText_VehicleShoot=按 <<Fire>> 發射載具武器
+L02a_DefendTheArk_HudText_VehicleRam=按 <<Boost>> 與 <<Ability0>> 提升衝撞速度
+L02a_DefendTheArk_HudText_OptimusInteract=按 <<UseInteract>> 互動
+L02a_DefendTheArk_HudText_InitiateConversation01=按 <<UseInteract>> 與 [FACF]博派士兵[/FACF] 交談
+L02a_DefendTheArk_HudText_InitiateConversation02=按 <<UseInteract>> 與 [FACF]飛輪[/FACF] 交談
+L02a_DefendTheArk_HudText_InitiateConversation03=按 <<UseInteract>> 與 [FACF]戰戟[/FACF] 交談
+L02a_DefendTheArk_HudText_InitiateConversation04=按 <<UseInteract>> 協助 [FACF]飛輪[/FACF]
+L02a_DefendTheArk_HudText_InitiateConversation05=按 <<UseInteract>> 穩定 [FACF]銀箭[/FACF] 的狀態
+L02a_DefendTheArk_HudText_InitiateConversation06=按 <<UseInteract>> 與 [FACF]斯偉伯[/FACF] 交談
+L02a_DefendTheArk_HudText_InitiateConversation07=按 <<UseInteract>> 與 [FACF]爵士[/FACF] 交談
+L02a_DefendTheArk_HudText_InitiateConversation08=按 <<UseInteract>> 協助 [FACF]感知器[/FACF]
+L02a_DefendTheArk_HudText_InitiateConversation09=按 <<UseInteract>> 協助 [FACF]跳崖者[/FACF]
+L02a_DefendTheArk_HudText_InitiateConversation10=按 <<UseInteract>> 命令士兵進入休眠艙
+L02a_DefendTheArk_HudText_InitiateConversation11=按 <<UseInteract>> 協助 [FACF]戰戟[/FACF]
+L02a_DefendTheArk_HudText_InitiateConversation12=按 <<UseInteract>> 與 [FACF]感知器[/FACF] 交談
+L02a_DefendTheArk_HudText_InitiateConversation13=按 <<UseInteract>> 與 [FACF]跳崖者[/FACF] 交談
+L02a_DefendTheArk_HudText_OldFriend=按 <<UseInteract>> 看看老朋友
+L02a_DefendTheArk_HudText_PickupGun=按住 <<Pickup>> 拾取 <font color='#00FFFF'>導徑爆破槍</font>
+L02a_DefendTheArk_HudText_DownedShoot=按 <<Fire>> 在倒地時射擊
+L02a_DefendTheArk_HudText_Dash=按 <<Ability1>> 衝刺
+L02a_DefendTheArk_HudText_JumpDash=先按 <<PressJump>>，再按 <<Ability1>> 進行跳躍衝刺
+L02a_DefendTheArk_HudText_Shoulder=按 <<ChangeHandedness>> 交換持槍手
+L02a_DefendTheArk_HudText_Explosives=射擊爆裂物，傷害附近的敵人
+L02a_DefendTheArk_HudText_IonVent=利用 <font color="#00FFFF">離子噴流</font> 抵達上層平台
+L02a_DefendTheArk_HudText_Leaper=射擊 [FACE]狂派跳躍者[/FACE] 的背部
+L02a_DefendTheArk_HudText_Ability1=按 <<Ability0>> 進入瞄準模式，再按 <<Confirm>> 指揮砲擊
+L02a_DefendTheArk_HudText_Ability1On=<font color="#00FFFF">砲擊系統上線</font>
+L02a_DefendTheArk_HudText_Ability1Off=<font color="#FFCC00">砲擊系統離線</font>
+L02a_DefendTheArk_HudText_3TanksLeft=剩餘 <font color="#FF6666">3</font> 輛戰車
+L02a_DefendTheArk_HudText_2TanksLeft=剩餘 <font color="#FF6666">2</font> 輛戰車
+L02a_DefendTheArk_HudText_1TankLeft=剩餘 <font color="#FF6666">1</font> 輛戰車
+L02a_DefendTheArk_HudText_AmmoBoxInteract=按 <<UseInteract>> 閱讀貨運清單
+L02a_DefendTheArk_HudText_AmmoBoxMessage=收件地址：十角廣場。內容物：一般彈藥。<font color="#FF6666">急件！</font>
+L02a_DefendTheArk_HudText_GrimlockLocker=按 <<UseInteract>> 打開 [FACF]鋼鎖[/FACF] 的置物櫃
+L02a_DefendTheArk_HudText_SwoopLocker=按 <<UseInteract>> 打開 [FACF]飛鏢[/FACF] 的置物櫃
+L02a_DefendTheArk_HudText_SlugLocker=按 <<UseInteract>> 打開 [FACF]鐵渣[/FACF] 的置物櫃
+L02a_DefendTheArk_HudText_SnarlLocker=按 <<UseInteract>> 打開 [FACF]嚎叫[/FACF] 的置物櫃
+L02a_DefendTheArk_HudText_SludgeLocker=按 <<UseInteract>> 打開 [FACF]淤泥[/FACF] 的置物櫃
+L02a_DefendTheArk_HudText_SlugChangeChannel=按 <<UseInteract>> 切換頻道 \n 按 <<SkipMatinee>> 取消
+L02a_DefendTheArk_HudText_SwoopIonVent=按 <<UseInteract>> 啟動 [FACF]飛鏢[/FACF] 的離子噴流
+L02a_DefendTheArk_HudText_SwoopJets=按 <<UseInteract>> 啟動 [FACF]飛鏢[/FACF] 的空中表演
+L02a_DefendTheArk_HudText_GrimlockWeaponRack=按 <<UseInteract>> 打開 [FACF]鋼鎖[/FACF] 的武器架
+L02a_DefendTheArk_HudText_StartShootingRange=按 <<UseInteract>> 開始閃電突擊隊入門武器測驗
+L02a_DefendTheArk_HudText_EndShootingRange1=測驗完成——你的評級：業餘
+L02a_DefendTheArk_HudText_EndShootingRange2=測驗完成——你的評級：新手
+L02a_DefendTheArk_HudText_EndShootingRange3=測驗完成——你的評級：專家
+L02a_DefendTheArk_HudText_EndShootingRange4=測驗完成——你的評級：完美！歡迎加入閃電突擊隊，博派！
+L02a_DefendTheArk_HudText_BlackHoleGrenade=按 <<OffensiveEquipment>> 朝敵人投擲次元殲滅者
+L02a_DefendTheArk_HudText_Barrier=按 <<DefensiveEquipment>> 放置繞射屏障
+L02a_DefendTheArk_HudText_FirstGun=按住 <<Pickup>> 拾取 <font color='#00FFFF'>導徑爆破槍</font>
+L02b_DestroyAllMortars_HudText_InitiateConversation01=按 <<UseInteract>> 與 [FACF]博派士兵[/FACF] 交談
+L02b_DestroyAllMortars_HudText_InitiateConversation02=按 <<UseInteract>> 協助 [FACF]戰戟[/FACF]
+L02b_DestroyAllMortars_HudText_Ability2=按 <<Ability0>> 進入瞄準模式，再按 <<Confirm>> 指揮 [FACF]猛大帥[/FACF] 攻擊
+L02b_DestroyAllMortars_HudText_Ability2On=<font color="#00FFFF">猛大帥上線</font>
+L02b_DestroyAllMortars_HudText_Ability2Off=<font color="#FFCC00">猛大帥離線</font>
+L02b_DestroyAllMortars_HudText_CommandMetroplex=按 <<Ability0>> 指揮 [FACF]猛大帥[/FACF]
+L02b_DestroyAllMortars_HudText_StartDriveJump=按 <<Jump>> 從 [FACF]猛大帥[/FACF] 的手上跳下
+L02b_DestroyAllMortars_HudText_Boost=按住 <<Boost>> 加速
+L02b_DestroyAllMortars_HudText_Sprint=按住 <<Ability1>> 衝刺
+L02b_DestroyAllMortars_HudText_Ram=使用 <<Boost>> 衝撞敵人
+L02b_DestroyAllMortars_HudText_UseRocketLauncher=瞄準敵人進行鎖定，再按 <<Fire>> 發射追蹤火箭
+L02b_DestroyAllMortars_HudText_OptimusStruggle=按 <<UseInteract>> 抵抗
+L02b_DestroyAllMortars_HudText_MetroplexDestroy=按 <<Melee>> 摧毀 [FACE]密卡登[/FACE]
+L03_TutorialText_SystemMalfunction=<font color="#FFCC00">系統故障</font>
+L03_TutorialText_Cloak=按 <<Ability0>> 隱形
+L03_TutorialText_VentStealth=躲在通風管內會啟動戰術感測器
+L03_InteractText_Arcee=按 <<UseInteract>> 倒一杯酒致意
+L03_InteractText_JazzLift=按 <<UseInteract>> 抬起殘骸
+L03_InteractText_CliffDive=按 <<PressJump>> 跳躍
+L03_InteractText_BombEscort=按 <<UseInteract>> 護送炸彈
+L03_InteractText_HatchDebris=按 <<UseInteract>> 閱讀艙門刻文
+L03_InteractText_HatchNumbers=IX...XVII...MCMLXXXIV
+L03b_InteractText_SniperRifle=裝備核子充能步槍
+L03b_InteractText_SpaceBridgeTest=按 <<UseInteract>> 啟動測試艙
+L03b_TutorialText_AssaultTech=裝備突擊 T.E.C.H.</font>
+L03b_InteractText_MinePooper=按 <<OffensiveEquipment>> 放置熱能感應地雷
+L03_StopTheTransport_HudText_FPEnd=按 <<Confirm>> 繼續前往爵士關卡。
+L04_StopTheTransport_HudText_VortexThrottle=按住 <<Boost>> 加速前進，進入飛行模式
+L04_StopTheTransport_HudText_SwindleGrapple=按 <<Ability0>> 在機器人型態下使用鉤索技能
+L04_StopTheTransport_HudText_FractureDoor=破壞脆弱的門以繼續前進
+L04_StopTheTransport_HudText_Transform=按 <<Transform>> 變形以切換機器人型態與載具型態
+L04_StopTheTransport_HudText_Shockwave=按 <<Ability0>> 在機器人型態下發動震波技能
+L04_StopTheTransport_HudText_VortexSwitchWeapon=按 <<NextWeapon>> 切換武器
+L04_StopTheTransport_HudText_VortexVehicleAirDash=按 <<Ability0>> 並按住 <<MoveBind1>>（左或右）閃避
+L04_StopTheTransport_HudText_VortexVehicleIncreaseAltitude=按住 <<Ascend>> 上升
+L04_StopTheTransport_HudText_VortexVehicleDecreaseAltitude=按住 <<Descend>> 下降
+L04_StopTheTransport_HudText_SabotageEnforcer=靠近後在機器人型態下按 <<UseInteract>> 破壞執法者
+L04_StopTheTransport_HudText_GrappleGrab=用鉤索技能 <<Ability0>> 扯下大門
+L04_StopTheTransport_HudText_TruckBoost=駕駛時按 <<Ability0>> 可瞬間加速
+SwindleTurretCenter=按 <<Ability1>> 向左傾斜，或按 <<Ability0>> 向右傾斜
+SwindleTurretRight=按 <<Ability1>> 向左傾斜
+SwindleTurretLeft=按 <<Ability0>> 向右傾斜
+L04_StopTheTransport_HudText_FPEnd=按 <<Confirm>> 繼續前往混天豹關卡
+L04_StopTheTransport_HudText_BruticusAttacks=按 <<Melee>> 近戰攻擊，按 <<Fire>> 使用火焰噴射器
+L04_StopTheTransport_HudText_BruticusPainWave=按 <<Ability0>> 使用音爆衝擊波攻擊
+L04_StopTheTransport_HudText_BruticusShield=按住 <<Block>> 舉起護盾
+L04_StopTheTransport_HudText_BruticusShieldBash=按住 <<Block>> 再按 <<Melee>> 施展盾擊
+L05_Soundwave_HudText_megatronreturns=按 <<UseInteract>> 重建 [FACF]密卡登[/FACF]
+L05_Soundwave_HudText_megatronreturns2=按 <<UseInteract>> 從 [FACF]轟隆隆[/FACF] 取回武器
+L05_Soundwave_HudText_MegatronTaunt=按 <<UseInteract>> 嘲諷博派
+L05_Soundwave_HudText_megatronreturns3=按 <<UseInteract>> 互動
+L05_Soundwave_HudText_megatronreturns4=按 <<Ability0>> 懸浮
+L05_Soundwave_HudText_megatronreturns5=按 <<Ability0>> 重擊
+L05_Soundwave_HudText_megatronreturns6=按 <<Transform>> 變形
+L05_Soundwave_HudText_megatronreturns7=按 <<Ability0>> 彈出 [FACF]雷射鷹[/FACF]
+L05_Soundwave_HudText_megatronreturns8=按 <<Ability0>> 指揮 [FACF]轟隆隆[/FACF]
+L05_Soundwave_HudText_megatronreturns9=按 <<Ability0>> 彈出 [FACF]迷亂[/FACF]
+L05_Soundwave_HudText_megatronreturns10=按 <<UseInteract>> 與 [FACF]音波[/FACF] 交談
+L05_Soundwave_HudText_megatronreturns11=按 <<UseInteract>> 與 [FACF]震盪波[/FACF] 交談
+L05_Soundwave_HudText_megatronreturns12=按 <<UseInteract>> 與 [FACF]狂派士兵[/FACF] 交談
+L05_Soundwave_HudText_megatronreturns13=按 <<Ability0>> 指揮 [FACF]雷射鷹[/FACF]
+L05_Soundwave_HudText_megatronreturns14=按 <<UseInteract>> 接上密卡登的頭部
+L05_Soundwave_HudText_megatronreturns15=使用 E.D.K. 電弧裂解砲為組裝系統供電
+L05_Soundwave_HudText_megatronreturns16=在能量晶循環達到高峰時，將手臂連接到插槽
+L05_Soundwave_HudText_megatronreturns17=按 <<UseInteract>> 與 [FACF]轟天雷[/FACF] 交談
+L05_Soundwave_HudText_megatronreturns18=按 <<Transform>> 變形讓 [FACF]天王星[/FACF] 閉嘴
+L05_Soundwave_HudText_megatronreturns19=按 <<UseInteract>> 與 [FACF]突擊[/FACF] 交談
+L05_Soundwave_HudText_megatronreturns20=按 <<UseInteract>> 與 [FACF]旋風[/FACF] 交談
+L05_Soundwave_HudText_megatronreturns21=按 <<UseInteract>> <font color="#FFCC00">甦醒</font>
+L05_Soundwave_HudText_megatronreturns22=按 <<Melee>> 掙脫
+L05_Soundwave_HudText_megatronreturns23=安裝密卡登的腦部模組
+L05_Soundwave_HudText_megatronreturns24=進入運輸艦
+L05_Soundwave_HudText_megatronreturns25=按 <<UseInteract>> 與 [FACF]轟隆隆[/FACF] 交談
+L05_Soundwave_HudText_megatronreturns26=按 <<UseInteract>> 摸摸 [FACF]雷射鷹[/FACF]
+L05_Soundwave_HudText_megatronreturns27=按 <<UseInteract>> <<NextWeapon>> <<ChangeHandedness>> <<PressJump>> ？？？
+L06_Megatron_HudText_SignalBruticus=按 <<UseInteract>> 向 [FACF]混天豹[/FACF] 發信號
+L06_Megatron_HudText_SignalShockwave=按 <<UseInteract>> 向 [FACF]震盪波[/FACF] 發信號
+L06_Megatron_HudText_SignalSoundwave=按 <<UseInteract>> 向 [FACF]音波[/FACF] 發信號
+L08_Grimlock_HudText_StartCharacterSwap=按 <<UseInteract>> 放置熱核炸藥包
+L08_Grimlock_HudText_HackSentry1=已駭入 1/5 座哨戒砲
+L08_Grimlock_HudText_HackSentry2=已駭入 2/5 座哨戒砲
+L08_Grimlock_HudText_HackSentry3=已駭入 3/5 座哨戒砲
+L08_Grimlock_HudText_HackSentry4=已駭入 4/5 座哨戒砲
+L08_Grimlock_HudText_HackSentry5=已駭入 5/5 座哨戒砲
+L08_Grimlock_HudText_Melee=連續按 <<Melee>> 進行近戰攻擊
+L08_Grimlock_HudText_DirectionalMelee=按住 <<Melee>> 時用 <<MoveBind0>> 決定近戰攻擊方向
+L08_Grimlock_HudText_Shield=按住 <<Block>> 舉起護盾
+L08_Grimlock_HudText_ShieldBash=按住 <<Block>> 時按 <<Melee>> 施展盾擊
+L08_Grimlock_HudText_Execution=按 <<Execute>> 施展衝鋒處決
+L08_Grimlock_HudText_Execution2=處決可回復生命值
+L08_Grimlock_HudText_Grab=按 <<Grab>> 抓取物件與敵人
+L08_Grimlock_HudText_Throw=按 <<Grab>> 投擲物件與敵人
+L08_Grimlock_HudText_GrabAndThrow=按 <<Grab>> 抓取物件與敵人，再按 <<Grab>> 投擲
+L08_Grimlock_HudText_Sprint=按住 <<Ability1>> 衝刺
+L08_Grimlock_HudText_Transform=怒氣值全滿時，按 <<Ability0>> 變身為恐龍型態
+L08_Grimlock_HudText_Transform2=按 <<Ability0>> 變身為恐龍型態
+L08_Grimlock_HudText_DinoTutorial=連續按 <<Melee>> 進行近戰攻擊
+L08_Grimlock_HudText_DinoTutorial2=按住 <<Fire>> 使用火焰噴射器
+L08_Grimlock_HudText_DinoTutorial3=按住 <<Ability1>> 奔踏衝鋒
+L08_Grimlock_HudText_DinoTutorial4=按 <<Execute>> 施展衝鋒處決
+L08_Grimlock_HudText_Dash=按 <<Ability1>> 衝刺，閃避 [FACE]重裝兵[/FACE] 的衝鋒
+L08_Grimlock_HudText_Pillar1=用恐龍模式摧毀能量節點
+L08_Grimlock_HudText_Pillar2=用恐龍模式摧毀能量節點
+L08_Grimlock_HudText_ACKNOWLEDGE=按 <<UseInteract>> 回應 [FACF]天王星[/FACF] 並扮演 [FACE]鋼鎖[/FACE]
+L08_Grimlock_HudText_STRUGGLE=按 <<Melee>> 掙扎
+L08_Grimlock_HudText_SSGRAB=按 <<Fire>> 抓住 [FACF]天王星[/FACF]
+L08_Grimlock_HudText_SSTHROW=按 <<Fire>> 投擲 [FACF]天王星[/FACF]
+L08_Grimlock_HudText_Swoop=按 <<UseInteract>> 降下 [FACE]飛鏢[/FACE] 的力場
+L08_Grimlock_HudText_Push=按 <<UseInteract>> 推倒柱子
+L08_Grimlock_HudText_Interact01=按 <<UseInteract>> 遊玩《超級鋼鎖任務 <font face='$NumberFontWide'>64</font>》
+L08_Grimlock_HudText_Interact02=按 <<UseInteract>> 使用電腦終端機
+L08_Grimlock_HudText_Interact03=按 <<UseInteract>> 與 [FACF]嚎叫[/FACF] 交談
+L08_Grimlock_HudText_Interact04=按 <<UseInteract>> 打開防爆護盾
+L08_Grimlock_HudText_Interact05=按 <<UseInteract>> 與 [FACF]狂派士兵[/FACF] 交談
+L08_Grimlock_HudText_Interact06=按 <<UseInteract>> 互動
+L08_Grimlock_HudText_Interact07=按 <<Grab>> 抓住 [FACE]硬殼[/FACE]
+L08_Grimlock_HudText_Interact08=按 <<UseInteract>> 坐下來休息
+L08_Grimlock_HudText_Interact09=按 <<UseInteract>> <font color="#FFCC00">重新啟動</font>
+L08_Grimlock_HudText_DECLOAK=按 <<Ability0>> 解除隱形並扮演 [FACF]天王星[/FACF]
+L08_Grimlock_HudText_SHANK=按 <<Melee>> 近戰攻擊
+L08_Grimlock_HudText_Shockwave=按 <<Melee>> 咬 [FACE]震盪波[/FACE]
+L08_Grimlock_HudText_SwoopTalk=按 <<XButton>> 與 [FACF]飛鏢[/FACF] 對話
+L08_Grimlock_HudText_SnarlTalk=按 <<XButton>> 與 [FACF]嚎叫[/FACF] 對話
+L08_Grimlock_HudText_SlugTalk=按 <<XButton>> 與 [FACF]鐵渣[/FACF] 對話
+L08_Grimlock_HudText_DoorPuzzle=把燃料艙丟進門裡，啟動另一個開關
+L08_Grimlock_HudText_Swooplock_Boost=按住 <<Boost>> 加速
+L08_Grimlock_HudText_Swooplock_Hover=按住 <<Descend>> 下降
+L08_Grimlock_HudText_Swooplock_Fire=按 <<Fire>> 發射 [FACF]飛鏢[/FACF] 的迫擊砲
+L08_Grimlock_HudText_Secrets=按 <<UseInteract>> 重拾昔日榮耀
+L09_FinalFight_HudText_SoundwaveTapesLaserbeak=在機器人型態下按 <<Ability0>> 放出 [FACF]雷射鷹[/FACF]
+L09_FinalFight_HudText_SoundwaveTapesRumble=在機器人型態下按 <<Ability0>> 放出 [FACF]轟隆隆[/FACF]
+L09_FinalFight_HudText_SoundwaveCableLaunch=按 <<UseInteract>> 發射拖纜
+L09_FinalFight_HudText_SoundwaveTapesBoth=在機器人型態下按 <<Ability0>> 放出小兵
+L09_FinalFight_HudText_SoundwavePowerRoom=摧毀方舟的彈藥庫
+L09_FinalFight_HudText_JetfireTowCable=射擊拖纜以找出弱點
+L09_FinalFight_HudText_JetfireTowCable2=射擊弱點以摧毀拖纜
+L09_FinalFight_HudText_JetfireBoost=按住 <<Boost>> 加速
+L09_FinalFight_HudText_JetfireGravity=按 <<Transform>> 變形並使用 [FACF]天火[/FACF] 的火箭發射器
+L09_FinalFight_HudText_BruticusGrapple=在機器人型態下按 <<Ability0>> 用鉤索攀上 [FACE]混天豹[/FACE]
+L09_FinalFight_HudText_BruticusDetach=按 <<PressJump>> 跳下
+L09_FinalFight_HudText_BruticusLure=引誘 [FACE]混天豹[/FACE] 踩上 EMP 地雷
+L09_FinalFight_HudText_BruticusYank=在機器人型態下按 <<Ability0>> 讓 [FACE]混天豹[FACE] 踉蹌
+L09_FinalFight_HudText_MegatronFire=按 <<Fire>> 發射武器
+L09_FinalFight_HudText_Melee=按 <<Melee>> 輕攻擊，按 <<Execute>> 重攻擊
+L09_FinalFight_HudText_SwordClashTap=<<Melee>> 近戰
+L09_FinalFight_HudText_TakedownPunch=<<Melee>> 近戰
+L09_FinalFight_HudText_Airstrike=按 <<Ability0>> 進入瞄準模式，再按 <<Confirm>> 指揮砲擊
+L09_FinalFight_HudText_LastChance=<font color="#FFCC00">警告：</font>顯像一號即將離線。這是你最後的購買機會！
+L09_HudText_ChooseSides=按 <<ChooseOption1>> 選擇 <font color="#d6b5ff">密卡登</font>，或按 <<ChooseOption2>> 選擇 <font color="#FF6666">柯博文</font>
+DefaultCurrencyReceptacle=需要覆寫貨幣接收器的說明
+Doors=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以開啟大門
+Upgrade=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以前往武器升級中心
+Lab=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以開啟診斷實驗室
+Alley=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以開啟巷弄
+Courtyard=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以前往中庭
+Autobase=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以前往博派基地
+Skywalk=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以前往空中步道
+Basement=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以前往地下室
+RoxSentry=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以啟動防禦哨戒砲
+Observe=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以開啟觀景台
+UpperCorr=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以開啟西側氣密門
+LowerCorr=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以開啟東側氣密門
+Repair=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以開啟維修灣
+Airlock=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以開啟燃燒室
+Control=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以開啟控制中心
+Drones=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以破壞保全無人機
+Override=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以覆寫安全門
+Intercooler=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以開啟補給碉堡 Alpha
+RechargerB=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以開啟補給碉堡 Beta
+AirStrike=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以前往空襲指揮站
+Pulsar=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以前往叛徒入口
+Bridge=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以前往艦橋
+East=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以前往東側樓梯間
+West=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以前往西側樓梯間
+Harvest=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以前往角鬥士入口
+WepUpgrade=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以升級武器（階級 `t：`d）
+Flamer=按 <<UseInteract>> 以 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 啟動火焰噴射器
+GunShip=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以呼叫砲艇支援
+Guard=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以開啟守衛營房
+Scrap=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以開啟軍械庫
+Fuel=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以開啟燃料儲存槽
+Toxic=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以開啟有毒廢料儲存槽
+Loft=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以前往閣樓
+Bunker=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以前往廢棄碉堡
+Structure=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以開啟廢棄建築
+Goop=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以填滿廢料坑
+Elec=按 <<UseInteract>> 存入 <font face='$NumberFontWide' color="#FFCC00">*`i</font> 單位的 <font face='$NumberFontWide' color='#00FFFF'>*`c</font> 以啟動電網
+[Objectives]
+L01_Exodus_OBJ01=跟隨視網膜掃描器
+L01_Exodus_OBJ02=守住大橋
+L01_Exodus_OBJ03=重新啟動維修升降梯
+L01_Exodus_OBJ04=摧毀升降梯鎖
+L01_Exodus_OBJ05=重新啟動防禦網
+L01_Exodus_OBJ06=趕往柯博文身邊
+L01_Exodus_OBJ07=與博派士兵重新集結
+L01_Exodus_OBJ08=一路奮戰到柯博文身邊
+L02a_DefendTheArk_OBJ01=返回博派城市大門
+L02a_DefendTheArk_OBJ02=進入博派城市
+L02a_DefendTheArk_OBJ03=協助飛輪
+L02a_DefendTheArk_OBJ04=前往軍械庫並使用顯像一號
+L02a_DefendTheArk_OBJ05=跟隨戰戟前往神經中樞
+L02a_DefendTheArk_OBJ06=守住神經中樞
+L02a_DefendTheArk_OBJ07=移除狂派爆破裝置
+L02a_DefendTheArk_OBJ08=與感知器會合
+L02a_DefendTheArk_OBJ09=修復受損的分子保險絲
+L02a_DefendTheArk_OBJ10=前往砲擊控制中心
+L02a_DefendTheArk_OBJ11=擊敗狂派跳躍者
+L02a_DefendTheArk_OBJ12=啟動離子噴流
+L02a_DefendTheArk_OBJ13=啟動長程砲擊
+L02a_DefendTheArk_OBJ14=摧毀狂派掠奪者
+L02a_DefendTheArk_OBJ15=將電力改送至引擎室
+L02a_DefendTheArk_OBJ16=前往飛行甲板
+L02a_DefendTheArk_OBJ17=尋找中子砲控制裝置
+L02a_DefendTheArk_OBJ18=摧毀狂派運輸艦
+L02a_DefendTheArk_OBJ19=啟動中子砲
+L02a_DefendTheArk_OBJ20=取得中子砲控制權
+L02a_DefendTheArk_OBJ21=摧毀狂派戰車
+L02a_DefendTheArk_OBJ22=找出移動牆的來源
+L02a_DefendTheArk_OBJ23=啟動最後防禦
+L02b_DestroyAllMortars_OBJ01=帶領猛大帥前往第一門次元扭曲砲
+L02b_DestroyAllMortars_OBJ02=摧毀所有狂派跳躍者
+L02b_DestroyAllMortars_OBJ03=摧毀第一門次元扭曲砲
+L02b_DestroyAllMortars_OBJ04=前往第二門次元扭曲砲
+L02b_DestroyAllMortars_OBJ05=調查墜毀的博派運輸艦
+L02b_DestroyAllMortars_OBJ06=摧毀狂派掠奪者
+L02b_DestroyAllMortars_OBJ07=與博派生還者會合
+L02b_DestroyAllMortars_OBJ08=守住博派墜機地點
+L02b_DestroyAllMortars_OBJ09=接近第二門次元扭曲砲
+L02b_DestroyAllMortars_OBJ10=摧毀第二門次元扭曲砲
+L02b_DestroyAllMortars_OBJ11=前往最後一門次元扭曲砲
+L02b_DestroyAllMortars_OBJ12=前往艦橋
+L02b_DestroyAllMortars_OBJ13=肅清艦橋上的所有狂派
+L02b_DestroyAllMortars_OBJ14=摧毀最後一門次元扭曲砲
+L02b_DestroyAllMortars_OBJ15=找到進入次元扭曲砲控制室的方法
+L02b_DestroyAllMortars_OBJ16=摧毀密卡登
+L03a_EyeOfTheStorm_OBJ1=高空跳傘進入鏽海
+L03a_EyeOfTheStorm_OBJ2=跟隨爵士穿越鏽蝕風暴
+L03a_EyeOfTheStorm_OBJ3=調查墜落的運輸艦
+L03a_EyeOfTheStorm_OBJ4=追蹤鋼鎖的足跡
+L03a_EyeOfTheStorm_OBJ5=啟動隱形裝置
+L03a_EyeOfTheStorm_OBJ6=處決狂派士兵
+L03a_EyeOfTheStorm_OBJ7=在殘骸上放置熱核炸藥包
+L03a_EyeOfTheStorm_OBJ8=變形並進入通道
+L03a_EyeOfTheStorm_OBJ9=潛行穿越鏽海設施，尋找鋼鎖的足跡
+L03a_EyeOfTheStorm_OBJ10=潛行前往起重機控制室
+L03a_EyeOfTheStorm_OBJ11=搭乘垃圾壓縮機前往控制室
+L03a_EyeOfTheStorm_OBJ12=啟動起重機控制面板
+L03a_EyeOfTheStorm_OBJ13=搭乘起重機跨越能量晶廢料
+L03a_EyeOfTheStorm_OBJ14=在狂派攻擊中生存
+L03a_EyeOfTheStorm_OBJ15=撤退到安全處
+L03a_EyeOfTheStorm_OBJ16=繼續搜索
+L03a_EyeOfTheStorm_OBJ17=在遠古陵墓中搜索鋼鎖的足跡
+L03a_EyeOfTheStorm_OBJ18=消滅狂派守護者
+L03a_EyeOfTheStorm_OBJ19=繼續在遠古陵墓中搜索
+L03a_EyeOfTheStorm_OBJ20=避開狂派安全閘門
+L03a_EyeOfTheStorm_OBJ21=啟動遠古科技
+L03a_EyeOfTheStorm_OBJ22=探索地圖室
+L03a_EyeOfTheStorm_OBJ23=潛行穿越遠古陵墓
+L03a_EyeOfTheStorm_OBJ24=追蹤鋼鎖留下的破壞痕跡
+L03a_EyeOfTheStorm_OBJ25=繼續追蹤鋼鎖的足跡
+L03a_EyeOfTheStorm_OBJ26=在鏽蝕風暴中搜索爵士
+L03a_EyeOfTheStorm_OBJ27=消滅狂派守護者以接近爵士
+L03a_EyeOfTheStorm_OBJ28=從狂派守護者手中救出爵士
+L03a_EyeOfTheStorm_OBJ29=解救爵士
+L03a_EyeOfTheStorm_OBJ30=跟隨爵士逃離陵墓
+L03a_EyeOfTheStorm_OBJ31=消滅狂派狙擊手
+L03a_EyeOfTheStorm_OBJ32=逃離陵墓
+L03a_EyeOfTheStorm_OBJ33=在陵墓坍塌處放置熱核炸藥包
+L03a_EyeOfTheStorm_OBJ34=追蹤鋼鎖留下的破壞痕跡
+L03a_EyeOfTheStorm_OBJ35=找出求救訊號的來源
+L03a_EyeOfTheStorm_OBJ36=在控制室與爵士會合
+L03a_EyeOfTheStorm_OBJ37=示意爵士裝載炸彈
+L03a_EyeOfTheStorm_OBJ38=護送炸彈前往艙門
+L03a_EyeOfTheStorm_OBJ39=在炸彈上放置熱核炸藥包
+L03b_CutAndRun_OBJ1=定位博派求救訊號
+L03b_CutAndRun_OBJ2=搜索鋼鎖小隊的遺骸
+L03b_CutAndRun_OBJ3=在昆蟲金剛蟲潮中生存
+L03b_CutAndRun_OBJ4=找條出路
+L03b_CutAndRun_OBJ5=逃離劇毒廢料坑
+L03b_CutAndRun_OBJ6=救出跳崖者
+L03b_CutAndRun_OBJ7=繼續鋼鎖的神秘任務
+L03b_CutAndRun_OBJ8=揭開能量晶工廠的真相
+L03b_CutAndRun_OBJ9=跨越工廠護城河
+L03b_CutAndRun_OBJ10=應付狂派的伏擊
+L03b_CutAndRun_OBJ11=在中央控制亭尋找出口
+L03b_CutAndRun_OBJ12=排除泰坦運輸裝置的卡榥
+L03b_CutAndRun_OBJ13=打斷泰坦的支撐鍊
+L03b_CutAndRun_OBJ14=逃離工廠護城河
+L03b_CutAndRun_OBJ15=潛入狂派掌控的能量晶工廠
+L03b_CutAndRun_OBJ16=一路殺向維修隧道
+L03b_CutAndRun_OBJ17=潛行穿越能量晶工廠
+L03b_CutAndRun_OBJ18=在狂派陷阱中生存
+L03b_CutAndRun_OBJ19=支援跳崖者
+L03b_CutAndRun_OBJ20=用鉤索拉住鏽蝕管路搭成橋
+L03b_CutAndRun_OBJ21=繼續搜索能量晶工廠
+L03b_CutAndRun_OBJ22=闖入工廠控制中心
+L03b_CutAndRun_OBJ23=重新接上工廠實驗室的電力
+L03b_CutAndRun_OBJ24=調查工廠內部高塔
+L03b_CutAndRun_OBJ25=在跳崖者停用太空橋時保護他
+L03b_CutAndRun_OBJ26=在自毀程序啟動期間生存下來
+L03b_CutAndRun_OBJ27=放置熱核炸藥包開闢出口
+L03b_CutAndRun_OBJ28=衝出崩毀中的太空橋設施
+L04a_BridgeAssault_OBJ1=跟隨爆炸穿越峽谷
+L04a_BridgeAssault_OBJ2=摧毀隧道門
+L04a_BridgeAssault_OBJ3=射擊地雷
+L04a_BridgeAssault_OBJ4=跟上爆炸
+L04a_BridgeAssault_OBJ5=摧毀哨戒砲塔
+L04a_BridgeAssault_OBJ6=找到通過博派安全檢查站的方法
+L04a_BridgeAssault_OBJ7=摧毀安全門
+L04a_BridgeAssault_OBJ8=摧毀隧道門
+L04a_BridgeAssault_OBJ9=在艦橋與轟天雷會合
+L04a_BridgeAssault_OBJ10=停用保護橋樑支撐的護盾
+L04a_BridgeAssault_OBJ11=找到進入控制塔的方法
+L04a_BridgeAssault_OBJ12=進入控制塔
+L04a_BridgeAssault_OBJ13=尋找穩定控制裝置
+L04a_BridgeAssault_OBJ14=擊敗泰坦
+L04a_BridgeAssault_OBJ15=在最後支撐點設置爆破裝置
+L04a_BridgeAssault_OBJ16=遠離艦橋
+L04b_StopTheTransport_OBJ12=摧毀車輪以攔停運輸車
+L04b_StopTheTransport_OBJ13=找到跨越酸池的方法
+L04b_StopTheTransport_OBJ14=殲滅博派部隊
+L04c_FlyingFortress_OBJ15=用鉤索跨越運輸艦走道
+L04c_FlyingFortress_OBJ16=停用擋路的噴射引擎
+L04c_FlyingFortress_OBJ17=在外側艙門設置爆破裝置
+L04c_FlyingFortress_OBJ18=抵達第一門防空砲
+L04c_FlyingFortress_OBJ19=停用保護砲彈艙的護盾
+L04c_FlyingFortress_OBJ20=用鉤索打開砲彈艙柵門，摧毀砲彈
+L04c_FlyingFortress_OBJ21=引爆供給防空砲的彈藥
+L04c_FlyingFortress_OBJ22=前往運輸艦另一側
+L04c_FlyingFortress_OBJ23=抵達第二門防空砲
+L04c_FlyingFortress_OBJ24=找出其他停用防空砲控制裝置的方法
+L04c_FlyingFortress_OBJ25=摧毀防空砲
+L04c_FlyingFortress_OBJ26=摧毀甲板哨戒砲
+L04c_FlyingFortress_OBJ27=突破控制艦橋的牆壁
+L05_Soundwave_OBJ01=恢復組裝系統的電力
+L05_Soundwave_OBJ02=重建並重新啟動密卡登
+L05_Soundwave_OBJ03=與天王星對質
+L05_Soundwave_OBJ04=與震盪波交談
+L05_Soundwave_OBJ05=登上運輸艦
+L06_Megatron_OBJ00=與音波會合
+L06_Megatron_OBJ01=突破博派防禦
+L06_Megatron_OBJ02=進入鐵堡
+L06_Megatron_OBJ03=尋找鐵甲龍
+L06_Megatron_OBJ04=重鑄鐵甲龍
+L08_Grimlock_OBJ00=調查異常現象
+L08_Grimlock_OBJ0B=離開安全塔
+L08_Grimlock_OBJ01=在震盪波之塔放置三枚 EMP
+L08_Grimlock_OBJ02=在震盪波之塔再放置兩枚 EMP
+L08_Grimlock_OBJ03=在震盪波之塔再放置一枚 EMP
+L08_Grimlock_OBJ04=引爆 EMP
+L08_Grimlock_OBJ05=潛入鋼鎖的牢房
+L08_Grimlock_OBJ06=說服鋼鎖加入你
+L08_Grimlock_OBJ10=尋找飛鏢
+L08_Grimlock_OBJ10B=使用狂派人體掃描器深入實驗室
+L08_Grimlock_OBJ10C=尋找飛鏢
+L08_Grimlock_OBJ11=釋放飛鏢
+L08_Grimlock_OBJ12=尋找鐵渣的艙房
+L08_Grimlock_OBJ13=追蹤鐵渣
+L08_Grimlock_OBJ14=尋找嚎叫
+L08_Grimlock_OBJ15=殺光昆蟲金剛
+L08_Grimlock_OBJ16=釋放嚎叫
+L08_Grimlock_OBJ17=前往太空橋
+L08_Grimlock_OBJ18=阻止震盪波並停用太空橋
+L08_Grimlock_OBJ19=快逃！
+L08_Grimlock_OBJ20=探索天文台
+L08_Grimlock_OBJ21=打開防爆護盾門
+L08_Grimlock_OBJ22=協助鐵渣檢查能量讀數
+L08_Grimlock_OBJ23=與柯博文交談
+L08_Grimlock_OBJ24=關閉防爆護盾門
+L08_Grimlock_OBJ25=摧毀控制台以降下能量護盾
+L08_Grimlock_OBJ26=摧毀控制台以降下能量護盾
+L09_Soundwave_OBJ01=沿著拖纜潛入方舟
+L09_Soundwave_OBJ02=彈出雷射鷹切開艙門
+L09_Soundwave_OBJ03=彈出轟隆隆自衛
+L09_Soundwave_OBJ04=肅清剩餘的博派
+L09_Soundwave_OBJ05=進入動力室
+L09_Soundwave_OBJ06=破壞方舟的外部加農砲
+L09_Jetfire_OBJ01=摧毀拖纜
+L09_Bruticus_OBJ01=一路殺向主引擎
+L09_Jazz_OBJ01=擊敗混天豹
+[TnPointOfInterest]
+KeyString=<<Focus>> 專注
+[PointOfInterest]
+TestDescriptionKey=測試說明
+L02a_POI_Teletran=顯像一號商店
+L02a_POI_DecDetpack=狂派爆破裝置
+L02a_POI_Dropship=狂派運輸艦
+L02a_POI_TurretControls=砲塔控制裝置
+L02a_POI_Leaper=狂派跳躍者
+L02a_POI_Perceptor=感知器
+L02a_POI_UpperWalkwayAccess=上層走道入口
+L02a_POI_IonVent=離子噴流
+L02a_POI_ArtilleryControl1=砲擊控制裝置
+L02a_POI_Marauder=狂派掠奪者
+L02a_POI_EngineRoomAccess=引擎室入口
+L02a_POI_Shotgunner=狂派霰彈兵
+L02a_POI_Ark=博派方舟
+L02a_POI_AutobotDefenders=博派防衛者
+L02a_POI_Starscream=天王星
+L02a_POI_TransformingGun2=賽博加農砲
+L02a_POI_HoloMegatron=密卡登全像投影
+L02a_POI_CoreAccess=核心入口
+L02b_POI_Leaper=狂派跳躍者
+L02b_POI_MortarTower=狂派次元扭曲砲
+L02b_POI_Metroplex=猛大帥
+L02b_POI_RocketLauncher=熱能火箭發射器
+L02b_POI_CrashSite=墜機地點
+L02b_POI_Warpath=戰戟
+L02b_POI_DecepticonAssault=狂派突擊
+L03a_POI_Jazz=爵士
+L03a_POI_Decepticon=狂派
+L03a_POI_???=？？？
+L03a_POI_Trash=垃圾壓縮機
+L03a_POI_TombReinforcements=狂派增援
+L03b_POI_SwarmerBreakin=儲槽破裂
+L03b_POI_GrappleLedge=鉤索點
+L03b_POI_LakeExit=鉤索平台
+L03b_POI_BlockedGear=卡住的齒輪
+L03b_POI_Shotgunners=闖入點
+L03b_POI_CliffSnipers=協助跳崖者
+L03b_POI_SpaceBridgeTower=神祕高塔
+L03b_POI_CliffSwarmerLab=尋找跳崖者
+L03b_POI_SniperExit=鬆脫管路
+L03b_POI_SpaceBridgeDoorPulley=門滑輪
+L03b_POI_SpaceBridgeFacilityVent=鏽蝕通風口
+L03b_POI_Swarmers=昆蟲金剛蟲群
+L03b_POI_Spitter=昆蟲金剛噴吐者
+L03b_POI_Supply=補給站
+L03b_POI_DetPack=熱核炸藥包
+L04c_POI_SabotagedControls=遭破壞的護盾產生器控制裝置
+L04c_POI_CombaticonDropship=戰鬥金剛運輸艦
+L05_Megatron_POI01=雷射鷹
+L05_Megatron_POI02=轟隆隆
+L06_Megatron_POI01=博派運輸艦
+L06_Megatron_POI010=戰鬥金剛
+L06_Megatron_POI011=混天豹
+L06_Megatron_POI015=博派撤離
+L06_Megatron_POI05=博派泰坦
+L06_Megatron_POI03=鐵甲龍軀幹組件
+L06_Megatron_POI04=鐵甲龍腿部組件
+L06_Megatron_POI06=鐵甲龍頭部組件
+L06_Megatron_POI15=音波
+L08_Grimlock_POI01=昆蟲金剛重裝兵
+L08_Grimlock_POI02=反衝
+L08_Grimlock_POI03=昆蟲金剛蟲群
+L08_Grimlock_POI04=飛鏢
+L08_Grimlock_POI05=鐵渣
+L08_Grimlock_POI06=彈片
+L08_Grimlock_POI07=嚎叫
+L08_Grimlock_POI08=警報器
+L08_Grimlock_POI09=安全網關閉中
+L08_Grimlock_POI10=震盪波與昆蟲金剛
+L08_Grimlock_POI11=維修通道
+L08_Grimlock_POI12=太空橋
+L08_Grimlock_POI13=昆蟲金剛噴吐者
+L08_Grimlock_POI14=狂派跳躍者
+L08_Grimlock_POI15=震盪波
+L09_FinalFight_POI01=轟隆隆
+L09_FinalFight_POI02=雷射鷹
+L09_FinalFight_POI03=博派士兵
+L09_FinalFight_POI04=飛行金剛
+[MetroplexActions]
+PunchAThing=重擊
+ShootAThing=射擊
+ExplodeAThing=火箭打擊
+[TnGameMessage]
+JoinedGameString=`k 加入了遊戲
+LeftGameString=`k 離開了遊戲
+[TnMultiplayerFriendScores]
+PassedMessage=你在排行榜上超越了 `p
+[TnKillStreakMessage]
+LocalStreakerMessage=`n 連續擊殺！
+RemoteStreakerMessage=`k 正創下 `n 連續擊殺！
+[TnDeathMessage]
+HeadShotString=`k [Headshot] `o
+[TnKillStreakEndedMessage]
+KillStreakEnded=`k 終結了 `o 的連續擊殺
+[TnMultiKillMessage]
+MultiKillMessages[0]=多重擊殺！（3）
+MultiKillMessages[1]=狂暴擊殺！（5）
+MultiKillMessages[2]=究極擊殺！（7）
+[TnKillsRemainingMessage]
+SingleKillRemainingString=`k 還差一次擊殺！
+KillsRemainingString=`k 還差 `n 次擊殺！
+[TnSeeEnemyObjectiveMarkersMessage]
+FriendlyTeamMessage=Mark-0 軌道信標已啟動
+EnemyTeamMessage=敵方軌道偵察信標已啟動
+[TnRefillTeamAmmoMessage]
+FriendlyTeamMessage=彈藥補充程序已啟動
+[TnObjectiveMarkerTypeTransformerCampaign]
+DownedEnemyLabel=救起
+AttackDroneName=C.L.U.T.C.H.
+[TnObjectiveMarkerTypeObjective]
+DistanceLabel=`d
+;AmmoBeaconCaption=Ammo Beacon
+[TnKingOfTheHillMessage]
+KOTHMessages[0]=博派已佔領節點
+KOTHMessages[1]=狂派已佔領節點
+KOTHMessages[2]=節點爭奪中
+KOTHMessages[3]=作用中節點已變更
+[TnFlagMessage]
+FactionName[0]=博派[Autobot]
+FactionName[1]=狂派[Decepticon]
+DisplayMessages[0]=`k 奪取了 `f 旗幟
+DisplayMessages[1]=`k 奪取了 `f 旗幟
+DisplayMessages[2]=`k 放下了 `f 旗幟
+DisplayMessages[3]=`k 佔領了 `f 旗幟
+DisplayMessages[4]=`f 旗幟已歸還
+[TnPickupMessage]
+LocalPickupMessages[0]=雙倍傷害
+LocalPickupMessages[1]=技能充能
+LocalPickupMessages[2]=生命值回復
+LocalPickupMessages[3]=經驗值加倍
+RemotePickupMessages[0]=`k 拾取了雙倍傷害
+RemotePickupMessages[1]=`k 拾取了技能充能
+RemotePickupMessages[2]=`k 拾取了生命值回復
+RemotePickupMessages[3]=`k 拾取了經驗值加倍
+[TnRolloutMessage]
+WaypointChangedMessage=新導航點已啟用
+[TnSurvivalWaveStartMessage]
+NewWave=第 `n 波開始
+[TnPlayerLevelUpMessage]
+LevelUpMessage=`p 現在是 `l 級 `s
+[TnGameTypeMessageDM]
+GameTypeMessage=死鬥
+[TnGameTypeMessageTDM]
+GameTypeMessage=團隊死鬥
+[TnGameTypeMessageKOTH]
+GameTypeMessage=權力爭奪
+[TnObjectiveMarkerTypeKingOfTheHill]
+CaptureLabel=佔領
+DefendLabel=防守
+[TnObjectiveMarkerTypeFlagPoint]
+FriendlyFlagHomeText=防守
+FriendlyFlagHomeWithFlagText=佔領
+FriendlyFlagAwayWithFlagText=等待
+EnemyFlagHomeText=奪取
+[TnObjectiveMarkerTypeFlag]
+FriendlyFlagCarriedText=擊殺
+FriendlyFlagDroppedText=歸還
+EnemyFlagCarriedText=護送
+EnemyFlagDroppedText=奪取
+[TnGameTypeMessageDOM]
+GameTypeMessage=征服
+[TnObjectiveMarkerTypeDomination]
+CaptureText=佔領
+DefendText=防守
+[TnObjectiveMarkerTypeHeadHunterReturnPoint]
+ReturnText=歸還
+[TnGameTypeMessageOMF]
+GameTypeMessage=一決勝負
+[TnKingOfTheHillZoneBase]
+MarkerString=作用中節點
+[TnRolloutWaypointBase]
+WayPointMarkerDescription=快來這裡！
+[TnWeapon]
+ItemName=缺少武器，需在 TransContent.int 中加入項目
+[DamageType]
+DeathString=`k 摧毀了 `o
+Suicide=[Suicide]`o
+[DmgType_Suicided]
+DeathString=[Suicide]`o
+FeSuicide=[Suicide]`o
+Suicide=[Suicide]`o
+[TnDamageType]
+DeathString=`k 摧毀了 `o
+FeSuicide=[Suicide]`o
+Suicide=[Suicide]`o
+[TnDamageTypeMelee]
+DeathString=`k [Melee] `o
+Suicide=[Suicide]`o[Melee]
+[TnDamageTypeWeakMelee]
+DeathString=`k [Melee] `o
+Suicide=[Suicide]`o[Melee]
+[TnDamageTypeCarMachineGun]
+DeathString=`k [Car] `o
+Suicide=[Suicide]`o[Car]
+[TnDamageTypeTruckRocket]
+DeathString=`k [Truck] `o
+Suicide=[Suicide]`o[Truck]
+[TnDamageTypeTankShell]
+DeathString=`k [Tank] `o
+Suicide=[Suicide]`o[Tank]
+[TnDamageTypePlaneRocket]
+DeathString=`k [Jet] `o
+Suicide=[Suicide]`o[Jet]
+[TnDamageTypeSawBlade]
+DeathString=`k [SawBlade] `o
+Suicide=[Suicide]`o[SawBlade]
+[TnDamageTypeSawbladeMelee]
+DeathString=`k [SawBladeMelee] `o
+Suicide=[Suicide]`o[SawBladeMelee]
+[TnDamageTypeBazooka]
+DeathString=`k [Bazooka] `o
+Suicide=[Suicide]`o[Bazooka]
+[TnDamageTypeHeavyPistol]
+DeathString=`k [HvyPistol] `o
+Suicide=[Suicide]`o[HvyPistol]
+[TnDamageTypePlasmaCannon]
+DeathString=`k [PlasCannon] `o
+Suicide=[Suicide]`o[PlasCannon]
+[TnDamageTypeGrenadeLauncher]
+DeathString=`k [GrenLaunch] `o
+Suicide=[Suicide]`o[GrenLaunch]
+[TnDamageTypeHeavyMG]
+DeathString=`k [HvyMG] `o
+Suicide=[Suicide]`o[HvyMG]
+[TnDamageTypeDualHeavyMG]
+DeathString=`k [DualHvyMG] `o
+Suicide=[Suicide]`o[DualHvyMG]
+[TnDamageTypeAssaultRifle]
+DeathString=`k [AssRifle] `o
+Suicide=[Suicide]`o[AssRifle]
+[TnDamageTypeAssaultRifleSlow]
+DeathString=`k [AssRifle] `o
+Suicide=[Suicide]`o[AssRifle]
+[TnDamageTypeIonBlaster]
+DeathString=`k [IonBlast] `o
+Suicide=[Suicide]`o[IonBlast]
+[TnDamageTypeBurstRifle]
+DeathString=`k [BrstRifle] `o
+Suicide=[Suicide]`o[BrstRifle]
+[TnDamageTypeHomingRocket]
+DeathString=`k [HmgRocket] `o
+Suicide=[Suicide]`o[HmgRocket]
+[TnDamageTypeEmpShotgun]
+DeathString=`k [EMPShotgun] `o
+Suicide=[Suicide]`o[EMPShotgun]
+[TnDamageTypeShotgun]
+DeathString=`k [Shotgun] `o
+Suicide=[Suicide]`o[Shotgun]
+[TnDamageTypeFireShotgun]
+DeathString=`k [FireShotgun] `o
+Suicide=[Suicide]`o[FireShotgun]
+[TnDamageTypeFireDot]
+DeathString=`k [FireDot] `o
+Suicide=[Suicide]`o[FireDot]
+[TnDamageTypeDrainGun]
+DeathString=`k [DrainGun] `o
+Suicide=[Suicide]`o[DrainGun]
+[TnDamageTypeChainBeam]
+DeathString=`k [ChainBeam] `o
+Suicide=[Suicide]`o[ChainBeam]
+[TnDamageTypeSniperRifle]
+DeathString=`k [SnprRifle] `o
+Suicide=[Suicide]`o[SnprRifle]
+[TnDamageTypeFlakGrenade]
+DeathString=`k [FragGren] `o
+Suicide=[Suicide]`o[FragGren]
+[TnDamageTypeSlow]
+DeathString=`k [Slow] `o
+Suicide=[Suicide]`o[Slow]
+[TnDamageTypeHoverGroundPound]
+DeathString=`k [GroundPound] `o
+Suicide=[Suicide]`o[GroundPound]
+[TnDamageTypeClusterBomb]
+DeathString=`k [ClusterBomb] `o
+Suicide=[Suicide]`o[ClusterBomb]
+[TnDamageTypeKamikazeMine]
+DeathString=`k [KamiMine] `o
+Suicide=[Suicide]`o[KamiMine]
+[TnDamageTypeRammed]
+DeathString=`k [Ram] `o
+Suicide=[Suicide]`o[Ram]
+[TnDamageTypeShockwave]
+DeathString=`k [Shockwave] `o
+Suicide=[Suicide]`o[Shockwave]
+[TnDamageTypeDrain]
+DeathString=`k [Drain] `o
+Suicide=[Suicide]`o[Drain]
+[TnDamageTypeDownedDrain]
+DeathString=[Suicide]`o
+Suicide=[Suicide]`o
+[TnDamageTypeSentryGun]
+DeathString=`k [Sentry] `o
+Suicide=[Suicide]`o[Sentry]
+[TnDamageTypeSentryRocket]
+DeathString=`k [Sentry] `o
+Suicide=[Suicide]`o[Sentry]
+[TnDamageTypeHeavyRocketTurret]
+DeathString=`k [HvyTurret] `o
+Suicide=[Suicide]`o[HvyTurret]
+[TnDamageTypeRocketTemp]
+DeathString=`k [Rocket] `o
+Suicide=[Suicide]`o[Rocket]
+[TnDamageTypeMangaRocketSoldier]
+DeathString=`k [Rocket] `o
+[TnDamageTypeExplodeOnDeath]
+DeathString=`k [Suicide] `o
+[TnDamageTypeMartyrGrenade]
+DeathString=`k [KamiMine] `o
+Suicide=[Suicide]`o[KamiMine]
+[TnDamageTypeGatlingGun]
+DeathString=`k [HvyTurret] `o
+Suicide=[Suicide]`o[HvyTurret]
+[TnDamageTypeHeavyIonBlaster]
+DeathString=`k [HvyTurret] `o
+Suicide=[Suicide]`o[HvyTurret]
+[TnDamageTypeEnvironment]
+DeathString=`k 摧毀了 `o
+Suicide=[Suicide] `o
+[TnDamageTypeEnvironmentNoDowned]
+DeathString=`k 摧毀了 `o
+Suicide=[Suicide] `o
+[TnDamageTypeTracerDart]
+DeathString=`k [TracerDart] `o
+[TnDamageTypeCorrosion]
+DeathString=`k [Corrosion] `o
+[TnDamageTypeGravityBomb]
+DeathString=`k [GravBomb] `o
+Suicide=[Suicide] `o [GravBomb]
+[CustomCar TnDataProvider_Chassis]
+FriendlyName=自訂滲透者
+FriendlyIconicName=自訂滲透者
+[CustomScientist TnDataProvider_Chassis]
+FriendlyName=自訂科學家
+FriendlyIconicName=自訂科學家
+[CustomSoldier TnDataProvider_Chassis]
+FriendlyName=自訂泰坦
+FriendlyIconicName=自訂泰坦
+[CustomLeader TnDataProvider_Chassis]
+FriendlyName=自訂毀滅者
+FriendlyIconicName=自訂毀滅者
+[ScoutArmorSet1 TnDataProvider_ArmorSet]
+FriendlyName=大黃蜂
+Description=
+[ScoutHead1 TnDataProvider_Part]
+FriendlyName=偵察
+;Description=EMP Flash Bang doesn't blind user
+[ScoutChest1 TnDataProvider_Part]
+FriendlyName=偵察
+;Description=10% armor out cloak 5 sec
+[ScoutArmUp1 TnDataProvider_Part]
+FriendlyName=偵察
+;Description=Increases EMP Flash Bang radius
+[ScoutArmLo1 TnDataProvider_Part]
+FriendlyName=偵察
+;Description=Gives Melee damage bonus when attacking from behind
+[ScoutLegs1 TnDataProvider_Part]
+FriendlyName=偵察
+;Description=Grants faster footspeed
+[ScoutWheels1 TnDataProvider_Part]
+FriendlyName=偵察
+[ScoutArmorSet2 TnDataProvider_ArmorSet]
+FriendlyName=崩壞
+Description=注入光子繞射超金屬，提升載具裝甲。
+[ScoutHead2 TnDataProvider_Part]
+FriendlyName=破壞者
+[ScoutChest2 TnDataProvider_Part]
+FriendlyName=破壞者
+;Description=No blind from own flashbang
+[ScoutArmUp2 TnDataProvider_Part]
+FriendlyName=破壞者
+;Description=10% fb radius
+[ScoutArmLo2 TnDataProvider_Part]
+FriendlyName=破壞者
+;Description=15% debuff time
+[ScoutLegs2 TnDataProvider_Part]
+FriendlyName=破壞者
+;Description=No slow from own flashbang
+[ScoutWheels2 TnDataProvider_Part]
+FriendlyName=破壞者
+[ScoutArmorSet4 TnDataProvider_ArmorSet]
+FriendlyName=斯偉伯
+Description=
+[ScoutHead4 TnDataProvider_Part]
+FriendlyName=遊俠
+;Description=1.25xp Gain
+[ScoutChest4 TnDataProvider_Part]
+FriendlyName=遊俠
+;Description=Racer Vehicle
+[ScoutArmUp4 TnDataProvider_Part]
+FriendlyName=遊俠
+;Description=25% Cooldown decrease
+[ScoutArmLo4 TnDataProvider_Part]
+FriendlyName=遊俠
+;Description=50% Health delay decrease
+[ScoutLegs4 TnDataProvider_Part]
+FriendlyName=遊俠
+;Description=15% faster footspeed
+[ScoutWheels4 TnDataProvider_Part]
+FriendlyName=遊俠
+[ScoutArmorSet5 TnDataProvider_ArmorSet]
+FriendlyName=死路
+Description=
+[ScoutHead5 TnDataProvider_Part]
+FriendlyName=刺客
+[ScoutChest5 TnDataProvider_Part]
+FriendlyName=刺客
+;Description=10% armor dmg behind
+[ScoutArmUp5 TnDataProvider_Part]
+FriendlyName=刺客
+;Description=10% Melee dmg increase
+[ScoutArmLo5 TnDataProvider_Part]
+FriendlyName=刺客
+;Description=10% Melee dmg increase
+[ScoutLegs5 TnDataProvider_Part]
+FriendlyName=刺客
+;Description=10% armor dmg behind
+[ScoutWheels5 TnDataProvider_Part]
+FriendlyName=刺客
+[ScoutArmorSet6 TnDataProvider_ArmorSet]
+FriendlyName=爵士
+Description=
+[ScoutHead6 TnDataProvider_Part]
+FriendlyName=幽靈
+[ScoutChest6 TnDataProvider_Part]
+FriendlyName=幽靈
+;Description=15% F.S. increase cloaked
+[ScoutArmUp6 TnDataProvider_Part]
+FriendlyName=幽靈
+;Description=15% F.S. increase
+[ScoutArmLo6 TnDataProvider_Part]
+FriendlyName=幽靈
+;Description=15% F.S. increase cloaked
+[ScoutLegs6 TnDataProvider_Part]
+FriendlyName=幽靈
+;Description=15% F.S. increase
+[ScoutWheels6 TnDataProvider_Part]
+FriendlyName=幽靈
+[ScoutArmorSet7 TnDataProvider_ArmorSet]
+FriendlyName=千斤頂
+Description=
+[ScoutHead7 TnDataProvider_Part]
+FriendlyName=廢料匠
+[ScoutChest7 TnDataProvider_Part]
+FriendlyName=廢料匠
+[ScoutArmUp7 TnDataProvider_Part]
+FriendlyName=廢料匠
+[ScoutArmLo7 TnDataProvider_Part]
+FriendlyName=廢料匠
+;Description=15% F.S. increase cloaked
+[ScoutLegs7 TnDataProvider_Part]
+FriendlyName=廢料匠
+;Description=15% F.S. increase
+[ScoutWheels7 TnDataProvider_Part]
+FriendlyName=廢料匠
+[ScoutArmorSet8 TnDataProvider_ArmorSet]
+FriendlyName=賽道狂
+Description=
+[ScoutHead8 TnDataProvider_Part]
+FriendlyName=屠殺者
+[ScoutChest8 TnDataProvider_Part]
+FriendlyName=屠殺者
+[ScoutArmUp8 TnDataProvider_Part]
+FriendlyName=屠殺者
+[ScoutArmLo8 TnDataProvider_Part]
+FriendlyName=屠殺者
+;Description=15% F.S. increase cloaked
+[ScoutLegs8 TnDataProvider_Part]
+FriendlyName=屠殺者
+;Description=15% F.S. increase
+[ScoutWheels8 TnDataProvider_Part]
+FriendlyName=屠殺者
+[ScoutHead85 TnDataProvider_Part]
+FriendlyName=肅清者
+[ScoutHead9 TnDataProvider_Part]
+FriendlyName=掠奪者
+[ScoutHead10 TnDataProvider_Part]
+FriendlyName=潛行者
+[ScoutHead11 TnDataProvider_Part]
+FriendlyName=噴火者
+[ScoutHead12 TnDataProvider_Part]
+FriendlyName=菁英
+[ScoutArmorSet13 TnDataProvider_ArmorSet]
+FriendlyName=嚎叫
+Description=
+[ScoutHead13 TnDataProvider_Part]
+FriendlyName=公路
+[ScoutChest13 TnDataProvider_Part]
+FriendlyName=公路
+[ScoutArmUp13 TnDataProvider_Part]
+FriendlyName=公路
+[ScoutArmLo13 TnDataProvider_Part]
+FriendlyName=公路
+[ScoutLegs13 TnDataProvider_Part]
+FriendlyName=公路
+[ScientistArmorSet1 TnDataProvider_ArmorSet]
+FriendlyName=空襲
+Description=
+[ScientistArmLo1 TnDataProvider_Part]
+FriendlyName=保護者
+[ScientistArmUp1 TnDataProvider_Part]
+FriendlyName=保護者
+;Description=Take reduced damage when healing teammates with the Repair Ray
+[ScientistChest1 TnDataProvider_Part]
+FriendlyName=保護者
+[ScientistHead1 TnDataProvider_Part]
+FriendlyName=保護者
+;Description=Decreases health regeneration delay
+[ScientistLegs1 TnDataProvider_Part]
+FriendlyName=保護者
+[ScientistWings1 TnDataProvider_Part]
+FriendlyName=保護者
+[ScientistArmorSet2 TnDataProvider_ArmorSet]
+FriendlyName=旋風
+Description=讓科學家職業擁有更快的移動速度。
+[ScientistArmLo2 TnDataProvider_Part]
+FriendlyName=先鋒
+[ScientistArmUp2 TnDataProvider_Part]
+FriendlyName=先鋒
+;Description=Increases duration of Healing Grenade.
+[ScientistChest2 TnDataProvider_Part]
+FriendlyName=先鋒
+[ScientistHead2 TnDataProvider_Part]
+FriendlyName=先鋒
+;Description=Gives health for every kill.
+[ScientistLegs2 TnDataProvider_Part]
+FriendlyName=先鋒
+[ScientistWings2 TnDataProvider_Part]
+FriendlyName=先鋒
+[ScientistArmorSet3 TnDataProvider_ArmorSet]
+FriendlyName=天火
+Description=
+[ScientistArmLo3 TnDataProvider_Part]
+FriendlyName=守護者
+[ScientistArmUp3 TnDataProvider_Part]
+FriendlyName=守護者
+[ScientistChest3 TnDataProvider_Part]
+FriendlyName=守護者
+[ScientistHead3 TnDataProvider_Part]
+FriendlyName=守護者
+[ScientistLegs3 TnDataProvider_Part]
+FriendlyName=守護者
+[ScientistWings3 TnDataProvider_Part]
+FriendlyName=守護者
+[ScientistArmorSet4 TnDataProvider_ArmorSet]
+FriendlyName=銀箭
+Description=
+[ScientistArmLo4 TnDataProvider_Part]
+FriendlyName=天空霸主
+[ScientistArmUp4 TnDataProvider_Part]
+FriendlyName=天空霸主
+[ScientistChest4 TnDataProvider_Part]
+FriendlyName=天空霸主
+[ScientistHead4 TnDataProvider_Part]
+FriendlyName=天空霸主
+[ScientistLegs4 TnDataProvider_Part]
+FriendlyName=天空霸主
+[ScientistWings4 TnDataProvider_Part]
+FriendlyName=天空霸主
+[ScientistArmorSet5 TnDataProvider_ArmorSet]
+FriendlyName=震盪波
+Description=
+[ScientistArmLo5 TnDataProvider_Part]
+FriendlyName=防衛者
+[ScientistArmUp5 TnDataProvider_Part]
+FriendlyName=防衛者
+[ScientistChest5 TnDataProvider_Part]
+FriendlyName=防衛者
+[ScientistHead5 TnDataProvider_Part]
+FriendlyName=防衛者
+[ScientistLegs5 TnDataProvider_Part]
+FriendlyName=防衛者
+[ScientistWings5 TnDataProvider_Part]
+FriendlyName=防衛者
+[ScientistArmorSet6 TnDataProvider_ArmorSet]
+FriendlyName=爆炸
+Description=
+[ScientistArmLo6 TnDataProvider_Part]
+FriendlyName=僚機
+[ScientistArmUp6 TnDataProvider_Part]
+FriendlyName=僚機
+[ScientistChest6 TnDataProvider_Part]
+FriendlyName=僚機
+[ScientistHead6 TnDataProvider_Part]
+FriendlyName=僚機
+[ScientistLegs6 TnDataProvider_Part]
+FriendlyName=僚機
+[ScientistWings6 TnDataProvider_Part]
+FriendlyName=僚機
+[ScientistArmorSet7 TnDataProvider_ArmorSet]
+FriendlyName=天王星
+Description=
+[ScientistArmLo7 TnDataProvider_Part]
+FriendlyName=弧光
+[ScientistArmUp7 TnDataProvider_Part]
+FriendlyName=弧光
+[ScientistChest7 TnDataProvider_Part]
+FriendlyName=弧光
+[ScientistHead7 TnDataProvider_Part]
+FriendlyName=弧光
+[ScientistLegs7 TnDataProvider_Part]
+FriendlyName=弧光
+[ScientistWings7 TnDataProvider_Part]
+FriendlyName=弧光
+[ScientistHead8 TnDataProvider_Part]
+FriendlyName=獵人
+[ScientistHead9 TnDataProvider_Part]
+FriendlyName=害蟲
+[ScientistHead10 TnDataProvider_Part]
+FriendlyName=暴君
+[ScientistArmorSet11 TnDataProvider_ArmorSet]
+FriendlyName=彈片
+[ScientistArmLo11 TnDataProvider_Part]
+FriendlyName=蜂鳴
+[ScientistArmUp11 TnDataProvider_Part]
+FriendlyName=蜂鳴
+[ScientistChest11 TnDataProvider_Part]
+FriendlyName=蜂鳴
+[ScientistHead11 TnDataProvider_Part]
+FriendlyName=蜂鳴
+[ScientistLegs11 TnDataProvider_Part]
+FriendlyName=蜂鳴
+[ScientistArmorSet12 TnDataProvider_ArmorSet]
+FriendlyName=反衝
+[ScientistArmLo12 TnDataProvider_Part]
+FriendlyName=毒刺
+[ScientistArmUp12 TnDataProvider_Part]
+FriendlyName=毒刺
+[ScientistChest12 TnDataProvider_Part]
+FriendlyName=毒刺
+[ScientistHead12 TnDataProvider_Part]
+FriendlyName=毒刺
+[ScientistLegs12 TnDataProvider_Part]
+FriendlyName=毒刺
+[ScientistArmorSet13 TnDataProvider_ArmorSet]
+FriendlyName=飛鏢
+[ScientistArmLo13 TnDataProvider_Part]
+FriendlyName=侏羅紀
+[ScientistArmUp13 TnDataProvider_Part]
+FriendlyName=侏羅紀
+[ScientistChest13 TnDataProvider_Part]
+FriendlyName=侏羅紀
+[ScientistHead13 TnDataProvider_Part]
+FriendlyName=侏羅紀
+[ScientistLegs13 TnDataProvider_Part]
+FriendlyName=侏羅紀
+[ScientistHead14 TnDataProvider_Part]
+FriendlyName=菁英
+[LeaderArmorSet1 TnDataProvider_ArmorSet]
+FriendlyName=詐騙
+[LeaderArmLo1 TnDataProvider_Part]
+FriendlyName=先驅者
+;Description=Carry an extra grenade
+[LeaderArmUp1 TnDataProvider_Part]
+FriendlyName=先驅者
+[LeaderChest1 TnDataProvider_Part]
+FriendlyName=先驅者
+[LeaderHead1 TnDataProvider_Part]
+FriendlyName=先驅者
+;Description=Ability to shoot for a brief time after being downed.
+[LeaderLegs1 TnDataProvider_Part]
+FriendlyName=先驅者
+;Description=Increases ram damage
+[LeaderWheels1 TnDataProvider_Part]
+FriendlyName=先驅者
+[LeaderArmorSet2 TnDataProvider_ArmorSet]
+FriendlyName=飛輪
+[LeaderArmLo2 TnDataProvider_Part]
+FriendlyName=傭兵
+[LeaderArmUp2 TnDataProvider_Part]
+FriendlyName=傭兵
+[LeaderChest2 TnDataProvider_Part]
+FriendlyName=傭兵
+[LeaderHead2 TnDataProvider_Part]
+FriendlyName=傭兵
+[LeaderLegs2 TnDataProvider_Part]
+FriendlyName=傭兵
+[LeaderWheels2 TnDataProvider_Part]
+FriendlyName=傭兵
+[LeaderArmorSet3 TnDataProvider_ArmorSet]
+FriendlyName=鐵皮
+[LeaderArmLo3 TnDataProvider_Part]
+FriendlyName=突擊隊員
+[LeaderArmUp3 TnDataProvider_Part]
+FriendlyName=突擊隊員
+[LeaderChest3 TnDataProvider_Part]
+FriendlyName=突擊隊員
+[LeaderHead3 TnDataProvider_Part]
+FriendlyName=突擊隊員
+[LeaderLegs3 TnDataProvider_Part]
+FriendlyName=突擊隊員
+[LeaderWheels3 TnDataProvider_Part]
+FriendlyName=突擊隊員
+[LeaderArmorSet4 TnDataProvider_ArmorSet]
+FriendlyName=音波
+[LeaderArmLo4 TnDataProvider_Part]
+FriendlyName=好戰者
+[LeaderArmUp4 TnDataProvider_Part]
+FriendlyName=好戰者
+[LeaderChest4 TnDataProvider_Part]
+FriendlyName=好戰者
+[LeaderHead4 TnDataProvider_Part]
+FriendlyName=好戰者
+[LeaderLegs4 TnDataProvider_Part]
+FriendlyName=好戰者
+[LeaderWheels4 TnDataProvider_Part]
+FriendlyName=好戰者
+[LeaderArmorSet5 TnDataProvider_ArmorSet]
+FriendlyName=澤塔至尊
+Description=讓領袖職業擁有更快的移動速度。
+[LeaderArmLo5 TnDataProvider_Part]
+FriendlyName=戰鬥追擊者
+[LeaderArmUp5 TnDataProvider_Part]
+FriendlyName=戰鬥追擊者
+[LeaderChest5 TnDataProvider_Part]
+FriendlyName=戰鬥追擊者
+[LeaderHead5 TnDataProvider_Part]
+FriendlyName=戰鬥追擊者
+[LeaderLegs5 TnDataProvider_Part]
+FriendlyName=戰鬥追擊者
+[LeaderWheels5 TnDataProvider_Part]
+FriendlyName=戰鬥追擊者
+[LeaderArmorSet6 TnDataProvider_ArmorSet]
+FriendlyName=突擊
+Description=
+[LeaderArmLo6 TnDataProvider_Part]
+FriendlyName=道路鬥士
+[LeaderArmUp6 TnDataProvider_Part]
+FriendlyName=道路鬥士
+[LeaderChest6 TnDataProvider_Part]
+FriendlyName=道路鬥士
+[LeaderHead6 TnDataProvider_Part]
+FriendlyName=道路鬥士
+[LeaderLegs6 TnDataProvider_Part]
+FriendlyName=道路鬥士
+[LeaderWheels6 TnDataProvider_Part]
+FriendlyName=道路鬥士
+[LeaderArmorSet7 TnDataProvider_ArmorSet]
+FriendlyName=柯博文
+Description=
+[LeaderArmLo7 TnDataProvider_Part]
+FriendlyName=打擊者
+[LeaderArmUp7 TnDataProvider_Part]
+FriendlyName=打擊者
+[LeaderChest7 TnDataProvider_Part]
+FriendlyName=打擊者
+[LeaderHead7 TnDataProvider_Part]
+FriendlyName=打擊者
+[LeaderLegs7 TnDataProvider_Part]
+FriendlyName=打擊者
+[LeaderWheels7 TnDataProvider_Part]
+FriendlyName=打擊者
+[LeaderHead8 TnDataProvider_Part]
+FriendlyName=狂暴
+[LeaderHead9 TnDataProvider_Part]
+FriendlyName=寄生蟲
+[LeaderHead10 TnDataProvider_Part]
+FriendlyName=歐米茄
+[LeaderHead11 TnDataProvider_Part]
+FriendlyName=菁英
+[LeaderArmorSet12 TnDataProvider_ArmorSet]
+FriendlyName=G1 柯博文
+Description=
+[LeaderArmLo12 TnDataProvider_Part]
+FriendlyName=復古
+[LeaderArmUp12 TnDataProvider_Part]
+FriendlyName=復古
+[LeaderChest12 TnDataProvider_Part]
+FriendlyName=復古
+[LeaderHead12 TnDataProvider_Part]
+FriendlyName=復古
+[LeaderLegs12 TnDataProvider_Part]
+FriendlyName=復古
+[LeaderWheels12 TnDataProvider_Part]
+FriendlyName=復古
+[LeaderArmorSet13 TnDataProvider_ArmorSet]
+FriendlyName=馬格斯
+Description=
+[LeaderArmLo13 TnDataProvider_Part]
+FriendlyName=車隊
+[LeaderArmUp13 TnDataProvider_Part]
+FriendlyName=車隊
+[LeaderChest13 TnDataProvider_Part]
+FriendlyName=車隊
+[LeaderHead13 TnDataProvider_Part]
+FriendlyName=車隊
+[LeaderLegs13 TnDataProvider_Part]
+FriendlyName=車隊
+[LeaderWheels13 TnDataProvider_Part]
+FriendlyName=車隊
+[LeaderArmorSet14 TnDataProvider_ArmorSet]
+FriendlyName=獵犬
+Description=
+[LeaderArmLo14 TnDataProvider_Part]
+FriendlyName=競技鬥士
+[LeaderArmUp14 TnDataProvider_Part]
+FriendlyName=競技鬥士
+[LeaderChest14 TnDataProvider_Part]
+FriendlyName=競技鬥士
+[LeaderHead14 TnDataProvider_Part]
+FriendlyName=競技鬥士
+[LeaderLegs14 TnDataProvider_Part]
+FriendlyName=競技鬥士
+[LeaderWheels14 TnDataProvider_Part]
+FriendlyName=競技鬥士
+[LeaderArmorSet15 TnDataProvider_ArmorSet]
+FriendlyName=鐵渣
+Description=
+[LeaderArmLo15 TnDataProvider_Part]
+FriendlyName=奔騰
+[LeaderArmUp15 TnDataProvider_Part]
+FriendlyName=奔騰
+[LeaderChest15 TnDataProvider_Part]
+FriendlyName=奔騰
+[LeaderHead15 TnDataProvider_Part]
+FriendlyName=奔騰
+[LeaderLegs15 TnDataProvider_Part]
+FriendlyName=奔騰
+[SoldierArmorSet1 TnDataProvider_ArmorSet]
+FriendlyName=密卡登
+Description=讓士兵職業擁有更快的生命回復。
+[SoldierArmLo1 TnDataProvider_Part]
+FriendlyName=砲手
+;Description=Increase Flak Grenade's damage radius
+[SoldierArmUp1 TnDataProvider_Part]
+FriendlyName=砲手
+[SoldierChest1 TnDataProvider_Part]
+FriendlyName=砲手
+[SoldierHead1 TnDataProvider_Part]
+FriendlyName=砲手
+;Description=Reduces explosion damage
+[SoldierLegs1 TnDataProvider_Part]
+FriendlyName=砲手
+[SoldierCannon1 TnDataProvider_Part]
+FriendlyName=砲手
+[SoldierArmorSet2 TnDataProvider_ArmorSet]
+FriendlyName=轟天雷
+Description=
+[SoldierArmLo2 TnDataProvider_Part]
+FriendlyName=油槽車
+[SoldierArmUp2 TnDataProvider_Part]
+FriendlyName=油槽車
+[SoldierChest2 TnDataProvider_Part]
+FriendlyName=油槽車
+[SoldierHead2 TnDataProvider_Part]
+FriendlyName=油槽車
+[SoldierLegs2 TnDataProvider_Part]
+FriendlyName=油槽車
+[SoldierCannon2 TnDataProvider_Part]
+FriendlyName=油槽車
+[SoldierArmorSet3 TnDataProvider_ArmorSet]
+FriendlyName=戰戟
+Description=
+[SoldierArmLo3 TnDataProvider_Part]
+FriendlyName=抹消者
+[SoldierArmUp3 TnDataProvider_Part]
+FriendlyName=抹消者
+[SoldierChest3 TnDataProvider_Part]
+FriendlyName=抹消者
+[SoldierHead3 TnDataProvider_Part]
+FriendlyName=抹消者
+[SoldierLegs3 TnDataProvider_Part]
+FriendlyName=抹消者
+[SoldierCannon3 TnDataProvider_Part]
+FriendlyName=抹消者
+[SoldierArmorSet4 TnDataProvider_ArmorSet]
+FriendlyName=亂射
+Description=
+[SoldierArmLo4 TnDataProvider_Part]
+FriendlyName=雷霆拯救隊
+[SoldierArmUp4 TnDataProvider_Part]
+FriendlyName=雷霆拯救隊
+[SoldierChest4 TnDataProvider_Part]
+FriendlyName=雷霆拯救隊
+[SoldierHead4 TnDataProvider_Part]
+FriendlyName=雷霆拯救隊
+[SoldierLegs4 TnDataProvider_Part]
+FriendlyName=雷霆拯救隊
+[SoldierCannon4 TnDataProvider_Part]
+FriendlyName=雷霆拯救隊
+[SoldierArmorSet5 TnDataProvider_ArmorSet]
+FriendlyName=破壞者
+Description=
+[SoldierArmLo5 TnDataProvider_Part]
+FriendlyName=重裝兵
+[SoldierArmUp5 TnDataProvider_Part]
+FriendlyName=重裝兵
+[SoldierChest5 TnDataProvider_Part]
+FriendlyName=重裝兵
+[SoldierHead5 TnDataProvider_Part]
+FriendlyName=重裝兵
+[SoldierLegs5 TnDataProvider_Part]
+FriendlyName=重裝兵
+[SoldierCannon5 TnDataProvider_Part]
+FriendlyName=重裝兵
+[SoldierArmorSet6 TnDataProvider_ArmorSet]
+FriendlyName=感知器
+Description=
+[SoldierArmLo6 TnDataProvider_Part]
+FriendlyName=殲滅者
+[SoldierArmUp6 TnDataProvider_Part]
+FriendlyName=殲滅者
+[SoldierChest6 TnDataProvider_Part]
+FriendlyName=殲滅者
+[SoldierHead6 TnDataProvider_Part]
+FriendlyName=殲滅者
+[SoldierLegs6 TnDataProvider_Part]
+FriendlyName=殲滅者
+[SoldierCannon6 TnDataProvider_Part]
+FriendlyName=殲滅者
+[SoldierArmorSet7 TnDataProvider_ArmorSet]
+FriendlyName=震地
+Description=
+[SoldierArmLo7 TnDataProvider_Part]
+FriendlyName=鋼鐵粉碎者
+[SoldierArmUp7 TnDataProvider_Part]
+FriendlyName=鋼鐵粉碎者
+[SoldierChest7 TnDataProvider_Part]
+FriendlyName=鋼鐵粉碎者
+[SoldierHead7 TnDataProvider_Part]
+FriendlyName=鋼鐵粉碎者
+[SoldierLegs7 TnDataProvider_Part]
+FriendlyName=鋼鐵粉碎者
+[SoldierCannon7 TnDataProvider_Part]
+FriendlyName=鋼鐵粉碎者
+[SoldierHead8 TnDataProvider_Part]
+FriendlyName=野獸
+[SoldierHead10 TnDataProvider_Part]
+FriendlyName=爬行者
+[SoldierHead11 TnDataProvider_Part]
+FriendlyName=軍閥
+[SoldierArmorSet12 TnDataProvider_ArmorSet]
+FriendlyName=硬殼
+[SoldierArmLo12 TnDataProvider_Part]
+FriendlyName=甲蟲
+[SoldierArmUp12 TnDataProvider_Part]
+FriendlyName=甲蟲
+[SoldierChest12 TnDataProvider_Part]
+FriendlyName=甲蟲
+[SoldierHead12 TnDataProvider_Part]
+FriendlyName=甲蟲
+[SoldierLegs12 TnDataProvider_Part]
+FriendlyName=甲蟲
+[SoldierCannon12 TnDataProvider_Part]
+FriendlyName=甲蟲
+[SoldierHead13 TnDataProvider_Part]
+FriendlyName=菁英
+[SoldierArmorSet14 TnDataProvider_ArmorSet]
+FriendlyName=鋼鎖
+[SoldierArmLo14 TnDataProvider_Part]
+FriendlyName=狂戰士
+[SoldierArmUp14 TnDataProvider_Part]
+FriendlyName=狂戰士
+[SoldierChest14 TnDataProvider_Part]
+FriendlyName=狂戰士
+[SoldierHead14 TnDataProvider_Part]
+FriendlyName=狂戰士
+[SoldierLegs14 TnDataProvider_Part]
+FriendlyName=狂戰士
+[DecalSetNone TnDataProvider_Part]
+FriendlyName=無
+[DecalSet01 TnDataProvider_Part]
+FriendlyName=目標戰士
+[DecalSet02 TnDataProvider_Part]
+FriendlyName=閃電打擊隊
+[DecalSet03 TnDataProvider_Part]
+FriendlyName=戰爭衝鋒者
+[DecalSet04 TnDataProvider_Part]
+FriendlyName=星際小隊
+[DecalSet05 TnDataProvider_Part]
+FriendlyName=守護金剛
+[DecalSet06 TnDataProvider_Part]
+FriendlyName=能量小隊
+[DecalSet07 TnDataProvider_Part]
+FriendlyName=戰鬥小隊
+[DecalSet08 TnDataProvider_Part]
+FriendlyName=雷射飛車
+[IonBlade TnDataProvider_MeleeAttachment]
+FriendlyName=離子刃
+[AICharacterNames]
+BruiserBug=重裝兵
+AutobotEnforcer=執法者
+AutobotFlyer=飛行兵
+DecepticonFlyer=飛行兵
+Spitter=噴吐者
+DecepticonGuard=守護者
+DecepticonLeaper=跳躍者
+DecepticonMarauder=掠奪者
+AutobotRocketTrooper=火箭兵
+DecepticonRocketTrooper=火箭兵
+AutobotShotgunner=霰彈兵
+DecepticonShotgunner=霰彈兵
+AutobotSkirmisher=游擊兵
+DecepticonSniper=狙擊手
+AutobotSniper=狙擊手
+AutobotSoldier=士兵
+DecepticonSoldier=士兵
+DecepticonSVSoldier=士兵
+DecepticonSVRocketTrooper=火箭兵
+Swarmer=蟲群兵
+SwarmerLite=蟲群兵
+AutobotTitan=泰坦
+ExplosiveDrone=爆破無人機
+AttackDrone=攻擊無人機
+SupportDrone=護盾無人機
+Sentry=哨戒砲
+AutobotScrapper=廢料匠
+DecepticonScrapper=廢料匠
+AutobotHeavyGunner=重裝砲手
+DecepticonHeavyGunner=重裝砲手
+AutobotSharpshooter=神射手
+DecepticonSharpshooter=神射手
+Bruticus=混天豹
+[Soldier TnDataProvider_Specialty]
+FriendlyName=泰坦
+[Leader TnDataProvider_Specialty]
+FriendlyName=毀滅者
+[Scientist TnDataProvider_Specialty]
+FriendlyName=科學家
+[Scout TnDataProvider_Specialty]
+FriendlyName=滲透者
+[CharacterStatSpeed TnDataProvider_CharacterStat]
+FriendlyName=速度
+[CharacterStatHealthRegen TnDataProvider_CharacterStat]
+FriendlyName=生命值回復
+[IncreaseAmmoFromClips TnDataProvider_Skill]
+FriendlyName=爆破增幅器
+Description=可多攜帶兩個彈匣的彈藥。
+[ReduceRecoil TnDataProvider_Skill]
+FriendlyName=武器穩定器
+Description=降低武器射擊時的反衝力。
+[FlashBangAbility TnDataProvider_Ability]
+FriendlyName=EMP 手榴彈
+Description=短暫使敵人迷失方向；按住按鍵可顯示投擲軌跡
+[GrenadeFuseTime TnDataProvider_Skill]
+FriendlyName=短引信
+Description=撞擊後迅速引爆
+[GrenadeResourceRefillRate TnDataProvider_Skill]
+FriendlyName=EMP 冷卻器
+Description=手榴彈恢復速度加快
+[GrenadeIncreaseSpeed TnDataProvider_Skill]
+FriendlyName=速度導引器
+Description=成功命中後移動速度提升
+[Cloaking TnDataProvider_Ability]
+FriendlyName=隱形
+Description=在戰場上幾乎完全隱形
+[CloakResourceDrainRate TnDataProvider_Skill]
+FriendlyName=幽影
+Description=延長隱形持續時間
+[CloakResourceRefillRate TnDataProvider_Skill]
+FriendlyName=隱形冷卻器
+Description=讓隱形技能資源恢復得更快
+[CloakExposeDelay TnDataProvider_Skill]
+FriendlyName=暗影潛行者
+Description=攻擊後可維持短暫隱形
+[Disguise TnDataProvider_Ability]
+FriendlyName=偽裝
+Description=讓敵人以為你是隊友。
+[KeepDisguiseWhenDamaged TnDataProvider_Skill]
+FriendlyName=偽裝大師
+Description=中彈後偽裝仍會維持。
+[IncreaseDamageAfterDisguise TnDataProvider_Skill]
+FriendlyName=友軍誤擊
+Description=失去偽裝後提升傷害。
+[IncreaseKamikazeMineRange TnDataProvider_Skill]
+FriendlyName=追蹤者
+Description=提升熱能感應地雷的搜尋半徑。
+[RollerSphereGravityAura TnDataProvider_Ability]
+FriendlyName=次元殲滅者
+Description=具破壞性的重力炸彈會在時空結構上撕出破洞，並暈眩較大型的敵人。
+[SpawnRocketTurretStreak TnDataProvider_Ability]
+FriendlyName=核子震波加農砲
+Description=生成一座可使用的火箭砲塔。
+[TnKillstreakActivatedSpawnRocketTurret]
+SelfAnnouncementMessage=核子震波加農砲已生成。
+[FastAbilityCooldownStreak TnDataProvider_Ability]
+FriendlyName=冷卻器
+Description=暫時加速特殊技能的冷卻時間，並提升移動速度。
+[TnKillstreakActivatedFastAbilityCooldown]
+SelfAnnouncementMessage=冷卻器已啟動
+FriendlyAnnouncementMessage=冷卻器已啟動
+[SpawnSentry TnDataProvider_Ability]
+SelfAnnouncementMessage=戰鬥哨戒砲已部署
+FriendlyName=戰鬥哨戒砲
+Description=戰鬥哨戒砲會自動轟擊視野內的任何敵人。
+EscDescription=戰鬥哨戒砲會自動轟擊視野內的任何敵人。請重新部署以獲得最大防禦支援。
+[SpawnDrone TnDataProvider_Ability]
+SelfAnnouncementMessage=空中極限機
+FriendlyName=C.L.U.T.C.H.
+Description=攻擊無人機。賽博坦連線超戰術戰鬥助手（C.L.U.T.C.H.）會盡職地跟隨使用者深入戰場。
+[IncreaseDamageStreak TnDataProvider_Ability]
+FriendlyName=提升傷害
+Description=提升所有武器的傷害。
+[TnKillstreakActivatedIncreaseDamage]
+SelfAnnouncementMessage=傷害提升已啟動
+[Dodge TnDataProvider_Ability]
+FriendlyName=衝刺
+Description=朝任意方向快速衝刺。
+[IncreaseDodgeSpeed TnDataProvider_Skill]
+FriendlyName=燃料效率
+Description=能量晶燃料壓縮器可增加衝刺距離。
+[HardLock TnDataProvider_Ability]
+FriendlyName=標記目標
+Description=以電磁脈衝標記敵人，削弱其裝甲並揭露位置。
+[ImprovedHardLock TnDataProvider_Skill]
+FriendlyName=瞄準晶片
+Description=被標記的目標受到的傷害提升。
+[IncreasedHardLockDuration TnDataProvider_Skill]
+FriendlyName=復仇
+Description=標記目標的持續時間延長。
+[SpawnAmmoCrate TnDataProvider_Ability]
+FriendlyName=超能核心
+Description=定時定點的固定信標，使用者待在作用範圍內時可補充彈藥並提升 50% 裝甲。
+EscDescription=每隔一段時間為附近隊友補充目前所持武器的彈藥。可用來守住戰線，或撐過最後防線。
+[TnKillstreakActivatedAmmoCrate]
+SelfAnnouncementMessage=超能核心已啟動
+FriendlyAnnouncementMessage=超能核心已啟動
+[AmmoBeaconGiveGrenade TnDataProvider_Skill]
+FriendlyName=手榴彈補給器
+Description=彈藥信標會為每名隊友生成一枚手榴彈。
+[AmmoBeaconGiftDropper TnDataProvider_Skill]
+FriendlyName=導徑爆破槍
+Description=當使用者與隊友站在彈藥信標附近且計量表全滿時，會生成一座離子位移砲塔。
+[IncreaseWhirlwindSpeed TnDataProvider_Skill]
+FriendlyName=連環重擊
+Description=使用旋風技能時提升移動速度。
+[IncreaseWhirlwindDamage TnDataProvider_Skill]
+FriendlyName=P.o.K.E. Alpha 型
+Description=提升旋風技能的傷害。
+[DecreaseDamageTakenDuringWhirlwind TnDataProvider_Skill]
+FriendlyName=能量晶吸收器
+Description=施展旋風期間受到的傷害降低
+[DecreaseWeaponSpread TnDataProvider_Skill]
+FriendlyName=銳利射擊
+Description=降低所有武器的散射。
+[HealBeam TnDataProvider_Ability]
+FriendlyName=治療光束
+Description=讓使用者能治療隊友
+EscDescription=讓使用者能治療受傷的隊友。修復傷害會累積自我治療計量表。請隨時注意隊友的生命值。
+[HealBeamIncreasedDamageReward TnDataProvider_Skill]
+FriendlyName=戰鬥醫護兵
+Description=治療隊友達到一定量後，治療者會獲得暫時的傷害增益
+[HealBeamSelfHealReward TnDataProvider_Skill]
+FriendlyName=能量晶充能
+Description=治療隊友達到一定量後，治療者會獲得生命值增益
+[HealBeamResourceDrainRate TnDataProvider_Skill]
+FriendlyName=強化光束
+Description=治療隊友時，治療者消耗的資源大幅降低
+[SlowSentry TnDataProvider_Skill]
+FriendlyName=鏽蝕哨戒砲
+Description=哨戒砲會發射光束使目標減速
+[IncreaseSentryPower TnDataProvider_Skill]
+FriendlyName=能量核心
+Description=提升哨戒砲傷害。
+[SentryResourceDrainRate TnDataProvider_Skill]
+FriendlyName=資源回收器
+Description=哨戒砲除非受損，否則不消耗資源
+[HealthOnBlock TnDataProvider_Skill]
+FriendlyName=未使用
+Description=格擋攻擊時可回復生命值。
+;FriendlyName=Honed Weapons
+;Description=Increases melee damage
+[ExplodeOnDeath TnDataProvider_Skill]
+FriendlyName=殉道
+Description=被擊殺時掉落庫存中的熱能感應地雷。
+[ExplosionPath TnDataProvider_Ability]
+FriendlyName=音爆衝擊波
+Description=佈下一整排爆炸，按 RT 可引爆大爆炸
+[ExplosionPathBruticus TnDataProvider_Ability]
+FriendlyName=音爆衝擊波
+[Whirlwind TnDataProvider_Ability]
+FriendlyName=旋風
+Description=賦予施展旋風近戰攻擊的能力。
+[Hover TnDataProvider_Ability]
+FriendlyName=懸浮重擊
+Description=賦予在空中懸浮並施展震地重擊的能力
+[HoverGroundPoundIncreasedRadius TnDataProvider_Skill]
+FriendlyName=俯衝轟炸
+Description=懸浮震地重擊的半徑增加
+[HoverIncreasedMovement TnDataProvider_Skill]
+FriendlyName=撤退
+Description=提升懸浮速度
+[HoverMovementBasedDrainRate TnDataProvider_Skill]
+FriendlyName=空中伏擊者
+Description=原地懸浮時不消耗技能資源
+[Shockwave TnDataProvider_Ability]
+FriendlyName=震波
+Description=擊退敵人並造成傷害。
+[IncreaseShockwaveDamage TnDataProvider_Skill]
+FriendlyName=能量晶風暴
+Description=提升震波造成的傷害。
+[IncreaseShockwaveRadius TnDataProvider_Skill]
+FriendlyName=斥力增幅器
+Description=提升震波的半徑。
+;FriendlyName=Moon Jump
+;Description=Moon Jump
+[Barrier TnDataProvider_Ability]
+FriendlyName=繞射屏障
+Description=可部署的屏障。使用者可從屏障內射擊，同時受到保護，阻擋所有來襲火力。
+[BarrierSlow TnDataProvider_Skill]
+FriendlyName=纏繞
+Description=穿過屏障的敵人會減速
+[BarrierOneWayView TnDataProvider_Skill]
+FriendlyName=單向屏障
+Description=屏障只有背面是透明的
+[BarrierDrainRate TnDataProvider_Skill]
+FriendlyName=加固
+Description=延長屏障的作用時間
+[Sprint TnDataProvider_Ability]
+FriendlyName=衝刺
+Description=賦予衝刺的能力。
+[HealthRegenStreak TnDataProvider_Ability]
+FriendlyName=能量晶充能器
+Description=暫時提升生命值回復速度，讓使用者幾乎無堅不摧。
+[TnKillstreakActivatedHealthRegen]
+SelfAnnouncementMessage=能量晶充能器已啟動
+[PokeStreak TnDataProvider_Ability]
+FriendlyName=P.O.K.E. 2.0 型
+[Poke TnDataProvider_Ability]
+FriendlyName=P.O.K.E. 2.0 型
+Description=P.O.K.E. 2.0 型
+[TnKillStreakActivatedPoke]
+SelfAnnouncementMessage=P.O.K.E. 2.0 已啟動
+EnemyAnnouncementMessage=敵方 P.O.K.E. 2.0 已啟動
+[EnemyRespawnPenaltyStreak TnDataProvider_Ability]
+FriendlyName=增援干擾
+[TnKillstreakActivatedEnemyRespawnPenalty]
+SelfAnnouncementMessage=敵方重生時間增加
+FriendlyAnnouncementMessage=敵方重生時間增加
+EnemyAnnouncementMessage=重生時間增加
+[FriendlyKillHealthBonusStreak TnDataProvider_Ability]
+FriendlyName=生命矩陣 2.0
+[OrbitalReconStreak TnDataProvider_Ability]
+FriendlyName=Mark-0 軌道信標
+Description=標記附近敵人並暫時削弱其裝甲。
+[TnKillstreakActivatedOrbitalRecon]
+SelfAnnouncementMessage=Mark-0 軌道信標已啟動
+FriendlyAnnouncementMessage=軌道信標已啟動
+EnemyAnnouncementMessage=敵方軌道信標已啟動
+[ImprovedOrbitalReconStreak TnDataProvider_Ability]
+FriendlyName=軌道信標 2.0
+[TnKillstreakActivatedImprovedOrbitalRecon]
+SelfAnnouncementMessage=軌道信標 2.0 已啟動
+FriendlyAnnouncementMessage=軌道信標 2.0 已啟動
+EnemyAnnouncementMessage=敵方軌道信標 2.0 已啟動
+[MinePooperStreak TnDataProvider_Ability]
+FriendlyName=熱能感應地雷
+Description=啟動一整套熱追蹤地雷。
+[TnKillstreakActivatedMinePooper]
+SelfAnnouncementMessage=熱能感應地雷已部署
+EnemyAnnouncementMessage=敵方熱能感應地雷重生器已啟動
+[GrenadeLauncher TnDataProvider_Weapon]
+FriendlyName=A-4 脈衝星加農砲
+Description=發射速度緩慢但具爆炸性的電漿彈，擁有極大的傷害半徑。彈體可隨時手動引爆。
+[GrenadeLauncherReserveAmmo TnDataProvider_WeaponUpgrade]
+FriendlyName=增幅套件
+Description=增加備用彈藥量
+[GrenadeLauncherLargerClip TnDataProvider_WeaponUpgrade]
+FriendlyName=離子彈匣
+Description=增加單一彈匣的彈藥量
+[GrenadeLauncherFastReload TnDataProvider_WeaponUpgrade]
+FriendlyName=超級連結器
+Description=重新裝填時間縮短 50%
+MpDescription=加快重新裝填速度
+[GrenadeLauncherProjectileSpeed TnDataProvider_WeaponUpgrade]
+FriendlyName=超空間彈道
+Description=提升發射彈體的速度
+[GrenadeLauncherProjectileRadius TnDataProvider_WeaponUpgrade]
+FriendlyName=賽博熱能破片
+Description=提升發射彈體的爆炸半徑
+[HomingRocket TnDataProvider_Weapon]
+FriendlyName=熱導飛彈發射器
+Description=配備最新 Holomaster 鎖定技術的熱追蹤火箭發射器。由於火箭極不穩定，彈藥有限。
+[HomingRocketReserveAmmo TnDataProvider_WeaponUpgrade]
+FriendlyName=增幅套件
+Description=增加備用彈藥量
+[HomingRocketFineAimSpeed TnDataProvider_WeaponUpgrade]
+FriendlyName=超光速發射器
+Description=精準瞄準模式下移動速度提升 50%
+[HomingRocketFastReload TnDataProvider_WeaponUpgrade]
+FriendlyName=超級連結器
+Description=重新裝填時間縮短 50%
+MpDescription=加快重新裝填速度
+[HomingRocketLockOnTime TnDataProvider_WeaponUpgrade]
+FriendlyName=歐米茄脈衝充能
+Description=縮短鎖定時間
+[HomingRocketMeleeDamage TnDataProvider_WeaponUpgrade]
+FriendlyName=P.o.K.E. Beta 型
+Description=實驗性能量晶刀刃使近戰傷害提升 75%
+[EMPShotgunLargerClip TnDataProvider_WeaponUpgrade]
+FriendlyName=離子彈匣
+Description=增加單一彈匣的彈藥量
+[EMPShotgunReduceRecoil TnDataProvider_WeaponUpgrade]
+FriendlyName=量子穩定器
+Description=完全消除武器後座力
+[EMPShotgunFastReload TnDataProvider_WeaponUpgrade]
+FriendlyName=超級連結器
+Description=重新裝填時間縮短 50%
+MpDescription=加快重新裝填速度
+[Shotgun TnDataProvider_Weapon]
+FriendlyName=散射爆破槍
+Description=配備離子扭矩加速器的自動霰彈槍，具備高射速與凶猛的近距離制止力。
+[ShotgunLargerClip TnDataProvider_WeaponUpgrade]
+FriendlyName=離子彈匣
+Description=增加單一彈匣的彈藥量
+[ShotgunFastReload TnDataProvider_WeaponUpgrade]
+FriendlyName=超級連結器
+Description=重新裝填時間縮短 50%
+MpDescription=加快重新裝填速度
+[ShotgunReduceRecoil TnDataProvider_WeaponUpgrade]
+FriendlyName=量子穩定器
+Description=完全消除武器後座力
+[ShotgunFireInterval TnDataProvider_WeaponUpgrade]
+FriendlyName=音爆
+Description=提升武器的射速
+[ShotgunRandomSpecial TnDataProvider_WeaponUpgrade]
+FriendlyName=火焰爆裂
+Description=子彈有 25% 的機率使敵人著火
+MpDescription=子彈傷害較低，但會使敵人著火，持續造成更多傷害
+[IonBlaster TnDataProvider_Weapon]
+FriendlyName=次音速連發槍
+Description=搭載超頻新星後燃器的近距離衝鋒槍。裝備時移動速度更快。它仍是賽博坦上射速最快的武器。
+[IonBlasterIncreaseAccuracy TnDataProvider_WeaponUpgrade]
+FriendlyName=賽博光學
+Description=提升武器精準度 50%
+MpDescription=提升武器精準度
+[IonBlasterFastReload TnDataProvider_WeaponUpgrade]
+FriendlyName=超級連結器
+Description=重新裝填時間縮短 50%
+MpDescription=加快重新裝填速度
+[IonBlasterIncreaseAccuracyOnHit TnDataProvider_WeaponUpgrade]
+FriendlyName=熄燈
+Description=擊中敵人後提升武器精準度 50%
+[IonBlasterReserveAmmo TnDataProvider_WeaponUpgrade]
+FriendlyName=增幅套件
+Description=增加備用彈藥量
+[IonBlasterLargerClip TnDataProvider_WeaponUpgrade]
+FriendlyName=離子彈匣
+Description=增加單一彈匣的彈藥量
+[IonBlasterFineAimFootSpeed TnDataProvider_WeaponUpgrade]
+FriendlyName=超光速發射器
+Description=精準瞄準模式下移動速度提升 50%
+[IonBlasterIncreaseSpeedPerShot TnDataProvider_WeaponUpgrade]
+FriendlyName=渦輪增壓器
+Description=每次命中都會短暫大幅提升機器人移動速度
+[IonBlasterIncreaseSpeed TnDataProvider_WeaponUpgrade]
+FriendlyName=雷霆弩砲
+Description=裝備此武器時移動速度更快
+[IonBlasterMeleeDamage TnDataProvider_WeaponUpgrade]
+FriendlyName=P.o.K.E. Beta 型
+Description=實驗性能量晶刀刃使近戰傷害提升 75%
+[IonBlasterSpreadCooldown TnDataProvider_WeaponUpgrade]
+FriendlyName=岩漿抑制器
+Description=縮短武器散射冷卻時間
+[SniperRifle TnDataProvider_Weapon]
+FriendlyName=核子充能步槍
+Description=配備 10 倍瞄準鏡的充能狙擊步槍。武器完全充能時傷害輸出最高。
+[SniperRifleLargerClip TnDataProvider_WeaponUpgrade]
+FriendlyName=離子彈匣
+Description=增加單一彈匣的彈藥量
+[SniperRifleFastReload TnDataProvider_WeaponUpgrade]
+FriendlyName=超級連結器
+Description=重新裝填時間縮短 50%
+MpDescription=加快重新裝填速度
+[SniperRifleReduceRecoil TnDataProvider_WeaponUpgrade]
+FriendlyName=量子穩定器
+Description=完全消除武器後座力
+[SniperRifleKillsCharge TnDataProvider_WeaponUpgrade]
+FriendlyName=支配者
+Description=快速連續擊殺可大幅縮短充能時間
+[SniperRifleHitsCharge TnDataProvider_WeaponUpgrade]
+FriendlyName=神準
+Description=每次成功命中都能加快充能
+[ClusterCannon TnDataProvider_Weapon]
+FriendlyName=混沌裂隙燃燒器
+Description=發射混沌大師炸彈，撞擊或手動引爆時會散射出多枚子彈。精準瞄準模式會顯示炸彈軌跡，方便精確瞄準。
+[ClusterCannonFineAimSpeed TnDataProvider_WeaponUpgrade]
+FriendlyName=超光速發射器
+Description=精準瞄準模式下移動速度提升 50%
+[ClusterCannonProjectileRadius TnDataProvider_WeaponUpgrade]
+FriendlyName=賽博熱能破片
+Description=提升發射彈體的爆炸半徑
+[ClusterCannonFastReload TnDataProvider_WeaponUpgrade]
+FriendlyName=超級連結器
+Description=重新裝填時間縮短 50%
+MpDescription=加快重新裝填速度
+[ClusterCannonReserveAmmo TnDataProvider_WeaponUpgrade]
+FriendlyName=增幅套件
+Description=增加備用彈藥量
+[ClusterCannonNumClusters TnDataProvider_WeaponUpgrade]
+FriendlyName=混沌引信
+Description=增加撞擊時散射出的破片手榴彈數量
+[TracerDart TnDataProvider_Weapon]
+FriendlyName=軌道手槍
+Description=以電子訊號標記敵人，揭露其位置並降低其裝甲。連續標記會強化裝甲削減效果。
+[TracerDartFireInterval TnDataProvider_WeaponUpgrade]
+FriendlyName=音爆
+Description=提升武器的射速
+[TracerDartIncreaseDamage TnDataProvider_WeaponUpgrade]
+FriendlyName=能量晶毒刺
+Description=裝甲削減效果提升。
+[TracerDartIncreaseDuration TnDataProvider_WeaponUpgrade]
+FriendlyName=軌道追蹤駭入
+Description=延長敵人被標記的時間
+[SysCorruptor TnDataProvider_Weapon]
+FriendlyName=V32.Cybr 侵蝕器
+Description=以毀滅晶片病毒入侵敵人的電路，使其攻擊自己的同伴。
+[SysCorruptorReserveAmmo TnDataProvider_WeaponUpgrade]
+FriendlyName=增幅套件
+Description=增加備用彈藥量
+[SysCorruptorFastReload TnDataProvider_WeaponUpgrade]
+FriendlyName=超級連結器
+Description=重新裝填時間縮短 50%
+MpDescription=加快重新裝填速度
+[SysCorruptorLargerClip TnDataProvider_WeaponUpgrade]
+FriendlyName=離子彈匣增壓器
+Description=增加單一彈匣的彈藥量
+[SysCorruptorFireInterval TnDataProvider_WeaponUpgrade]
+FriendlyName=音爆
+Description=提升武器的射速
+[ShieldAbility TnDataProvider_Ability]
+FriendlyName=破片護盾
+Description=可保護使用者抵擋來襲火力的手持護盾。
+EscDescription=可保護使用者抵擋來襲火力的手持護盾。適合用來分散敵人的注意力，掩護隊友。
+[ShieldIncreasedMovement TnDataProvider_Skill]
+FriendlyName=猛擊者
+Description=使用護盾時提升移動速度
+[ShieldDecreaseDamage TnDataProvider_Skill]
+FriendlyName=蠻力
+Description=護盾可吸收更多傷害
+[ShieldHealOnDamage TnDataProvider_Skill]
+FriendlyName=防爆
+Description=護盾會將傷害轉化為生命值
+[AoESlow TnDataProvider_Weapon]
+FriendlyName=腐蝕黏液加農砲
+Description=發射會腐蝕金屬的黏液彈。爆炸時會形成致命的有毒黏液池。
+MpDescription=發射會腐蝕金屬的黏液彈。爆炸時，撞擊點附近的敵人會減速。
+[AoESlowLargerClip TnDataProvider_WeaponUpgrade]
+FriendlyName=離子彈匣
+Description=增加單一彈匣的彈藥量
+[AoESlowFastReload TnDataProvider_WeaponUpgrade]
+FriendlyName=超級連結器
+Description=重新裝填時間縮短 50%
+MpDescription=加快重新裝填速度
+[AoESlowProjectileRadius TnDataProvider_WeaponUpgrade]
+FriendlyName=宇宙鏽蝕散布器
+Description=擴大減速區域半徑
+MpDescription=擴大黏液爆炸範圍
+[AoESlowIncreaseDuration TnDataProvider_WeaponUpgrade]
+FriendlyName=腐蝕促進劑
+Description=延長減速區域持續時間
+MpDescription=延長減速效果的持續時間
+[AoESlowReserveAmmo TnDataProvider_WeaponUpgrade]
+FriendlyName=增幅套件
+Description=增加備用彈藥量
+[AoESlowFireInterval TnDataProvider_WeaponUpgrade]
+FriendlyName=音爆
+Description=提升武器的射速
+[AssaultRifle TnDataProvider_Weapon]
+FriendlyName=中子突擊步槍
+Description=可靠的自動步槍，每分鐘發射 600 發高穿透力的加熱中子彈。
+[AssaultRifleReserveAmmo TnDataProvider_WeaponUpgrade]
+FriendlyName=增幅套件
+Description=增加備用彈藥量
+[AssaultRifleLargerClip TnDataProvider_WeaponUpgrade]
+FriendlyName=離子彈匣
+Description=增加單一彈匣的彈藥量
+[AssaultRifleAccuracy TnDataProvider_WeaponUpgrade]
+FriendlyName=賽博光學
+Description=提升武器精準度 50%
+MpDescription=提升武器精準度
+[AssaultRifleReduceRecoil TnDataProvider_WeaponUpgrade]
+FriendlyName=量子穩定器
+Description=完全消除武器後座力
+[AssaultRifleMeleeDamage TnDataProvider_WeaponUpgrade]
+FriendlyName=P.o.K.E. Beta 型
+Description=實驗性能量晶刀刃使近戰傷害提升 75%
+[AssaultRifleFastReload TnDataProvider_WeaponUpgrade]
+FriendlyName=超級連結器
+Description=重新裝填時間縮短 50%
+MpDescription=加快重新裝填速度
+[HeavyPistol TnDataProvider_Weapon]
+FriendlyName=導徑爆破槍
+Description=自動重型手槍以極高精準度發射高度壓縮的岩漿彈。
+[HeavyPistolReserveAmmo TnDataProvider_WeaponUpgrade]
+FriendlyName=增幅套件
+Description=增加備用彈藥量
+[HeavyPistolFineAimFootSpeed TnDataProvider_WeaponUpgrade]
+FriendlyName=超光速發射器
+Description=精準瞄準模式下移動速度提升 50%
+[HeavyPistolReduceRecoil TnDataProvider_WeaponUpgrade]
+FriendlyName=量子穩定器
+Description=完全消除武器後座力
+[HeavyPistolFireInterval TnDataProvider_WeaponUpgrade]
+FriendlyName=音爆
+Description=提升武器的射速
+[HeavyPistolFastReload TnDataProvider_WeaponUpgrade]
+FriendlyName=超級連結器
+Description=重新裝填時間縮短 50%
+MpDescription=加快重新裝填速度
+[HeavyPistolRandomShotSpecial TnDataProvider_WeaponUpgrade]
+FriendlyName=賭徒
+Description=每個彈匣隨機將一發子彈注入合成毀滅金屬，射出毀滅性的震盪波彈。消耗兩倍彈藥
+[HeavyPistolSpreadCooldown TnDataProvider_WeaponUpgrade]
+FriendlyName=岩漿抑制器
+Description=縮短武器散射冷卻時間
+[HeavyPistolLastShotInClip TnDataProvider_WeaponUpgrade]
+FriendlyName=熄燈
+Description=彈匣的最後一發會射出超強力爆擊
+[BurstRifle TnDataProvider_Weapon]
+FriendlyName=光子爆裂步槍
+Description=配備瞄準鏡的半自動步槍，以三連發射擊充能光子。5 倍瞄準鏡可顯示敵人生命值。
+MpDescription=配備瞄準鏡的半自動步槍，以三連發射擊充能光子。
+[BurstRifleLargerClip TnDataProvider_WeaponUpgrade]
+FriendlyName=離子彈匣
+Description=增加單一彈匣的彈藥量
+[BurstRifleFastReload TnDataProvider_WeaponUpgrade]
+FriendlyName=超級連結器
+Description=重新裝填時間縮短 50%
+MpDescription=加快重新裝填速度
+[BurstRifleFineAimFootSpeed TnDataProvider_WeaponUpgrade]
+FriendlyName=超光速發射器
+Description=瞄準鏡模式下移動速度提升 50%
+[BurstRifleAutoFire TnDataProvider_WeaponUpgrade]
+FriendlyName=光子加速器
+Description=縮短連發間隔並啟用自動射擊
+[BurstRifleShowInfo TnDataProvider_WeaponUpgrade]
+FriendlyName=賽博戰術瞄準鏡
+Description=精準瞄準時顯示敵人生命值
+[HeavyMG TnDataProvider_Weapon]
+FriendlyName=X18 碎鐵製造者
+Description=這把多管重型機槍較前幾代大幅改良，採用加特林式預轉後傾瀉火力。它曾是大名鼎鼎的 S.O.K.E. 原型機。
+[HeavyMGLargerClip TnDataProvider_WeaponUpgrade]
+FriendlyName=離子彈匣
+Description=增加單一彈匣的彈藥量
+[HeavyMGWindUpSpeed TnDataProvider_WeaponUpgrade]
+FriendlyName=落彈
+Description=縮短武器的預轉時間
+[HeavyMGFineAimSpeed TnDataProvider_WeaponUpgrade]
+FriendlyName=超光速發射器
+Description=精準瞄準模式下移動速度提升 50%
+[HeavyMGFiringGroundspeed TnDataProvider_WeaponUpgrade]
+FriendlyName=能量晶疾行
+Description=武器射擊時提升移動速度
+[HeavyMGIncreaseAccuracy TnDataProvider_WeaponUpgrade]
+FriendlyName=賽博光學
+Description=提升武器精準度 50%
+MpDescription=提升武器精準度
+[Bazooka TnDataProvider_Weapon]
+FriendlyName=暴亂加農砲
+Description=改良型融合火箭發射器。強化後的排氣震動器能以極高速度推進火箭。
+[BazookaReserveAmmo TnDataProvider_WeaponUpgrade]
+FriendlyName=增幅套件
+Description=增加備用彈藥量
+[BazookaFineAimSpeed TnDataProvider_WeaponUpgrade]
+FriendlyName=超光速發射器
+Description=精準瞄準模式下移動速度提升 50%
+[BazookaFastReload TnDataProvider_WeaponUpgrade]
+FriendlyName=超級連結器
+Description=重新裝填時間縮短 50%
+MpDescription=加快重新裝填速度
+[BazookaLargerClip TnDataProvider_WeaponUpgrade]
+FriendlyName=離子彈匣
+Description=增加單一彈匣的彈藥量
+[BazookaFireInterval TnDataProvider_WeaponUpgrade]
+FriendlyName=音爆
+Description=提升武器的射速
+[BazookaLastShotInClip TnDataProvider_WeaponUpgrade]
+FriendlyName=行星毀滅者
+Description=彈匣最後一發造成基礎傷害的 500%
+MpDescription=彈匣最後一發在更大範圍內造成大幅提升的傷害
+[ChainBeam TnDataProvider_Weapon]
+FriendlyName=E.D.K. 電弧裂解砲
+Description=釋放強大的電磁繞射光束，纏繞敵人並連鎖傳遞傷害。
+[ChainBeamReserveAmmo TnDataProvider_WeaponUpgrade]
+FriendlyName=增幅套件
+Description=增加備用彈藥量
+[ChainBeamFastReload TnDataProvider_WeaponUpgrade]
+FriendlyName=超級連結器
+Description=重新裝填時間縮短 50%
+MpDescription=加快重新裝填速度
+[ChainBeamRange TnDataProvider_WeaponUpgrade]
+FriendlyName=能量電池導體
+Description=提升光束射程
+[ChainBeamLargerClip TnDataProvider_WeaponUpgrade]
+FriendlyName=離子彈匣
+Description=增加單一彈匣的彈藥量
+[ChainBeamFiringGroundSpeed TnDataProvider_WeaponUpgrade]
+FriendlyName=零重力外殼
+Description=武器射擊時提升移動速度
+[ChainBeamProjectiles TnDataProvider_WeaponUpgrade]
+FriendlyName=反熱能抑制器
+Description=電磁繞射光束會摧毀所有來襲彈體
+[SawBlade TnDataProvider_Weapon]
+FriendlyName=齒輪粉碎機
+Description=發射會彈跳的刀刃，切穿敵人（彈跳擊殺可獲得額外能量晶碎片）。刀刃最多可同時蓄積三枚。精準瞄準會顯示刀刃軌跡。
+MpDescription=發射會彈跳的刀刃，切穿敵人。精準瞄準會顯示刀刃軌跡。刀刃最多可同時蓄積三枚。
+[SawBladeFastReload TnDataProvider_WeaponUpgrade]
+FriendlyName=超級連結器
+Description=重新裝填時間縮短 50%
+MpDescription=加快重新裝填速度
+[SawBladeReserveAmmo TnDataProvider_WeaponUpgrade]
+FriendlyName=增幅套件
+Description=增加備用彈藥量
+[SawBladeFineAimFootSpeed TnDataProvider_WeaponUpgrade]
+FriendlyName=超光速發射器
+Description=精準瞄準模式下移動速度提升 50%
+MpDescription=精準瞄準模式下提升移動速度
+[SawBladeChargeTime TnDataProvider_WeaponUpgrade]
+FriendlyName=扭矩撕裂者
+Description=武器充能時間縮短 50%
+MpDescription=縮短武器充能時間
+[SawBladeHoming TnDataProvider_WeaponUpgrade]
+FriendlyName=花式射擊
+Description=刀刃從表面彈開後會追蹤目標
+[ShockwaveGun TnDataProvider_Weapon]
+FriendlyName=震波彈弓砲
+Description=發射帶電流星索，纏住並捲繞受害者。這款寬幅彈體也能同時命中多名敵人。
+[RetroBlaster TnDataProvider_Weapon]
+FriendlyName=脆化瓦斯砲
+Description=撞擊時產生極性干擾區。敵人會陷入短暫停滯，隨後被粉碎。
+[RetroScopedPistol TnDataProvider_Weapon]
+FriendlyName=復古爆破槍
+Description=發射復古雷射的手槍。有別於現代雷射，這種老式雷射擊發時會發出「咻咻」聲……而且是粉紅色的。
+[RetroTorqueRifle TnDataProvider_Weapon]
+FriendlyName=電磁弩砲
+Description=發射類似魚叉的彈體，命中時貫穿並擊退目標。被電磁弩砲擊中的敵人很少能再站起來。
+[DrainGun TnDataProvider_Weapon]
+FriendlyName=能量晶收割者
+Description=近距離霰彈槍，以震耳欲聾的兩發連射從受害者身上收割生命值與額外能量晶碎片。
+FriendlyName=能量晶收割者
+MpDescription=近距離霰彈槍，以震耳欲聾的兩發連射對敵人造成嚴重傷害，並為使用者回復生命值
+[DrainGunLargerClip TnDataProvider_WeaponUpgrade]
+FriendlyName=離子彈匣
+Description=增加單一彈匣的彈藥量
+[DrainGunIncreaseDrain TnDataProvider_WeaponUpgrade]
+FriendlyName=死神
+Description=增加從敵人身上收割的生命值
+[DrainGunFastReload TnDataProvider_WeaponUpgrade]
+FriendlyName=超級連結器
+Description=重新裝填時間縮短 50%
+MpDescription=加快重新裝填速度
+[DrainGunRange TnDataProvider_WeaponUpgrade]
+FriendlyName=R-無限探測器
+Description=提升武器的有效射程
+[RepairRay TnDataProvider_Weapon]
+FriendlyName=能量晶修復射線
+Description=可鎖定的光束武器，能治療隊友並傷害敵人。
+[DualHeavyMG TnDataProvider_Weapon]
+FriendlyName=S.O.K.E.
+[TankCannon TnDataProvider_Weapon]
+FriendlyName=巨型震盪加農砲
+[HomingRocketVh TnDataProvider_Weapon]
+FriendlyName=熱能爆裂火箭
+[HomingRocketVehicle TnDataProvider_Weapon]
+FriendlyName=熱能爆裂火箭
+[RocketVh TnDataProvider_Weapon]
+FriendlyName=蝕日火箭
+[RocketVehicle TnDataProvider_Weapon]
+FriendlyName=蝕日火箭
+[AssaultRifleVh TnDataProvider_Weapon]
+FriendlyName=M1 超光速連發槍
+[AssaultRifleVehicle TnDataProvider_Weapon]
+FriendlyName=M1 超光速連發槍
+[PlaneMachineGun TnDataProvider_Weapon]
+FriendlyName=M1 超光速連發槍
+[PlaneAssaultRifle TnDataProvider_Weapon]
+FriendlyName=M1 超光速連發槍
+[PlaneHeavyMachineGun TnDataProvider_Weapon]
+FriendlyName=重型中子砲
+[PlaneRocket TnDataProvider_Weapon]
+FriendlyName=蝕日火箭
+[PlaneMortar TnDataProvider_Weapon]
+FriendlyName=熱能分子炸彈
+[SwindleRockets TnDataProvider_Weapon]
+FriendlyName=扭曲火箭
+[SwindleSentryControl TnDataProvider_Weapon]
+FriendlyName=自動中子砲塔
+[SwoolockMortar TnDataProvider_Weapon]
+FriendlyName=火焰吐息
+[FlakGrenades TnDataProvider_Weapon]
+FriendlyName=破片手榴彈
+Description=破片手榴彈。
+[ProximitySensors TnDataProvider_Weapon]
+FriendlyName=近接感測器
+[KamikazeMines TnDataProvider_Weapon]
+FriendlyName=熱能地雷
+Description=熱追蹤地雷
+[LandMines TnDataProvider_Weapon]
+FriendlyName=地雷
+[CorrosionGrenades TnDataProvider_Weapon]
+FriendlyName=腐蝕手榴彈
+[HealGrenades TnDataProvider_Weapon]
+FriendlyName=能量晶手榴彈
+Description=治療光環手榴彈。
+[FlashBangs TnDataProvider_Weapon]
+FriendlyName=EMP 手榴彈
+Description=干擾電路的閃光彈。
+[ScoutVoice1 TnDataProvider_RobotVoice]
+FriendlyName=語音 1
+[ScoutVoice2 TnDataProvider_RobotVoice]
+FriendlyName=語音 2
+[ScoutVoice3 TnDataProvider_RobotVoice]
+FriendlyName=語音 3
+[LeaderVoice1 TnDataProvider_RobotVoice]
+FriendlyName=語音 1
+[LeaderVoice2 TnDataProvider_RobotVoice]
+FriendlyName=語音 2
+[LeaderVoice3 TnDataProvider_RobotVoice]
+FriendlyName=語音 3
+[ScientistVoice1 TnDataProvider_RobotVoice]
+FriendlyName=語音 1
+[ScientistVoice2 TnDataProvider_RobotVoice]
+FriendlyName=語音 2
+[ScientistVoice3 TnDataProvider_RobotVoice]
+FriendlyName=語音 3
+[SoldierVoice1 TnDataProvider_RobotVoice]
+FriendlyName=語音 1
+[SoldierVoice2 TnDataProvider_RobotVoice]
+FriendlyName=語音 2
+[SoldierVoice3 TnDataProvider_RobotVoice]
+FriendlyName=語音 3
+[StoreHealth TnDataProvider_Skill]
+FriendlyName=生命矩陣
+Description=每次與顯像一號商店互動時，生命值都會完全補滿
+[StoreAmmo TnDataProvider_Skill]
+FriendlyName=彈藥補給器
+Description=每次與顯像一號商店互動時，所有武器的彈藥都會補滿
+[StoreAbilitiesCost TnDataProvider_Skill]
+FriendlyName=拾荒者特惠
+Description=所有 T.E.C.H. 裝備的價格降低 25%
+[StoreWeaponsCost TnDataProvider_Skill]
+FriendlyName=偷襲
+Description=所有武器及其升級的價格降低 25%
+[DecreaseHealthRegenDelay TnDataProvider_Skill]
+FriendlyName=護盾點火器
+Description=縮短能量晶護盾重新生成所需的時間，強化護盾
+[IncreaseBaseHealth TnDataProvider_Skill]
+FriendlyName=能量晶緩衝器
+Description=提升你的總生命值
+[ResourceRefillRate TnDataProvider_Skill]
+FriendlyName=離子技能抑制器
+Description=縮短特殊技能的再生時間來強化技能
+[GroundSpeedStore TnDataProvider_Skill]
+FriendlyName=大師腿部伺服器
+Description=提升機器人的基礎移動速度，讓你移動得更快
+[DamageInVehForm TnDataProvider_Skill]
+FriendlyName=路殺
+Description=強化載具型態的所有武器，提升你在載具型態下造成的傷害
+[DecreaseVehDamage TnDataProvider_Skill]
+FriendlyName=裝甲增壓器
+Description=強化載具裝甲，讓你在載具型態下吸收更多傷害
+[DemonwareRichPresence]
+DWPR_SinglePlayer=單人戰役：{c0x00000002}
+DWPR_Cooperative=合作戰役：{c0x00000002}
+DWPR_Escalation=升級戰：{c0x00000002}
+DWPR_Multiplayer={c0x00000001} 於 {c0x00000002}
+DWPR_GameLobby={c0x00000001} 大廳
+DWPR_Idle=閒置
+DWPR_Frontend=主選單
+DWPR_PartyLobby=隊伍大廳
+DWPR_PublicLobby=公開大廳
+DWPR_PrivateLobby=私人大廳
+DWPR_DM=死鬥
+DWPR_TDM=團隊死鬥
+DWPR_KOTH=權力爭奪
+DWPR_DOM=征服
+DWPR_SV=升級戰
+DWPR_HH=獵頭
+DWPR_CTF=搶旗
+DWPR_EXT=倒數
+DWPR_CP=戰役
+DWPR_CCP=戰役
+DWPR_L01=為團隊犧牲
+DWPR_L02A=保衛方舟
+DWPR_L02B=摧毀迫擊砲
+DWPR_L03A=身處風暴之眼
+DWPR_L03B=尋找恐龍
+DWPR_L04A=突擊艦橋
+DWPR_L04B=與運輸艦交戰
+DWPR_L04C=合體
+DWPR_L05=重組領袖
+DWPR_L06=蹂躪博派
+DWPR_L08A=劃破天際
+DWPR_L08B=碾碎蟲子
+DWPR_L09=離開星球
+DWPR_ARRAY=陣列
+DWPR_BOWELS=內部深處
+DWPR_CONVOY=車隊
+DWPR_LAUNCH=發射
+DWPR_TEMPEST=暴風雨
+DWPR_DISSECT=尖塔
+DWPR_FORSAKEN=荒廢
+DWPR_DESOLATION=荒蕪
+DWPR_CORROSION=腐蝕
+DWPR_SEWERS=下水道
+DWPR_ARK=遺忘
+DWPR_GLADIATOR=引燃
+DWPR_TEMPLE=遠古
+DWPR_IACON=崩落
+DWPR_SEED=種子
+DWPR_BERTH=泊位
+DWPR_COMPLEX=複合設施
+DWPR_RUST=鏽蝕
+DWPR_HOPE=破碎希望
+DWPR_REMNANT=殘跡
+DWPR_ORBITAL=軌道站
+DWPR_STREETS=街道
+DWPR_GORGE=峽谷
+DWPR_GATE=歐米茄之門
+DWPR_MOLTEN=熔岩
+DWPR_DLCMAP01=堡壘
+DWPR_DLCMAP02=浩劫
+DWPR_DLCMAP03=遺棄之地
+DWPR_DLCMAP04=街區
+DWPR_DLCMAP05=大都會
+DWPR_DLCMAP06=脈動
+DWPR_DLCMAP07=地平線
+DWPR_DLCMAP08=湧浪
+DWPR_DLCMAP09=動盪
+DWPR_DLCMAP10=衝擊
+DWPR_DLCMAP11=虛空
+DWPR_DLCMAP12=壓力
+DWPR_DLCMAP13=信標
+DWPR_DLCMAP14=惡地
+DWPR_DLCMAP15=荒蕪
+DWPR_DLCMAP16=流亡
+DWPR_DLCMAP17=難得素
+DWPR_DLCMAP18=融合
+DWPR_DLCMAP19=區域
+DWPR_DLCMAP20=碎片
+DWPR_DLCMAP21=靜滯
+DWPR_DLCMAP22=堡壘
+DWPR_DLCMAP23=
+DWPR_DLCMAP24=
+DWPR_DLCMAP25=
+DWPR_DLCMAP26=
+DWPR_DLCMAP27=
+DWPR_DLCMAP28=
+DWPR_DLCMAP29=
+DWPR_DLCMAP30=
+[TnXpEventTypeAssist]
+Announcement=
+Description=助攻
+[TnXpEventTypeWeakAssist]
+Announcement=
+Description=助攻
+[TnXpEventTypeFirstDeath]
+Announcement=出師不利
+Description=你是這場遊戲第一個陣亡的人。
+[TnXpEventTypeFirstKill]
+Announcement=首殺
+Description=你拿下這場遊戲的首殺。
+[TnXpEventTypeDominationCapture]
+Announcement=征服者
+Description=你佔領了一個征服據點。
+[TnXpEventTypeGameLose]
+Announcement=心情好點沒
+Description=你的隊伍輸了這場對戰。
+[TnXpEventTypeGameWin]
+Announcement=榮耀
+Description=你的隊伍贏了這場對戰。
+[TnXpEventTypeKill]
+Announcement=
+[TnXpEventTypeLongRange]
+Announcement=遠距狙殺
+Description=你在遠距離擊殺了敵人。
+[TnXpEventTypeHeadshot]
+Announcement=一槍爆頭
+Description=你爆頭擊殺了敵人。
+[TnXpEventTypeEndKillStreak]
+Announcement=掃興者
+Description=你終結了敵人的連續擊殺。
+[TnXpEventTypeKillDomination2]
+Announcement=狠狠修理
+Description=你連續擊殺同一名敵人 2 次。
+[TnXpEventTypeKillDomination3]
+Announcement=羞辱
+Description=你連續擊殺同一名敵人 3 次。
+[TnXpEventTypeKillDomination4]
+Announcement=完全壓制
+Description=你連續擊殺同一名敵人 4 次。
+[TnXpEventTypeKilledHover]
+Announcement=活靶
+Description=你擊殺了正在懸浮的敵人。
+[TnXpEventTypeKillerHover]
+Announcement=高高在上
+Description=你在懸浮狀態下擊殺了敵人。
+[TnXpEventTypeKillerLowHealth]
+Announcement=只是皮肉傷！
+Description=你在低生命值時擊殺了敵人。
+[TnXpEventTypeKillFlashBangMelee]
+Announcement=連打帶揍
+Description=你用 EMP 手榴彈癱瘓敵人後，以近戰攻擊擊殺了對方。
+[TnXpEventTypeKillFlashBangLongDistance]
+Announcement=天外飛來一擊
+Description=你在極遠距離用 EMP 手榴彈癱瘓了敵人
+[TnXpEventTypeKillFlashBangGroup]
+Announcement=集體光學突擊
+Description=你用 EMP 手榴彈同時癱瘓了多名敵人
+[TnXpEventTypeKillerFlashbang]
+Announcement=眼見不一定為憑
+Description=你在被閃瞎的狀態下擊殺了敵人！
+[TnXpEventTypeAmmoBeacon4]
+Announcement=全靠隊友
+Description=4 名隊友聚集在你的超能核心範圍內
+[TnXpEventTypeAmmoBeacon5]
+Announcement=差一點可不夠
+Description=只差 1 名隊友就能讓超能核心發揮完整效果
+[TnXpEventTypeAmmoBeacon6]
+Announcement=全員出動
+Description=全隊都聚集在你的超能核心範圍內
+[TnXpEventTypeSniperStreak1]
+Announcement=狙擊連勝
+Description=你用核子充能步槍連續命中 7 發，一發未失
+[TnXpEventTypeFireShotgunDamage]
+Announcement=火力全開
+Description=你用火焰爆裂強化的散射爆破槍焚燒敵人，造成大量傷害
+[TnXpEventTypeHoverJetMelee]
+Announcement=叩叩叩
+Description=你在懸浮時以近戰攻擊擊中一架戰機
+[TnXpEventTypeHoverVehicle]
+Announcement=扣押
+Description=你用懸浮震地重擊擊毀一輛載具
+[TnXpEventTypeClusterJetKill]
+Announcement=燃燒吧
+Description=你用混沌裂隙燃燒器擊毀一架戰機
+[TnXpEventTypePulsarLongDistance]
+Announcement=脈衝星的耐心
+Description=你在遠距離用脈衝星加農砲擊殺敵人
+[TnXpEventTypeBunnyHopper]
+Announcement=彈跳兔
+Description=你在一次生命內跳了異常多次
+[TnXpEventTypeWhirlwindStreak]
+Announcement=塔斯馬尼亞惡魔
+Description=你用一次旋風擊殺多名敵人
+[TnXpEventTypeWhirlwindKillWithMelee]
+Announcement=有勇無謀
+Description=你以近戰攻擊擊殺了正在施展旋風的敵人
+[TnXpEventTypeShieldAbsorb]
+Announcement=萬里長城
+Description=你在一次生命內用破片護盾吸收了異常大量的傷害
+[TnXpEventTypeHeavyMgStreak]
+Announcement=碎鐵連擊
+Description=你持續用碎鐵製造者掃射，擊殺多名敵人
+[TnXpEventTypeHarvesterUnique]
+Announcement=豐饒之角
+Description=你在一次生命內從 5 名不同敵人身上收割能量晶
+[TnXpEventTypeHealBeamUnique]
+Announcement=散播健康
+Description=你在一次生命內治療了 5 名不同隊友
+[TnXpEventTypeHealBeamTotalHealth]
+Announcement=護理奇蹟
+Description=你在一次生命內進行了異常大量的治療
+[TnXpEventTypeRustSentryUnique]
+Announcement=鏽蝕狂潮
+Description=你的鏽蝕哨戒砲減速了 3 名不同敵人
+[TnXpEventTypeSawBladeMultiKill]
+Announcement=花式射擊
+Description=你用齒輪粉碎機的一發充能攻擊擊殺多名敵人
+[TnXpEventTypeFastAbilityCooldownNumTargets]
+Announcement=全場最酷
+Description=你的冷卻器影響了至少 3 名其他隊友
+[TnXpEventTypeHealBeam]
+Announcement=
+Description=治療
+[TnXpEventTypeKillPayback]
+Announcement=復仇
+Description=你擊殺了上次殺死你的敵人。
+[TnXpEventTypeKillPaybackDomination]
+Announcement=掙脫束縛
+Description=你擊殺了曾經壓制你的敵人。
+[TnXpEventTypeKillAfterDeath]
+Announcement=死神
+Description=你死後擊殺了敵人。
+[TnXpEventTypeKillHoverMelee]
+Announcement=打鏽蟲
+Description=你用近戰攻擊擊殺了正在懸浮的敵人。
+[TnXpEventTypeKillStreak3]
+Announcement=3 連續擊殺
+Description=你未陣亡連續擊殺 3 名敵人。
+[TnXpEventTypeKillStreak5]
+Announcement=5 連續擊殺
+Description=你未陣亡連續擊殺 5 名敵人。
+[TnXpEventTypeKillStreak7]
+Announcement=7 連續擊殺
+Description=你未陣亡連續擊殺 7 名敵人。
+[TnXpEventTypeMultiKill2]
+Announcement=雙殺
+Description=你連續擊殺 2 名敵人！
+[TnXpEventTypeMultiKill3]
+Announcement=三殺
+Description=你連續擊殺 3 名敵人！
+[TnXpEventTypeMultiKill4]
+Announcement=四殺
+Description=你連續擊殺 4 名敵人！
+[TnXpEventTypeSentryKill]
+Announcement=
+[TnXpEventTypeCaptureFlag]
+Announcement=抓不到我
+Description=你奪取了敵方旗幟
+[TnXpEventTypeReturnFlag]
+Announcement=無聊但必要
+Description=你歸還了己方旗幟
+[TnXpEventTypeFlagCarrierKill]
+Announcement=掉了東西嗎？
+Description=你擊殺了敵方持旗者
+[TnXpEventTypeZoneHold0]
+Announcement=觀光客
+Description=你在作用中的權力爭奪節點得分。
+[TnXpEventTypeZoneHold1]
+Announcement=還有很多地方要去
+Description=你在作用中的權力爭奪節點得分超過 10 分。
+[TnXpEventTypeZoneHold2]
+Announcement=我也幫了忙
+Description=你在作用中的權力爭奪節點得分超過 20 分。
+[TnXpEventTypeZoneHold3]
+Announcement=佔地為王
+Description=你在作用中的權力爭奪節點得分超過 30 分。
+[TnXpEventTypeZoneHold4]
+Announcement=山丘女王
+Description=你在作用中的權力爭奪節點得分超過 40 分。
+[TnXpEventTypeZoneHold5]
+Announcement=山丘之王
+Description=你在作用中的權力爭奪節點得分超過 50 分。
+[TnXpEventTypeScoreHH1]
+Announcement=火種獵人
+Description=你擄獲了 1 個火種
+[TnXpEventTypeScoreHH2]
+Announcement=積少成多
+Description=你擄獲了 2 個火種
+[TnXpEventTypeScoreHH3]
+Announcement=路邊撿到的
+Description=你擄獲了 3 個火種
+[TnXpEventTypeScoreHH4]
+Announcement=火種魔法
+Description=你擄獲了 4 個火種
+[TnXpEventTypeScoreHH5]
+Announcement=火種之城
+Description=你擄獲了 5 個以上火種
+[TnXpEventTypeDenyHead]
+Announcement=那是我朋友
+Description=你阻止敵人奪走隊友的頭顱
+[TnXpEventTypeDominationPointKill]
+Announcement=滾出去
+Description=你擊殺了正試圖佔領征服據點的敵人。
+[TnXpEventTypeKillHeadCarrier1]
+Announcement=我拿兩個，你一個都沒有
+Description=你擊殺了攜帶 1 個火種的敵人
+[TnXpEventTypeKillHeadCarrier2]
+Announcement=看看我撿到什麼
+Description=你擊殺了攜帶 2 個火種的敵人
+[TnXpEventTypeKillHeadCarrier3]
+Announcement=早該先交出去的
+Description=你擊殺了攜帶 3 個火種的敵人
+[TnXpEventTypeKillHeadCarrier4]
+Announcement=這下還得撿回來……
+Description=你擊殺了攜帶 4 個火種的敵人
+[TnXpEventTypeKillHeadCarrier5]
+Announcement=下火種雨吧！
+Description=你擊殺了攜帶 5 個以上火種的敵人
+[TnXpEventTypeKillScoutMelee]
+Announcement=捅捅捅
+Description=你以近戰攻擊擊殺了敵人。
+[TnXpEventTypeKillScientistMelee]
+Announcement=折翼
+Description=你以近戰攻擊擊殺了敵人。
+[TnXpEventTypeKillLeaderMelee]
+Announcement=險象環生
+Description=你以近戰攻擊擊殺了敵人。
+[TnXpEventTypeKillSoldierMelee]
+Announcement=砸砸砸
+Description=你以近戰攻擊擊殺了敵人。
+[TnXpEventTypeBountifulHarvest]
+Announcement=豐收
+Description=你在一次生命內用能量晶收割者吸取了大量生命值
+[TnXpEventTypeTracerDartActiveLocks]
+Announcement=先知
+Description=你在一次生命內用軌道手槍標記了多名敵人；
+[TnXpEventTypeSlime2]
+Announcement=黏答答
+Description=你用黏液加農砲一發命中兩名敵人
+[TnXpEventTypeSlime3]
+Announcement=黏液終結者
+Description=你在一次生命內讓多名敵人沾上黏液
+[TnXpEventTypeGrenadeLauncherTeamworkKill]
+Announcement=我和我的好夥伴
+Description=你藉由隊友傳遞脈衝星加農砲的彈體擊殺了敵人
+[TnXpEventTypeGrenadeLauncherTeamworkKillReceiver]
+Announcement=我和我的好夥伴
+Description=你替隊友傳遞脈衝星加農砲的彈體，擊殺了敵人
+[TnXpEventTypeRusty2]
+Announcement=雙重鏽蝕
+Description=你與一名隊友疊加鏽蝕效果，合力摧毀敵人
+[TnXpEventTypeRusty3]
+Announcement=三重鏽蝕
+Description=你與兩名隊友疊加鏽蝕效果，合力摧毀敵人
+[TnXpEventTypeRusty4]
+Announcement=四重鏽蝕
+Description=你與三名隊友疊加鏽蝕效果，合力摧毀敵人
+[CHALLENGE_BASIC_LIFETIME TnDataProvider_Challenge]
+ChallengeName=見習生
+Description=在多人對戰中存活 `g 秒且未被擊殺
+[CHALLENGE_BASIC_KILL_HIGHERLEVEL TnDataProvider_Challenge]
+ChallengeName=黑馬
+Description=擊殺 `g 名等級高於你的對手
+[CHALLENGE_BASIC_USE_ABILITY TnDataProvider_Challenge]
+ChallengeName=能量湧現
+Description=使用主動技能 `g 次
+[CHALLENGE_BASIC_FIRST_KILL TnDataProvider_Challenge]
+ChallengeName=首殺
+Description=在多人對戰中拿下首殺 `g 次
+[CHALLENGE_BASIC_FIRST_DEATH TnDataProvider_Challenge]
+ChallengeName=犧牲
+Description=在多人對戰中成為第一個陣亡者 `g 次
+[CHALLENGE_BASIC_ASSIST TnDataProvider_Challenge]
+ChallengeName=擊殺助攻
+Description=在多人對戰中取得 `g 次擊殺助攻
+[CHALLENGE_BASIC_KILL_FINEAIM_OFF TnDataProvider_Challenge]
+ChallengeName=亂槍打鳥
+Description=在不使用精準瞄準的情況下消滅 `g 名對手
+[CHALLENGE_BASIC_KILL_FINEAIM_ON TnDataProvider_Challenge]
+ChallengeName=鷹眼
+Description=使用精準瞄準消滅 `g 名對手
+[CHALLENGE_BASIC_VEHICLE_TIME TnDataProvider_Challenge]
+ChallengeName=車痴
+Description=在載具型態下累計 `g 秒
+[CHALLENGE_BASIC_KILLS TnDataProvider_Challenge]
+ChallengeName=入門試煉
+Description=累計消滅 `g 名敵人
+[CHALLENGE_BASIC_FLAG_RETURN TnDataProvider_Challenge]
+ChallengeName=旗幟守衛
+Description=歸還己方旗幟 `g 次
+[CHALLENGE_BASIC_FLAG_CAPTURE TnDataProvider_Challenge]
+ChallengeName=持旗手
+Description=奪取敵方旗幟 `g 次
+[CHALLENGE_BASIC_DOM_CAPTURE TnDataProvider_Challenge]
+ChallengeName=攻勢凌厲
+Description=佔領征服據點 `g 次
+[CHALLENGE_BASIC_DOM_KILL TnDataProvider_Challenge]
+ChallengeName=節點守衛
+Description=消滅 `g 名正在奪取己方征服據點的敵人
+[CHALLENGE_BASIC_HH_SCORE TnDataProvider_Challenge]
+ChallengeName=火種全歸我
+Description=繳交 `g 個收集到的火種
+[CHALLENGE_BASIC_HH_KILLCARRIER TnDataProvider_Challenge]
+ChallengeName=你掉了東西
+Description=消滅 `g 名攜帶火種的敵人
+[CHALLENGE_BASIC_MULTIKILL TnDataProvider_Challenge]
+ChallengeName=對稱大師
+Description=在多人對戰中取得 `g 次多重擊殺
+[CHALLENGE_BASIC_MVP TnDataProvider_Challenge]
+ChallengeName=殺戮機器
+Description=在 `g 場團隊死鬥中名列隊伍第一
+[CHALLENGE_BASIC_KILLSTREAK TnDataProvider_Challenge]
+ChallengeName=連續擊殺
+Description=在未陣亡的情況下消滅 `g 名敵人
+[CHALLENGE_BASIC_MELEE TnDataProvider_Challenge]
+ChallengeName=近戰
+Description=以近戰攻擊消滅 `g 名敵人
+[CHALLENGE_BASIC_DASH TnDataProvider_Challenge]
+ChallengeName=媽，我沒有輪子！
+Description=在多人對戰中衝刺 `g 公尺
+[CHALLENGE_SCOUT_SHOTGUN TnDataProvider_Challenge]
+ChallengeName=滲透者掠襲
+Description=以滲透者身分用散射爆破槍消滅 `g 名對手
+[CHALLENGE_SCOUT_SNIPERRIFLE TnDataProvider_Challenge]
+ChallengeName=長距離殺手
+Description=以滲透者身分用核子充能步槍消滅 `g 名對手
+[CHALLENGE_SCOUT_SNIPERRIFLE_PLANE TnDataProvider_Challenge]
+ChallengeName=獵鳥人
+Description=以滲透者身分用核子充能步槍擊落 `g 架敵方戰機
+[CHALLENGE_SCOUT_SHOTGUN_FIREBLAST TnDataProvider_Challenge]
+ChallengeName=燒得漂亮
+Description=以滲透者身分用散射爆破槍的火焰爆裂升級點燃並消滅 `g 名敵人
+[CHALLENGE_SCOUT_IONBLASTER TnDataProvider_Challenge]
+ChallengeName=次音速剋星
+Description=以滲透者身分用次音速連發槍消滅 `g 名敵人
+[CHALLENGE_SCOUT_IONBLASTER_SCOUT TnDataProvider_Challenge]
+ChallengeName=邊跑邊打
+Description=以滲透者身分用次音速連發槍消滅 `g 名敵方滲透者
+[CHALLENGE_SCOUT_HEAVYPISTOL TnDataProvider_Challenge]
+ChallengeName=導徑爆破槍專家
+Description=以滲透者身分用導徑爆破槍消滅 `g 名敵人
+[CHALLENGE_SCOUT_HEAVYPISTOL_HEADSHOT TnDataProvider_Challenge]
+ChallengeName=彈道大師
+Description=以滲透者身分用導徑爆破槍爆頭消滅 `g 名敵人
+[CHALLENGE_SCOUT_INVEHICLE_KILL TnDataProvider_Challenge]
+ChallengeName=輪上死神
+Description=用車輛武器消滅 `g 名對手
+[CHALLENGE_SCOUT_INVEHICLE_DISTANCE TnDataProvider_Challenge]
+ChallengeName=公路之旅
+Description=累計行駛 `g 公尺
+[CHALLENGE_SCOUT_GRENADE TnDataProvider_Challenge]
+ChallengeName=砰砰
+Description=用 EMP 手榴彈暈眩 `g 名對手
+[CHALLENGE_SCOUT_GRENADE_VEHICLE TnDataProvider_Challenge]
+ChallengeName=載具爆破
+Description=消滅 `g 輛被 EMP 手榴彈暈眩的敵方載具
+[CHALLENGE_SCOUT_CLOAK_KILL TnDataProvider_Challenge]
+ChallengeName=暗影突襲
+Description=解除隱形後短時間內消滅 `g 名對手
+[CHALLENGE_SCOUT_CLOAK_ESCAPE TnDataProvider_Challenge]
+ChallengeName=瀕死體驗
+Description=在生命值低於 100 時用隱形逃過一死 `g 次
+[CHALLENGE_SCIENTIST_ASSAULTRIFLE TnDataProvider_Challenge]
+ChallengeName=駭客任務
+Description=以科學家身分用中子突擊步槍消滅 `g 名對手
+[CHALLENGE_SCIENTIST_ASSAULTRIFLE_HEADSHOT TnDataProvider_Challenge]
+ChallengeName=腦葉切除
+Description=以科學家身分用中子突擊步槍取得 `g 次爆頭
+[CHALLENGE_SCIENTIST_BURSTRIFLE TnDataProvider_Challenge]
+ChallengeName=爆裂步槍專家
+Description=以科學家身分用光子爆裂步槍消滅 `g 名對手
+[CHALLENGE_SCIENTIST_BURSTRIFLE_FINEAIM TnDataProvider_Challenge]
+ChallengeName=爆裂步槍神射手
+Description=以科學家身分在精準瞄準下用光子爆裂步槍消滅 `g 名對手
+[CHALLENGE_SCIENTIST_SAWBLADE TnDataProvider_Challenge]
+ChallengeName=齒輪粉碎機專家
+Description=以科學家身分用齒輪粉碎機消滅 `g 名對手
+[CHALLENGE_SCIENTIST_SAWBLADE_RICOCHET TnDataProvider_Challenge]
+ChallengeName=擦板射擊
+Description=以科學家身分用彈跳的齒輪粉碎機刀刃消滅 `g 名對手
+[SCIENTIST_TRACER_ASSIST TnDataProvider_Challenge]
+ChallengeName=獵人
+Description=用軌道手槍標記對手後，取得 `g 次擊殺或擊殺助攻
+[CHALLENGE_TRACER_MARKS_LIFE TnDataProvider_Challenge]
+ChallengeName=線人
+Description=在一次生命內標記 `g 名不同敵人
+[CHALLENGE_SCIENTIST_INVEHICLE_DISTANCE TnDataProvider_Challenge]
+ChallengeName=出發吧
+Description=以戰機型態飛行 `g 公尺
+[CHALLENGE_SCIENTIST_INVEHICLE_PLANEKILL TnDataProvider_Challenge]
+ChallengeName=紅男爵
+Description=在戰機型態下擊落 `g 架戰機
+[CHALLENGE_SCIENTIST_SENTRY_KILL TnDataProvider_Challenge]
+ChallengeName=防衛者
+Description=用部署的哨戒砲塔消滅 `g 名敵人
+[CHALLENGE_SCIENTIST_SENTRY_KILL_RUST TnDataProvider_Challenge]
+ChallengeName=想去哪？
+Description=消滅 `g 名被鏽蝕哨戒砲減速的對手
+[CHALLENGE_SCIENTIST_HEAL TnDataProvider_Challenge]
+ChallengeName=我也幫上忙了！
+Description=用治療光束技能累計治療 `g 點生命值
+[CHALLENGE_SCIENTIST_HEAL_SELFDAMAGEKILL TnDataProvider_Challenge]
+ChallengeName=戰鬥醫護兵
+Description=在治療光束的戰鬥醫護兵傷害增益下消滅 `g 名對手
+[CHALLENGE_SOLDIER_MG TnDataProvider_Challenge]
+ChallengeName=X18 神射手
+Description=以泰坦身分用 X18 碎鐵製造者消滅 `g 名對手
+[CHALLENGE_SOLDIER_MG_SOLDIER TnDataProvider_Challenge]
+ChallengeName=X18 決鬥者
+Description=用 X18 碎鐵製造者消滅 `g 名敵方泰坦
+[CHALLENGE_SOLDIER_HARVESTER TnDataProvider_Challenge]
+ChallengeName=能量晶收割者專家
+Description=用能量晶收割者消滅 `g 名對手
+[CHALLENGE_SOLDIER_HARVESTER_HEAL TnDataProvider_Challenge]
+ChallengeName=沒醫護兵也沒問題
+Description=用能量晶收割者治療自己累計 `g 點生命值
+[CHALLENGE_SOLDIER_SLIME TnDataProvider_Challenge]
+ChallengeName=腐蝕黏液加農砲專家
+Description=用腐蝕黏液加農砲減速 `g 名對手
+[CHALLENGE_SOLDIER_SLIME_COMBO TnDataProvider_Challenge]
+ChallengeName=黏液連擊
+Description=用腐蝕黏液加農砲以外的武器或技能消滅 `g 名被減速的對手
+[CHALLENGE_SOLDIER_CHAINBEAM TnDataProvider_Challenge]
+ChallengeName=電弧裂解砲專家
+Description=用 E.D.K. 電弧裂解砲消滅 `g 名對手
+[CHALLENGE_SOLDIER_CHAINBEAM_SCOUT TnDataProvider_Challenge]
+ChallengeName=逃不掉的
+Description=用 E.D.K. 電弧裂解砲消滅 `g 名敵方滲透者
+[CHALLENGE_SOLDIER_INVEHICLE_KILL TnDataProvider_Challenge]
+ChallengeName=戰車指揮官
+Description=用戰車砲消滅 `g 名敵人
+[CHALLENGE_SOLDIER_INVEHICLE_PLANEKILL TnDataProvider_Challenge]
+ChallengeName=防空
+Description=用戰車砲擊落 `g 架敵方戰機
+[CHALLENGE_SOLDIER_WHIRLWIND TnDataProvider_Challenge]
+ChallengeName=切切切
+Description=用旋風消滅 `g 名對手
+[CHALLENGE_SOLDIER_WHIRLWIND_STREAK TnDataProvider_Challenge]
+ChallengeName=旋風連擊
+Description=用一次旋風攻擊消滅 `g 名對手
+[CHALLENGE_SOLDIER_SHIELD_DAMAGE TnDataProvider_Challenge]
+ChallengeName=碰不到我
+Description=用護盾技能吸收 `g 點傷害
+[CHALLENEGE_SOLDIER_SHIELD_ASSIST TnDataProvider_Challenge]
+ChallengeName=致命分心
+Description=在敵人射擊你的護盾時取得 `g 次擊殺助攻
+[CHALLENGE_LEADER_FUSIONCANNON TnDataProvider_Challenge]
+ChallengeName=暴亂加農砲專家
+Description=以毀滅者身分用暴亂加農砲消滅 `g 名對手
+[CHALLENGE_LEADER_FUSIONCANNON_LEADER TnDataProvider_Challenge]
+ChallengeName=正義之槌
+Description=以毀滅者身分用暴亂加農砲消滅 `g 名敵方毀滅者
+[CHALLENGE_LEADER_INVEHICLE_KILL TnDataProvider_Challenge]
+ChallengeName=繼續卡車衝鋒！
+Description=用卡車武器消滅 `g 名對手
+[CHALLENGE_LEADER_INVEHICLE_DISTANCE TnDataProvider_Challenge]
+ChallengeName=出發！
+Description=累計行駛 `g 公尺
+[CHALLENGE_LEADER_PULSARCANNON TnDataProvider_Challenge]
+ChallengeName=脈衝星加農砲專家
+Description=用 A-4 脈衝星加農砲消滅 `g 名對手
+[CHALLENGE_LEADER_PULSARCANNON_JET TnDataProvider_Challenge]
+ChallengeName=脈衝星英雄
+Description=用 A-4 脈衝星加農砲消滅 `g 架敵方戰機
+[CHALLENGE_LEADER_HOMINGROCKET TnDataProvider_Challenge]
+ChallengeName=熱導飛彈發射器專家
+Description=用熱導飛彈發射器消滅 `g 名對手
+[CHALLENGE_LEADER_HOMINGROCKET_NONJET TnDataProvider_Challenge]
+ChallengeName=不只拿來打戰機
+Description=用熱導飛彈發射器消滅 `g 輛敵方汽車、卡車或戰車
+[CHALLENGE_LEADER_CLUSTERCANNON TnDataProvider_Challenge]
+ChallengeName=混沌裂隙燃燒器專家
+Description=用混沌裂隙燃燒器消滅 `g 名對手
+[CHALLENGE_LEADER_CLUSTERCANNON_JET TnDataProvider_Challenge]
+ChallengeName=煙火秀
+Description=用混沌裂隙燃燒器對 `g 架戰機造成傷害
+[CHALLENGE_LEADER_BARRIER TnDataProvider_Challenge]
+ChallengeName=子彈海綿
+Description=部署屏障 `g 次
+[CHALLENGE_LEADER_BARRIER_SLOW TnDataProvider_Challenge]
+ChallengeName=救命恩人
+Description=用纏繞屏障減速 `g 名敵人
+[CHALLENGE_LEADER_HOVER_TIME TnDataProvider_Challenge]
+ChallengeName=漂浮者
+Description=懸浮 `g 秒
+[CHALLENGE_LEADER_HOVER_MELEE TnDataProvider_Challenge]
+ChallengeName=天降死劫
+Description=用懸浮重擊消滅 `g 名敵人
+[Transport_Base_m TnDataProvider_MapInfo]
+FriendlyName=運輸艦
+[TEST_GrimlockLevel_M TnDataProvider_MapInfo]
+FriendlyName=鋼鎖
+[TEST_Stealth_m TnDataProvider_MapInfo]
+FriendlyName=匿蹤
+[InsecticonVignette_m TnDataProvider_MapInfo]
+FriendlyName=昆蟲金剛短劇
+[LabVignette_BASE_m TnDataProvider_MapInfo]
+FriendlyName=實驗室短劇
+[ENV_IAC_Council_base_m TnDataProvider_MapInfo]
+FriendlyName=灰燼荒原短劇
+[ENV_RST_VIG_IP_m TnDataProvider_MapInfo]
+FriendlyName=鏽海短劇
+[Grimlock_Base_m TnDataProvider_MapInfo]
+FriendlyName=鋼鎖原型
+[Stealth_Base_m TnDataProvider_MapInfo]
+FriendlyName=匿蹤原型
+[Grimlock_Design_POC TnDataProvider_MapInfo]
+FriendlyName=鋼鎖設計概念驗證
+[GroundPound TnDataProvider_Ability]
+FriendlyName=震地重擊
+Description=震碎地面！
+[MP_Arena_BASE_m TnDataProvider_MapInfo]
+FriendlyName=調校競技場
+[MP_TestBox TnDataProvider_MapInfo]
+FriendlyName=多人測試場
+[MP_Array_BASE_m TnDataProvider_MapInfo]
+FriendlyName=陣列
+[MP_Tempest_BASE_m TnDataProvider_MapInfo]
+FriendlyName=暴風雨
+[MP_Convoy_BASE_m TnDataProvider_MapInfo]
+FriendlyName=車隊
+[MP_Launch_BASE_m TnDataProvider_MapInfo]
+FriendlyName=發射
+[MP_Bowels_BASE_m TnDataProvider_MapInfo]
+FriendlyName=內部深處
+[MP_Sewers_BASE_m TnDataProvider_MapInfo]
+FriendlyName=下水道
+[MP_Corrosion_BASE_m TnDataProvider_MapInfo]
+FriendlyName=腐蝕
+[MP_Dissect_BASE_m TnDataProvider_MapInfo]
+FriendlyName=尖塔
+[MP_Forsaken_BASE_m TnDataProvider_MapInfo]
+FriendlyName=荒廢
+[MP_Desolation_BASE_m TnDataProvider_MapInfo]
+FriendlyName=荒蕪
+[ESC_Gladiator_BASE_m TnDataProvider_MapInfo]
+FriendlyName=引燃
+[ESC_Temple_BASE_m TnDataProvider_MapInfo]
+FriendlyName=遠古
+[ESC_Ark_BASE_m TnDataProvider_MapInfo]
+FriendlyName=遺忘
+[ESC_Iacon_BASE_m TnDataProvider_MapInfo]
+FriendlyName=崩落
+[CHL_GunCourtyard_BASE_m TnDataProvider_MapInfo]
+FriendlyName=中庭
+[HmDestructibleBlueprint]
+L02a_ArkHealth=方舟燃料補給站
+L02a_LSCShootingRange=閃電突擊隊武器測驗
+L02b_TargetSynch=猛大帥同步
+L03a_Bomb=劇毒能量晶炸彈
+L03a_Cliffjumper=太空橋控制艙
+L03b_SwarmerEscape=劇毒超載倒數
+L03b_Escape=太空橋熔毀
+L04a_BridgeCollapseTimer=橋樑崩塌計時
+L04b_TransportTimerOne=運輸艦逃脫計時
+L04b_TransportTimerTwo=運輸艦逃脫計時
+L04c_DropshipHealth=狂派運輸艦
+L04c_AutobotTurretHealth=防空砲
+L05_MegatronHealth=密卡登能量晶量
+L06_LastStand=鐵甲龍能量晶量
+L08_Grimlock_Slug=嚎叫
+L08_Grimlock_Hardshell=硬殼
+L09_FinalFight_ArkDefense=方舟防禦網能量等級
+L09_FinalFight_LaserbeakHatch=雷射鷹進度
+L09_FinalFight_BruticusShield=混天豹超載護盾
+L09_FinalFight_BruticusArmor=混天豹裝甲
+[TnGameReplicationInfo]
+MessageOfTheDay=你知道可以在顯像一號商店為物品評分嗎？你還能看到社群平均評分，幫助你決定下一次升級
+[TnInteractScriptBindingStoreBase]
+Banner=在戰役中尋找新武器的藍圖，即可在顯像一號商店解鎖將其升級至真正潛力的能力。每把武器都有自己的優勢與弱點。利用數值條判斷適合下一場戰鬥的武器。主要武器比重型武器更精準、彈藥量也更多。然而重型武器傷害更高，並因其特殊功能而更具致命性。在戰役中尋找新武器的藍圖，即可在顯像一號商店解鎖將其升級至真正潛力的能力。你可以升級顯像一號商店，讓每次互動時都自動補滿生命值與彈藥。詳情請參閱技能強化章節。輔助 T.E.C.H. 提供防禦支援，突擊 T.E.C.H. 則強化你的攻擊。所有主要武器都有一項特殊升級，需購買完所有基礎升級後才能解鎖。
+[CharacterMarkerNames]
+TestName=吉米·史密茨
+AirRaid=空襲
+Barricade=判官
+Blastoff=爆炸
+BRAWL=轟天雷
+Breakdown=崩壞
+Bruticus=混天豹
+Bumblebee=大黃蜂
+Cliffjumper=跳崖者
+Deadend=死路
+DecepticonBuddy=狂派
+Demolishor=破壞者
+Frenzy=迷亂
+Grimlock=鋼鎖
+Hardshell=硬殼
+Ironhide=鐵皮
+JAZZ=爵士
+Jetfire=天火
+Kickback=反衝
+Lazerbeak=雷射鷹
+Megatron=密卡登
+Metroplex=猛大帥
+Onslaught=突擊
+OptimusPrime=柯博文
+Perceptor=感知器
+Ratchet=飛輪
+RUMBLE=轟隆隆
+Scattershot=亂射
+Sharpshot=彈片
+Shockwave=震盪波
+Sideswipe=斯偉伯
+Silverbolt=銀箭
+SLUDGE=淤泥
+SLUG=鐵渣
+SNARL=嚎叫
+Soundwave=音波
+Starscream=天王星
+Swindle=詐騙
+SWOOP=飛鏢
+VORTEX=旋風
+Warpath=戰戟
+Wheeljack=千斤頂
+[RobotAltSideSwitchControlScheme TnDataProvider_ControlScheme]
+FriendlyName=戰術家
+[RobotAltTransformControlScheme TnDataProvider_ControlScheme]
+FriendlyName=打擊者
+[RobotAltSprintControlScheme TnDataProvider_ControlScheme]
+FriendlyName=衝鋒者
+[RobotDPadReload TnDataProvider_ControlScheme]
+FriendlyName=囤積者
+[RobotAltBumpersAndTriggersControlScheme TnDataProvider_ControlScheme]
+FriendlyName=左撇子配置
+[VehicleInvertAscensionControlScheme TnDataProvider_ControlScheme]
+FriendlyName=追蹤者
+[SwapSticksControlScheme TnDataProvider_ControlScheme]
+FriendlyName=左撇子配置
+[GrimlockControlScheme TnDataProvider_ControlScheme]
+FriendlyName=預設
+[GrimlockAltControlScheme TnDataProvider_ControlScheme]
+FriendlyName=叛逆者
+[Kbd80ControlScheme TnDataProvider_ControlScheme]
+FriendlyName=殲滅者
+[Kbd81ControlScheme TnDataProvider_ControlScheme]
+FriendlyName=快槍手
+[Kbd82ControlScheme TnDataProvider_ControlScheme]
+FriendlyName=無輪者
+[Kbd83ControlScheme TnDataProvider_ControlScheme]
+FriendlyName=叛逆者
+[KbdLeftyControlScheme TnDataProvider_ControlScheme]
+FriendlyName=左撇子配置
+[GrimlockKbdDefaultControlScheme TnDataProvider_ControlScheme]
+FriendlyName=預設
+[TnOverShieldPickup]
+ItemName=超載護盾
+[TnAmmoCratePickup]
+ItemName=彈藥
+[TnHealthPickup]
+ItemName=生命值
+[Errors]
+ConnectionTimeout=與主機的連線已逾時。因頻寬限制過低，你無法加入主機的遊戲階段。

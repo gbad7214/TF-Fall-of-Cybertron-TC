@@ -1,0 +1,182 @@
+[
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\Descriptions.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\Descriptions.int",
+  "unicode": false,
+  "content_len": 2973
+ },
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\DLCMaps__TransGame.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\DLCMaps__TransGame.int",
+  "unicode": true,
+  "content_len": -643
+ },
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\Engine.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\Engine.int",
+  "unicode": true,
+  "content_len": -5267
+ },
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\Engine_360.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\Engine_360.int",
+  "unicode": false,
+  "content_len": 701
+ },
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\Engine_PS3.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\Engine_PS3.int",
+  "unicode": false,
+  "content_len": 698
+ },
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\GFxUI.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\GFxUI.int",
+  "unicode": false,
+  "content_len": 310
+ },
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\HM_Engine.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\HM_Engine.int",
+  "unicode": false,
+  "content_len": 0
+ },
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\Launch.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\Launch.int",
+  "unicode": true,
+  "content_len": -340
+ },
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\OnlineSubsystemDemonware.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\OnlineSubsystemDemonware.int",
+  "unicode": true,
+  "content_len": -80
+ },
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\Subtitles.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\Subtitles.int",
+  "unicode": true,
+  "content_len": -3472
+ },
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\Switchboard.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\Switchboard.int",
+  "unicode": true,
+  "content_len": -130652
+ },
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\TransContent.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\TransContent.int",
+  "unicode": true,
+  "content_len": -3616
+ },
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\TransGame.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\TransGame.int",
+  "unicode": true,
+  "content_len": -132680
+ },
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\TransGame_360.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\TransGame_360.int",
+  "unicode": false,
+  "content_len": 1756
+ },
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\TransGame_PC.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\TransGame_PC.int",
+  "unicode": true,
+  "content_len": -2031
+ },
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\TransGame_PS3.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\TransGame_PS3.int",
+  "unicode": false,
+  "content_len": 2991
+ },
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\UIText.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\UIText.int",
+  "unicode": true,
+  "content_len": -25290
+ },
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\UIText_360.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\UIText_360.int",
+  "unicode": false,
+  "content_len": 15269
+ },
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\UIText_PC.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\UIText_PC.int",
+  "unicode": true,
+  "content_len": -120
+ },
+ {
+  "raw_name": "%ROOTDIR%TransGame\\Localization\\INT\\UIText_PS3.int",
+  "rel": "%ROOTDIR%TransGame\\Localization\\INT\\UIText_PS3.int",
+  "unicode": false,
+  "content_len": 12561
+ },
+ {
+  "raw_name": "%ROOTDIR%HM_Engine\\Localization\\INT\\Descriptions.int",
+  "rel": "%ROOTDIR%HM_Engine\\Localization\\INT\\Descriptions.int",
+  "unicode": false,
+  "content_len": 2557
+ },
+ {
+  "raw_name": "%ROOTDIR%Engine\\Localization\\INT\\Core.int",
+  "rel": "%ROOTDIR%Engine\\Localization\\INT\\Core.int",
+  "unicode": false,
+  "content_len": 6983
+ },
+ {
+  "raw_name": "%ROOTDIR%Engine\\Localization\\INT\\Descriptions.int",
+  "rel": "%ROOTDIR%Engine\\Localization\\INT\\Descriptions.int",
+  "unicode": false,
+  "content_len": 8350
+ },
+ {
+  "raw_name": "%ROOTDIR%Engine\\Localization\\INT\\Engine.int",
+  "rel": "%ROOTDIR%Engine\\Localization\\INT\\Engine.int",
+  "unicode": false,
+  "content_len": 13855
+ },
+ {
+  "raw_name": "%ROOTDIR%Engine\\Localization\\INT\\GFxUI.int",
+  "rel": "%ROOTDIR%Engine\\Localization\\INT\\GFxUI.int",
+  "unicode": false,
+  "content_len": 229
+ },
+ {
+  "raw_name": "%ROOTDIR%Engine\\Localization\\INT\\Launch.int",
+  "rel": "%ROOTDIR%Engine\\Localization\\INT\\Launch.int",
+  "unicode": false,
+  "content_len": 658
+ },
+ {
+  "raw_name": "%ROOTDIR%Engine\\Localization\\INT\\OnlineSubsystemDemonware.int",
+  "rel": "%ROOTDIR%Engine\\Localization\\INT\\OnlineSubsystemDemonware.int",
+  "unicode": false,
+  "content_len": 31
+ },
+ {
+  "raw_name": "%ROOTDIR%Engine\\Localization\\INT\\OnlineSubsystemGameSpy.int",
+  "rel": "%ROOTDIR%Engine\\Localization\\INT\\OnlineSubsystemGameSpy.int",
+  "unicode": false,
+  "content_len": 123
+ },
+ {
+  "raw_name": "%ROOTDIR%Engine\\Localization\\INT\\Startup.int",
+  "rel": "%ROOTDIR%Engine\\Localization\\INT\\Startup.int",
+  "unicode": false,
+  "content_len": 1714
+ },
+ {
+  "raw_name": "%ROOTDIR%Engine\\Localization\\INT\\XWindow.int",
+  "rel": "%ROOTDIR%Engine\\Localization\\INT\\XWindow.int",
+  "unicode": false,
+  "content_len": 104
+ }
+]

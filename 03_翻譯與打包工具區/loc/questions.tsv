@@ -1,0 +1,14 @@
+編號	檔案	行號	原文	我的譯文	疑點	建議選項	狀態
+Q001	UIText.int	11/12/35	Accept / Accept2 / Select	確定／接受／選擇	同一頁兩個「選擇」易混淆	已定案：Accept=確定、Accept2=接受、Select=選擇	已定案
+Q002	UIText.int	37	Cycle Standings	切換榜單	與 Leaderboard（切換排行榜）接近	已定案：切換榜單	已定案
+Q003	UIText.int	159	Analysis	分析	零件資訊欄標題	已定案：分析	已定案
+Q004	UIText.int	164	Personality	個人化	內含配色、語音、重新命名	已定案：個人化	已定案
+Q005	UIText.int	178	Decals	貼紙	「貼花」為大陸用語	已定案：貼紙（後續 SelectDecals 一併統一）	已定案
+Q006	UIText.int	187	Prime	至尊	配置等級標籤	已定案：至尊	已定案
+Q007	UIText.int	110	Warp Cannons	剩餘的次元扭曲砲	複數	已定案：剩餘的	已定案
+Q008	UIText.int	115	bring the Autobots to heel	讓博派俯首稱臣	混天豹登場台詞	已定案：讓博派俯首稱臣	已定案
+Q009	DLCMaps__TransGame.int	2/4/6/8	Fortress / Havoc / Forsaken / District	堡壘／浩劫／遺棄之地／街區	DLC 對戰地圖名稱	已定案：堡壘／浩劫／遺棄之地／街區（已寫入對照表）	已定案
+Q010	TransContent.int	34	V32.Cybr Corrupt@r	V32.Cybr 侵蝕器	自創科技名	已定案：V32.Cybr 侵蝕器（已寫入對照表）	已定案
+Q011	DLCMaps__TransGame.int	15-22	to activate … / to turn off floodgate	啟動……／關閉洩洪閘	去掉「以」字，保留原文開頭空白	已定案：啟動斷路器／啟動離子哨戒…（已重套）	已定案
+Q012	DLCMaps__TransGame.int	21	Nucleon Shock Cannon	核子震波加農砲	物理震波，非角色 Shockwave	已定案：核子震波加農砲	已定案
+Q013	TransContent.int	62	Thermo Mine Payload	熱能感應地雷（… 熱追蹤）	備註用語	已定案：「追熱」改為「熱追蹤」（已重套）	已定案

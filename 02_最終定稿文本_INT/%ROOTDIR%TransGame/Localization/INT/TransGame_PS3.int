@@ -1,0 +1,44 @@
+;NOTE: For PS3 should buttons and trigger buttons are reversed
+[TnPlayerInput]
+KeyDescriptions[0]=(Description="Jump", Plane="Ascend")
+KeyDescriptions[1]=(Description="", Robot="Throw Grenade / Detach Turret", Plane="Descend")
+KeyDescriptions[2]=(Description="Reload / Interact")
+KeyDescriptions[3]=(Description="", Robot="Swap Weapons", Plane="Swap Weapons (SP)")
+KeyDescriptions[4]=(Description="Fire")
+KeyDescriptions[5]=(Description="Boost", Robot="Fine Aim")
+KeyDescriptions[6]=(Description="Ability 1", Plane="+{ls} Rolls", Car="+{ls} Flips", Truck="Ram", Tank="Quick Turn")
+KeyDescriptions[7]=(Description="", Robot="Ability 2")
+KeyDescriptions[8]=(Description="", Robot="Melee", Car="", Truck="", Tank="", Plane="")
+KeyDescriptions[9]=(Description="Change Form")
+KeyDescriptions[10]=(Description="", Robot="Camera", Car="Camera/Steer", Truck="Camera/Steer", Tank="Camera/Steer", Plane="Camera/Steer")
+KeyDescriptions[11]=(Description="Move")
+KeyDescriptions[12]=(Description="")
+KeyDescriptions[13]=(Description="Look At")
+KeyDescriptions[14]=(Description="Kill Streak (MP)")
+KeyDescriptions[15]=(Description="")
+KeyDescriptions[16]=(Description="Scoreboard (MP)")
+KeyDescriptions[17]=(Description="Pause")
+;TnInputCommandToBindingMapper must match the same number of elements as defined in DefaultInput.ini
+[TnInputCommandToBindingMapper]
+KeyToActionScriptBindings[0]=(Key="XboxTypeS_A", ActionScript="{ButtonA}")
+KeyToActionScriptBindings[1]=(Key="XboxTypeS_B", ActionScript="{ButtonB}")
+KeyToActionScriptBindings[2]=(Key="XboxTypeS_X", ActionScript="{ButtonX}")
+KeyToActionScriptBindings[3]=(Key="XboxTypeS_Y", ActionScript="{ButtonY}")
+KeyToActionScriptBindings[4]=(Key="XboxTypeS_LeftShoulder", ActionScript="{ButtonL1}")
+KeyToActionScriptBindings[5]=(Key="XboxTypeS_LeftTrigger", ActionScript="{ButtonL2}")
+KeyToActionScriptBindings[6]=(Key="XboxTypeS_LeftThumbstick", ActionScript="{ButtonL3}")
+KeyToActionScriptBindings[7]=(Key="XboxTypeS_RightShoulder", ActionScript="{ButtonR1}")
+KeyToActionScriptBindings[8]=(Key="XboxTypeS_RightTrigger", ActionScript="{ButtonR2}")
+KeyToActionScriptBindings[9]=(Key="XboxTypeS_RightThumbstick", ActionScript="{ButtonR3}")
+KeyToActionScriptBindings[10]=(Key="XboxTypeS_LeftX", ActionScript="{LStick}")
+KeyToActionScriptBindings[11]=(Key="XboxTypeS_RightX", ActionScript="{RStick}")
+KeyToActionScriptBindings[12]=(Key="XboxTypeS_DPad_Up", ActionScript="{DpadUp}")
+KeyToActionScriptBindings[13]=(Key="XboxTypeS_DPad_Down", ActionScript="{DpadDown}")
+KeyToActionScriptBindings[14]=(Key="XboxTypeS_DPad_Left", ActionScript="{DpadLeft}")
+KeyToActionScriptBindings[15]=(Key="XboxTypeS_DPad_Right", ActionScript="{DpadRight}")
+KeyToActionScriptBindings[16]=(Key="XboxTypeS_Start", ActionScript="{ButtonStart}")
+KeyToActionScriptBindings[17]=(Key="XboxTypeS_Back", ActionScript="{ButtonBack}")
+[DemonwareRichPresence]
+DWPR_PartyLobby=Party Lobby
+[HudText]
+Interact=Press B to Interact with the Terminals

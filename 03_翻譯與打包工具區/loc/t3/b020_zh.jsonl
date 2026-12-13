@@ -1,0 +1,108 @@
+{"id": "TransGame.int:2762", "zh": "暴亂加農砲"}
+{"id": "TransGame.int:2763", "zh": "改良型融合火箭發射器。強化後的排氣震動器能以極高速度推進火箭。"}
+{"id": "TransGame.int:2781", "zh": "行星毀滅者"}
+{"id": "TransGame.int:2782", "zh": "彈匣最後一發造成基礎傷害的 500%"}
+{"id": "TransGame.int:2783", "zh": "彈匣最後一發在更大範圍內造成大幅提升的傷害"}
+{"id": "TransGame.int:2785", "zh": "E.D.K. 電弧裂解砲"}
+{"id": "TransGame.int:2786", "zh": "釋放強大的電磁繞射光束，纏繞敵人並連鎖傳遞傷害。"}
+{"id": "TransGame.int:2795", "zh": "能量電池導體"}
+{"id": "TransGame.int:2796", "zh": "提升光束射程"}
+{"id": "TransGame.int:2801", "zh": "零重力外殼"}
+{"id": "TransGame.int:2804", "zh": "反熱能抑制器"}
+{"id": "TransGame.int:2805", "zh": "電磁繞射光束會摧毀所有來襲彈體"}
+{"id": "TransGame.int:2807", "zh": "齒輪粉碎機"}
+{"id": "TransGame.int:2808", "zh": "發射會彈跳的刀刃，切穿敵人（彈跳擊殺可獲得額外能量晶碎片）。刀刃最多可同時蓄積三枚。精準瞄準會顯示刀刃軌跡。"}
+{"id": "TransGame.int:2809", "zh": "發射會彈跳的刀刃，切穿敵人。精準瞄準會顯示刀刃軌跡。刀刃最多可同時蓄積三枚。"}
+{"id": "TransGame.int:2819", "zh": "精準瞄準模式下移動速度提升 50%"}
+{"id": "TransGame.int:2820", "zh": "精準瞄準模式下提升移動速度"}
+{"id": "TransGame.int:2822", "zh": "扭矩撕裂者"}
+{"id": "TransGame.int:2823", "zh": "武器充能時間縮短 50%"}
+{"id": "TransGame.int:2824", "zh": "縮短武器充能時間"}
+{"id": "TransGame.int:2826", "zh": "花式射擊"}
+{"id": "TransGame.int:2827", "zh": "刀刃從表面彈開後會追蹤目標"}
+{"id": "TransGame.int:2829", "zh": "震波彈弓砲"}
+{"id": "TransGame.int:2830", "zh": "發射帶電流星索，纏住並捲繞受害者。這款寬幅彈體也能同時命中多名敵人。"}
+{"id": "TransGame.int:2832", "zh": "脆化瓦斯砲"}
+{"id": "TransGame.int:2833", "zh": "撞擊時產生極性干擾區。敵人會陷入短暫停滯，隨後被粉碎。"}
+{"id": "TransGame.int:2835", "zh": "復古爆破槍"}
+{"id": "TransGame.int:2836", "zh": "發射復古雷射的手槍。有別於現代雷射，這種老式雷射擊發時會發出「咻咻」聲……而且是粉紅色的。"}
+{"id": "TransGame.int:2838", "zh": "電磁弩砲"}
+{"id": "TransGame.int:2839", "zh": "發射類似魚叉的彈體，命中時貫穿並擊退目標。被電磁弩砲擊中的敵人很少能再站起來。"}
+{"id": "TransGame.int:2841", "zh": "能量晶收割者"}
+{"id": "TransGame.int:2842", "zh": "近距離霰彈槍，以震耳欲聾的兩發連射從受害者身上收割生命值與額外能量晶碎片。"}
+{"id": "TransGame.int:2844", "zh": "近距離霰彈槍，以震耳欲聾的兩發連射對敵人造成嚴重傷害，並為使用者回復生命值"}
+{"id": "TransGame.int:2849", "zh": "死神"}
+{"id": "TransGame.int:2850", "zh": "增加從敵人身上收割的生命值"}
+{"id": "TransGame.int:2856", "zh": "R-無限探測器"}
+{"id": "TransGame.int:2857", "zh": "提升武器的有效射程"}
+{"id": "TransGame.int:2860", "zh": "可鎖定的光束武器，能治療隊友並傷害敵人。"}
+{"id": "TransGame.int:2864", "zh": "巨型震盪加農砲"}
+{"id": "TransGame.int:2866", "zh": "熱能爆裂火箭"}
+{"id": "TransGame.int:2870", "zh": "蝕日火箭"}
+{"id": "TransGame.int:2874", "zh": "M1 超光速連發槍"}
+{"id": "TransGame.int:2882", "zh": "重型中子砲"}
+{"id": "TransGame.int:2886", "zh": "熱能分子炸彈"}
+{"id": "TransGame.int:2888", "zh": "扭曲火箭"}
+{"id": "TransGame.int:2890", "zh": "自動中子砲塔"}
+{"id": "TransGame.int:2892", "zh": "火焰吐息"}
+{"id": "TransGame.int:2894", "zh": "破片手榴彈"}
+{"id": "TransGame.int:2895", "zh": "破片手榴彈。"}
+{"id": "TransGame.int:2897", "zh": "近接感測器"}
+{"id": "TransGame.int:2899", "zh": "熱能地雷"}
+{"id": "TransGame.int:2900", "zh": "熱追蹤地雷"}
+{"id": "TransGame.int:2902", "zh": "地雷"}
+{"id": "TransGame.int:2904", "zh": "腐蝕手榴彈"}
+{"id": "TransGame.int:2906", "zh": "能量晶手榴彈"}
+{"id": "TransGame.int:2907", "zh": "治療光環手榴彈。"}
+{"id": "TransGame.int:2909", "zh": "EMP 手榴彈"}
+{"id": "TransGame.int:2910", "zh": "干擾電路的閃光彈。"}
+{"id": "TransGame.int:2912", "zh": "語音 1"}
+{"id": "TransGame.int:2914", "zh": "語音 2"}
+{"id": "TransGame.int:2916", "zh": "語音 3"}
+{"id": "TransGame.int:2936", "zh": "生命矩陣"}
+{"id": "TransGame.int:2937", "zh": "每次與顯像一號商店互動時，生命值都會完全補滿"}
+{"id": "TransGame.int:2939", "zh": "彈藥補給器"}
+{"id": "TransGame.int:2940", "zh": "每次與顯像一號商店互動時，所有武器的彈藥都會補滿"}
+{"id": "TransGame.int:2942", "zh": "拾荒者特惠"}
+{"id": "TransGame.int:2943", "zh": "所有 T.E.C.H. 裝備的價格降低 25%"}
+{"id": "TransGame.int:2945", "zh": "偷襲"}
+{"id": "TransGame.int:2946", "zh": "所有武器及其升級的價格降低 25%"}
+{"id": "TransGame.int:2948", "zh": "護盾點火器"}
+{"id": "TransGame.int:2949", "zh": "縮短能量晶護盾重新生成所需的時間，強化護盾"}
+{"id": "TransGame.int:2951", "zh": "能量晶緩衝器"}
+{"id": "TransGame.int:2952", "zh": "提升你的總生命值"}
+{"id": "TransGame.int:2954", "zh": "離子技能抑制器"}
+{"id": "TransGame.int:2955", "zh": "縮短特殊技能的再生時間來強化技能"}
+{"id": "TransGame.int:2957", "zh": "大師腿部伺服器"}
+{"id": "TransGame.int:2958", "zh": "提升機器人的基礎移動速度，讓你移動得更快"}
+{"id": "TransGame.int:2960", "zh": "路殺"}
+{"id": "TransGame.int:2961", "zh": "強化載具型態的所有武器，提升你在載具型態下造成的傷害"}
+{"id": "TransGame.int:2963", "zh": "裝甲增壓器"}
+{"id": "TransGame.int:2964", "zh": "強化載具裝甲，讓你在載具型態下吸收更多傷害"}
+{"id": "TransGame.int:2966", "zh": "單人戰役：{c0x00000002}"}
+{"id": "TransGame.int:2967", "zh": "合作戰役：{c0x00000002}"}
+{"id": "TransGame.int:2968", "zh": "升級戰：{c0x00000002}"}
+{"id": "TransGame.int:2969", "zh": "{c0x00000001}：{c0x00000002}"}
+{"id": "TransGame.int:2970", "zh": "{c0x00000001} 大廳"}
+{"id": "TransGame.int:2971", "zh": "閒置"}
+{"id": "TransGame.int:2972", "zh": "主選單"}
+{"id": "TransGame.int:2974", "zh": "公開大廳"}
+{"id": "TransGame.int:2975", "zh": "私人大廳"}
+{"id": "TransGame.int:2986", "zh": "為團隊犧牲"}
+{"id": "TransGame.int:2987", "zh": "保衛方舟"}
+{"id": "TransGame.int:2988", "zh": "摧毀迫擊砲"}
+{"id": "TransGame.int:2989", "zh": "身處風暴之眼"}
+{"id": "TransGame.int:2990", "zh": "尋找恐龍"}
+{"id": "TransGame.int:2991", "zh": "突擊艦橋"}
+{"id": "TransGame.int:2992", "zh": "與運輸艦交戰"}
+{"id": "TransGame.int:2993", "zh": "合體"}
+{"id": "TransGame.int:2994", "zh": "重組領袖"}
+{"id": "TransGame.int:2995", "zh": "蹂躪博派"}
+{"id": "TransGame.int:2996", "zh": "劃破天際"}
+{"id": "TransGame.int:2997", "zh": "碾碎蟲子"}
+{"id": "TransGame.int:2998", "zh": "離開星球"}
+{"id": "TransGame.int:2999", "zh": "陣列"}
+{"id": "TransGame.int:3000", "zh": "內部深處"}
+{"id": "TransGame.int:3002", "zh": "發射"}
+{"id": "TransGame.int:3003", "zh": "暴風雨"}
+{"id": "TransGame.int:3004", "zh": "尖塔"}

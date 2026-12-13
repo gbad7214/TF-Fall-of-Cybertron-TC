@@ -1,0 +1,9 @@
+[Errors]
+CorruptDLCMessage=A content package appears damaged or unreadable.  Please re-download the damaged content package.
+ConnectionFailed=Your connection to the host has been lost.
+ConnectionFailedHostQuit=Your connection to the host has been lost.
+ConnectionTimeout=Your connection to the host timed out.
+NetHDSpace=There is not enough space on your HDD to download the package. You will need to free some space to download packages.
+InvalidUrl=You must be logged in to PlayStationí²®Network, have an active network connection and be connected to the TRANSFORMERS: Fall of Cybertron server to play PlayStationí²®Network matches.
+[PlayerReplicationInfo]
+PlayerName.FriendlyName=Online ID

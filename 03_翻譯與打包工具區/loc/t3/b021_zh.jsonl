@@ -1,0 +1,161 @@
+{"id": "TransGame.int:3005", "zh": "荒廢"}
+{"id": "TransGame.int:3006", "zh": "荒蕪"}
+{"id": "TransGame.int:3007", "zh": "腐蝕"}
+{"id": "TransGame.int:3008", "zh": "下水道"}
+{"id": "TransGame.int:3009", "zh": "遺忘"}
+{"id": "TransGame.int:3010", "zh": "引燃"}
+{"id": "TransGame.int:3011", "zh": "遠古"}
+{"id": "TransGame.int:3012", "zh": "崩落"}
+{"id": "TransGame.int:3013", "zh": "種子"}
+{"id": "TransGame.int:3014", "zh": "泊位"}
+{"id": "TransGame.int:3015", "zh": "複合設施"}
+{"id": "TransGame.int:3016", "zh": "鏽蝕"}
+{"id": "TransGame.int:3017", "zh": "破碎希望"}
+{"id": "TransGame.int:3018", "zh": "殘跡"}
+{"id": "TransGame.int:3020", "zh": "街道"}
+{"id": "TransGame.int:3021", "zh": "峽谷"}
+{"id": "TransGame.int:3022", "zh": "歐米茄之門"}
+{"id": "TransGame.int:3023", "zh": "熔岩"}
+{"id": "TransGame.int:3028", "zh": "大都會"}
+{"id": "TransGame.int:3029", "zh": "脈動"}
+{"id": "TransGame.int:3030", "zh": "地平線"}
+{"id": "TransGame.int:3031", "zh": "湧浪"}
+{"id": "TransGame.int:3032", "zh": "動盪"}
+{"id": "TransGame.int:3033", "zh": "衝擊"}
+{"id": "TransGame.int:3034", "zh": "虛空"}
+{"id": "TransGame.int:3035", "zh": "壓力"}
+{"id": "TransGame.int:3036", "zh": "信標"}
+{"id": "TransGame.int:3037", "zh": "惡地"}
+{"id": "TransGame.int:3039", "zh": "流亡"}
+{"id": "TransGame.int:3040", "zh": "難得素"}
+{"id": "TransGame.int:3041", "zh": "融合"}
+{"id": "TransGame.int:3042", "zh": "區域"}
+{"id": "TransGame.int:3043", "zh": "碎片"}
+{"id": "TransGame.int:3044", "zh": "靜滯"}
+{"id": "TransGame.int:3045", "zh": "堡壘"}
+{"id": "TransGame.int:3056", "zh": "助攻"}
+{"id": "TransGame.int:3061", "zh": "出師不利"}
+{"id": "TransGame.int:3062", "zh": "你是這場遊戲第一個陣亡的人。"}
+{"id": "TransGame.int:3064", "zh": "首殺"}
+{"id": "TransGame.int:3065", "zh": "你拿下這場遊戲的首殺。"}
+{"id": "TransGame.int:3067", "zh": "征服者"}
+{"id": "TransGame.int:3068", "zh": "你佔領了一個征服據點。"}
+{"id": "TransGame.int:3070", "zh": "心情好點沒"}
+{"id": "TransGame.int:3071", "zh": "你的隊伍輸了這場對戰。"}
+{"id": "TransGame.int:3073", "zh": "榮耀"}
+{"id": "TransGame.int:3074", "zh": "你的隊伍贏了這場對戰。"}
+{"id": "TransGame.int:3078", "zh": "遠距狙殺"}
+{"id": "TransGame.int:3079", "zh": "你在遠距離擊殺了敵人。"}
+{"id": "TransGame.int:3081", "zh": "一槍爆頭"}
+{"id": "TransGame.int:3082", "zh": "你爆頭擊殺了敵人。"}
+{"id": "TransGame.int:3084", "zh": "掃興者"}
+{"id": "TransGame.int:3085", "zh": "你終結了敵人的連續擊殺。"}
+{"id": "TransGame.int:3087", "zh": "狠狠修理"}
+{"id": "TransGame.int:3088", "zh": "你連續擊殺同一名敵人 2 次。"}
+{"id": "TransGame.int:3090", "zh": "羞辱"}
+{"id": "TransGame.int:3091", "zh": "你連續擊殺同一名敵人 3 次。"}
+{"id": "TransGame.int:3093", "zh": "完全壓制"}
+{"id": "TransGame.int:3094", "zh": "你連續擊殺同一名敵人 4 次。"}
+{"id": "TransGame.int:3096", "zh": "活靶"}
+{"id": "TransGame.int:3097", "zh": "你擊殺了正在懸浮的敵人。"}
+{"id": "TransGame.int:3099", "zh": "高高在上"}
+{"id": "TransGame.int:3100", "zh": "你在懸浮狀態下擊殺了敵人。"}
+{"id": "TransGame.int:3102", "zh": "只是皮肉傷！"}
+{"id": "TransGame.int:3103", "zh": "你在低生命值時擊殺了敵人。"}
+{"id": "TransGame.int:3105", "zh": "連打帶揍"}
+{"id": "TransGame.int:3106", "zh": "你用 EMP 手榴彈癱瘓敵人後，以近戰攻擊擊殺了對方。"}
+{"id": "TransGame.int:3108", "zh": "天外飛來一擊"}
+{"id": "TransGame.int:3109", "zh": "你在極遠距離用 EMP 手榴彈癱瘓了敵人"}
+{"id": "TransGame.int:3111", "zh": "集體光學突擊"}
+{"id": "TransGame.int:3112", "zh": "你用 EMP 手榴彈同時癱瘓了多名敵人"}
+{"id": "TransGame.int:3114", "zh": "眼見不一定為憑"}
+{"id": "TransGame.int:3115", "zh": "你在被閃瞎的狀態下擊殺了敵人！"}
+{"id": "TransGame.int:3117", "zh": "全靠隊友"}
+{"id": "TransGame.int:3118", "zh": "4 名隊友聚集在你的超能核心範圍內"}
+{"id": "TransGame.int:3120", "zh": "差一點可不夠"}
+{"id": "TransGame.int:3121", "zh": "只差 1 名隊友就能讓超能核心發揮完整效果"}
+{"id": "TransGame.int:3123", "zh": "全員出動"}
+{"id": "TransGame.int:3124", "zh": "全隊都聚集在你的超能核心範圍內"}
+{"id": "TransGame.int:3126", "zh": "狙擊連勝"}
+{"id": "TransGame.int:3127", "zh": "你用核子充能步槍連續命中 7 發，一發未失"}
+{"id": "TransGame.int:3129", "zh": "火力全開"}
+{"id": "TransGame.int:3130", "zh": "你用火焰爆裂強化的散射爆破槍焚燒敵人，造成大量傷害"}
+{"id": "TransGame.int:3132", "zh": "叩叩叩"}
+{"id": "TransGame.int:3133", "zh": "你在懸浮時以近戰攻擊擊中一架戰機"}
+{"id": "TransGame.int:3135", "zh": "扣押"}
+{"id": "TransGame.int:3136", "zh": "你用懸浮震地重擊擊毀一輛載具"}
+{"id": "TransGame.int:3138", "zh": "燃燒吧"}
+{"id": "TransGame.int:3139", "zh": "你用混沌裂隙燃燒器擊毀一架戰機"}
+{"id": "TransGame.int:3141", "zh": "脈衝星的耐心"}
+{"id": "TransGame.int:3142", "zh": "你在遠距離用脈衝星加農砲擊殺敵人"}
+{"id": "TransGame.int:3144", "zh": "彈跳兔"}
+{"id": "TransGame.int:3145", "zh": "你在一次生命內跳了異常多次"}
+{"id": "TransGame.int:3147", "zh": "塔斯馬尼亞惡魔"}
+{"id": "TransGame.int:3148", "zh": "你用一次旋風擊殺多名敵人"}
+{"id": "TransGame.int:3150", "zh": "有勇無謀"}
+{"id": "TransGame.int:3151", "zh": "你以近戰攻擊擊殺了正在施展旋風的敵人"}
+{"id": "TransGame.int:3153", "zh": "萬里長城"}
+{"id": "TransGame.int:3154", "zh": "你在一次生命內用破片護盾吸收了異常大量的傷害"}
+{"id": "TransGame.int:3156", "zh": "碎鐵連擊"}
+{"id": "TransGame.int:3157", "zh": "你持續用碎鐵製造者掃射，擊殺多名敵人"}
+{"id": "TransGame.int:3159", "zh": "豐饒之角"}
+{"id": "TransGame.int:3160", "zh": "你在一次生命內從 5 名不同敵人身上收割能量晶"}
+{"id": "TransGame.int:3162", "zh": "散播健康"}
+{"id": "TransGame.int:3163", "zh": "你在一次生命內治療了 5 名不同隊友"}
+{"id": "TransGame.int:3165", "zh": "護理奇蹟"}
+{"id": "TransGame.int:3166", "zh": "你在一次生命內進行了異常大量的治療"}
+{"id": "TransGame.int:3168", "zh": "鏽蝕狂潮"}
+{"id": "TransGame.int:3169", "zh": "你的鏽蝕哨戒砲減速了 3 名不同敵人"}
+{"id": "TransGame.int:3172", "zh": "你用齒輪粉碎機的一發充能攻擊擊殺多名敵人"}
+{"id": "TransGame.int:3174", "zh": "全場最酷"}
+{"id": "TransGame.int:3175", "zh": "你的冷卻器影響了至少 3 名其他隊友"}
+{"id": "TransGame.int:3180", "zh": "復仇"}
+{"id": "TransGame.int:3181", "zh": "你擊殺了上次殺死你的敵人。"}
+{"id": "TransGame.int:3183", "zh": "掙脫束縛"}
+{"id": "TransGame.int:3184", "zh": "你擊殺了曾經壓制你的敵人。"}
+{"id": "TransGame.int:3186", "zh": "死神"}
+{"id": "TransGame.int:3187", "zh": "你死後擊殺了敵人。"}
+{"id": "TransGame.int:3189", "zh": "打鏽蟲"}
+{"id": "TransGame.int:3190", "zh": "你用近戰攻擊擊殺了正在懸浮的敵人。"}
+{"id": "TransGame.int:3192", "zh": "3 連續擊殺"}
+{"id": "TransGame.int:3193", "zh": "你未陣亡連續擊殺 3 名敵人。"}
+{"id": "TransGame.int:3195", "zh": "5 連續擊殺"}
+{"id": "TransGame.int:3196", "zh": "你未陣亡連續擊殺 5 名敵人。"}
+{"id": "TransGame.int:3198", "zh": "7 連續擊殺"}
+{"id": "TransGame.int:3199", "zh": "你未陣亡連續擊殺 7 名敵人。"}
+{"id": "TransGame.int:3201", "zh": "雙殺"}
+{"id": "TransGame.int:3202", "zh": "你連續擊殺 2 名敵人！"}
+{"id": "TransGame.int:3204", "zh": "三殺"}
+{"id": "TransGame.int:3205", "zh": "你連續擊殺 3 名敵人！"}
+{"id": "TransGame.int:3207", "zh": "四殺"}
+{"id": "TransGame.int:3208", "zh": "你連續擊殺 4 名敵人！"}
+{"id": "TransGame.int:3212", "zh": "抓不到我"}
+{"id": "TransGame.int:3213", "zh": "你奪取了敵方旗幟"}
+{"id": "TransGame.int:3215", "zh": "無聊但必要"}
+{"id": "TransGame.int:3216", "zh": "你歸還了己方旗幟"}
+{"id": "TransGame.int:3218", "zh": "掉了東西嗎？"}
+{"id": "TransGame.int:3219", "zh": "你擊殺了敵方持旗者"}
+{"id": "TransGame.int:3221", "zh": "觀光客"}
+{"id": "TransGame.int:3222", "zh": "你在作用中的權力爭奪節點得分。"}
+{"id": "TransGame.int:3224", "zh": "還有很多地方要去"}
+{"id": "TransGame.int:3225", "zh": "你在作用中的權力爭奪節點得分超過 10 分。"}
+{"id": "TransGame.int:3227", "zh": "我也幫了忙"}
+{"id": "TransGame.int:3228", "zh": "你在作用中的權力爭奪節點得分超過 20 分。"}
+{"id": "TransGame.int:3230", "zh": "佔地為王"}
+{"id": "TransGame.int:3231", "zh": "你在作用中的權力爭奪節點得分超過 30 分。"}
+{"id": "TransGame.int:3233", "zh": "山丘女王"}
+{"id": "TransGame.int:3234", "zh": "你在作用中的權力爭奪節點得分超過 40 分。"}
+{"id": "TransGame.int:3236", "zh": "山丘之王"}
+{"id": "TransGame.int:3237", "zh": "你在作用中的權力爭奪節點得分超過 50 分。"}
+{"id": "TransGame.int:3239", "zh": "火種獵人"}
+{"id": "TransGame.int:3240", "zh": "你擄獲了 1 個火種"}
+{"id": "TransGame.int:3242", "zh": "積少成多"}
+{"id": "TransGame.int:3243", "zh": "你擄獲了 2 個火種"}
+{"id": "TransGame.int:3245", "zh": "路邊撿到的"}
+{"id": "TransGame.int:3246", "zh": "你擄獲了 3 個火種"}
+{"id": "TransGame.int:3248", "zh": "火種魔法"}
+{"id": "TransGame.int:3249", "zh": "你擄獲了 4 個火種"}
+{"id": "TransGame.int:3251", "zh": "火種之城"}
+{"id": "TransGame.int:3252", "zh": "你擄獲了 5 個以上火種"}
+{"id": "TransGame.int:3254", "zh": "那是我朋友"}
+{"id": "TransGame.int:3255", "zh": "你阻止敵人奪走隊友的頭顱"}

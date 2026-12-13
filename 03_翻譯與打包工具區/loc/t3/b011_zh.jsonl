@@ -1,0 +1,96 @@
+{"id": "TransGame.int:570", "zh": "持旗者擊殺數"}
+{"id": "TransGame.int:571", "zh": "旗幟歸還次數"}
+{"id": "TransGame.int:572", "zh": "旗幟得分次數"}
+{"id": "TransGame.int:573", "zh": "旗幟拾取次數"}
+{"id": "TransGame.int:574", "zh": "持旗時間"}
+{"id": "TransGame.int:578", "zh": "完成次數"}
+{"id": "TransGame.int:584", "zh": "上升（戰機）"}
+{"id": "TransGame.int:588", "zh": "互動"}
+{"id": "TransGame.int:589", "zh": "切換武器"}
+{"id": "TransGame.int:590", "zh": "發射武器"}
+{"id": "TransGame.int:593", "zh": "加速"}
+{"id": "TransGame.int:603", "zh": "鏡頭"}
+{"id": "TransGame.int:605", "zh": "抓取／投擲"}
+{"id": "TransGame.int:652", "zh": "戰鬥"}
+{"id": "TransGame.int:654", "zh": "變形測試場"}
+{"id": "TransGame.int:656", "zh": "變形測試場 2.0"}
+{"id": "TransGame.int:658", "zh": "AI 測試地圖"}
+{"id": "TransGame.int:660", "zh": "AI 戰鬥測試地圖"}
+{"id": "TransGame.int:662", "zh": "擊殺敵人數"}
+{"id": "TransGame.int:663", "zh": "救贖者評分"}
+{"id": "TransGame.int:666", "zh": "顯示名稱"}
+{"id": "TransGame.int:686", "zh": "佔領節點中"}
+{"id": "TransGame.int:688", "zh": "這裡應該要有文字！"}
+{"id": "TransGame.int:690", "zh": "讓指針保持穩定！"}
+{"id": "TransGame.int:692", "zh": "輕按按鍵"}
+{"id": "TransGame.int:694", "zh": "按住按鍵"}
+{"id": "TransGame.int:696", "zh": "正在復活 `p"}
+{"id": "TransGame.int:697", "zh": "正在復活"}
+{"id": "TransGame.int:699", "zh": "隊伍名稱"}
+{"id": "TransGame.int:700", "zh": "近戰擊殺數"}
+{"id": "TransGame.int:703", "zh": "角色"}
+{"id": "TransGame.int:707", "zh": "延遲"}
+{"id": "TransGame.int:710", "zh": "金錢"}
+{"id": "TransGame.int:715", "zh": "拾取物"}
+{"id": "TransGame.int:716", "zh": "冷卻技能"}
+{"id": "TransGame.int:717", "zh": "能量晶技能"}
+{"id": "TransGame.int:719", "zh": "載具"}
+{"id": "TransGame.int:722", "zh": "按 <<CancelLever>> 取消"}
+{"id": "TransGame.int:723", "zh": "按 <<UseInteract>> 互動"}
+{"id": "TransGame.int:724", "zh": "按 <<UseInteract>> 撬開門"}
+{"id": "TransGame.int:725", "zh": "按 <<UseInteract>> 抓住拉桿"}
+{"id": "TransGame.int:726", "zh": "按 <<UseInteract>> 進入砲塔"}
+{"id": "TransGame.int:727", "zh": "按 <<UseInteract>> 安裝分子保險絲"}
+{"id": "TransGame.int:728", "zh": "按 <<UseInteract>> 放置熱核炸藥包"}
+{"id": "TransGame.int:729", "zh": "按 <<UseInteract>> 放置 EMP 炸藥包"}
+{"id": "TransGame.int:730", "zh": "按 <<UseInteract>> 駭入哨戒砲控制台"}
+{"id": "TransGame.int:731", "zh": "按 <<UseInteract>> 使用顯像一號商店"}
+{"id": "TransGame.int:732", "zh": "按 <<PullLever>> 拉動"}
+{"id": "TransGame.int:733", "zh": "按 <<Assassinate>> 處決"}
+{"id": "TransGame.int:735", "zh": "按 <<Assassinate>> 放置熱核炸藥包"}
+{"id": "TransGame.int:736", "zh": "按 <<UseInteract>> 破壞"}
+{"id": "TransGame.int:737", "zh": "按 <<UseInteract>> 離開砲塔"}
+{"id": "TransGame.int:738", "zh": "按 <<InteractCommand1>> 拆下砲塔"}
+{"id": "TransGame.int:739", "zh": "按住 <<Pickup>> 拾取 `p"}
+{"id": "TransGame.int:740", "zh": "無法拾取 `p"}
+{"id": "TransGame.int:741", "zh": "按住 <<Pickup>> 拾取 `p 的彈藥"}
+{"id": "TransGame.int:742", "zh": "按住 <<Pickup>> 拾取 <font color='#3399FF'>`p</font> 藍圖"}
+{"id": "TransGame.int:743", "zh": "按住 <<Pickup>> 播放語音紀錄"}
+{"id": "TransGame.int:744", "zh": "按住 <<Pickup>> 以 <font face='$NumberFontWide' color='#FFCC00'>*`c</font> 購買 `p"}
+{"id": "TransGame.int:745", "zh": "按 <<UseInteract>> 啟動軍械補給箱 <font face='$NumberFontWide' color='#FFCC00'>*`c</font>"}
+{"id": "TransGame.int:746", "zh": "輕按 <<Reload>> 重新裝填"}
+{"id": "TransGame.int:747", "zh": "按住 <<UseInteract>> 復活"}
+{"id": "TransGame.int:748", "zh": "按 <<Confirm>> 確認目標"}
+{"id": "TransGame.int:749", "zh": "按 <<PullObject>> 拉動物件"}
+{"id": "TransGame.int:750", "zh": "按 <<Transform>> 解除黏性火箭"}
+{"id": "TransGame.int:751", "zh": "使用 <<aTurn>> 環顧四周"}
+{"id": "TransGame.int:752", "zh": "按 <<Confirm>> 反轉控制"}
+{"id": "TransGame.int:753", "zh": "按 <<Fire>> 發射武器"}
+{"id": "TransGame.int:754", "zh": "使用 <<aBaseY>> 移動"}
+{"id": "TransGame.int:755", "zh": "拾取彈藥補給以補充備用彈藥"}
+{"id": "TransGame.int:756", "zh": "按 <<Reload>> 重新裝填"}
+{"id": "TransGame.int:757", "zh": "按 <<FineAim>> 放大瞄準"}
+{"id": "TransGame.int:758", "zh": "戰鬥中緊貼掩護"}
+{"id": "TransGame.int:759", "zh": "按 <<PressJump>> 跳躍"}
+{"id": "TransGame.int:760", "zh": "按 <<Ability1>> 衝刺"}
+{"id": "TransGame.int:761", "zh": "先按 <<PressJump>>，再按 <<Ability1>> 進行跳躍衝刺"}
+{"id": "TransGame.int:762", "zh": "按 <<Melee>> 近戰攻擊"}
+{"id": "TransGame.int:763", "zh": "按住 <<Ability1>> 奔跑"}
+{"id": "TransGame.int:764", "zh": "拾取能量晶補給以完全修復"}
+{"id": "TransGame.int:765", "zh": "按 <<ChangeHandedness>> 交換持槍手"}
+{"id": "TransGame.int:767", "zh": "接著按 <<Melee>> 施展衝刺近戰"}
+{"id": "TransGame.int:768", "zh": "按 {DpadDown} 裝備軌道信標"}
+{"id": "TransGame.int:769", "zh": "按 <<Transform>> 變形"}
+{"id": "TransGame.int:770", "zh": "按住 <<Boost>> 加速"}
+{"id": "TransGame.int:771", "zh": "按 <<Fire>> 發射載具武器"}
+{"id": "TransGame.int:772", "zh": "按住 <<Boost>> 並按 <<Ability0>> 使用氮氣"}
+{"id": "TransGame.int:774", "zh": "裝備 <font color=\"#FFCC00\">重型武器</font>"}
+{"id": "TransGame.int:775", "zh": "拾取 <font color=\"#FFCC00\">重型彈藥</font> 以補充重型武器備用彈藥"}
+{"id": "TransGame.int:776", "zh": "按 <<NextWeapon>> 切換 <font color='#00FFFF'>主要武器</font> 與 <font color=\"#FFCC00\">重型武器</font>"}
+{"id": "TransGame.int:777", "zh": "使用 <<aBaseY>> 爬行"}
+{"id": "TransGame.int:778", "zh": "按 <<Transform>> 變形"}
+{"id": "TransGame.int:779", "zh": "按住 <<Boost>> 加速"}
+{"id": "TransGame.int:780", "zh": "使用 <<Boost>> 撞穿殘破的牆壁"}
+{"id": "TransGame.int:781", "zh": "按 <<Fire>> 發射載具武器"}
+{"id": "TransGame.int:782", "zh": "按 <<Boost>> 與 <<Ability0>> 提升衝撞速度"}
+{"id": "TransGame.int:783", "zh": "按 <<UseInteract>> 互動"}

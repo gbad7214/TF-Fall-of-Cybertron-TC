@@ -1,0 +1,25 @@
+;TnInputCommandToBindingMapper must match the same number of elements as defined in DefaultInput.ini
+[TnInputCommandToBindingMapper]
+KeyToActionScriptBindings[0]=(Key="MouseWheel/PageUp/PageDown", ActionScript="<font color='#FF9333'>滑鼠滾輪</font>")
+KeyToActionScriptBindings[1]=(Key="G", ActionScript="<font color='#FF9333'>G</font>")
+KeyToActionScriptBindings[2]=(Key="Q", ActionScript="<font color='#FF9333'>Q</font>")
+KeyToActionScriptBindings[3]=(Key="E", ActionScript="<font color='#FF9333'>E</font>")
+KeyToActionScriptBindings[4]=(Key="R", ActionScript="<font color='#FF9333'>R</font>")
+KeyToActionScriptBindings[5]=(Key="F", ActionScript="<font color='#FF9333'>F</font>")
+KeyToActionScriptBindings[6]=(Key="C", ActionScript="<font color='#FF9333'>C</font>")
+KeyToActionScriptBindings[7]=(Key="V", ActionScript="<font color='#FF9333'>V</font>")
+KeyToActionScriptBindings[8]=(Key="B", ActionScript="<font color='#FF9333'>B</font>")
+KeyToActionScriptBindings[9]=(Key="Control", ActionScript="<font color='#FF9333'>CTRL</font>")
+KeyToActionScriptBindings[10]=(Key="Shift", ActionScript="<font color='#FF9333'>SHIFT</font>")
+KeyToActionScriptBindings[11]=(Key="Space", ActionScript="<font color='#FF9333'>SPACE</font>")
+KeyToActionScriptBindings[12]=(Key="Move", ActionScript="<font color='#FF9333'>W, S, A, D</font>")
+KeyToActionScriptBindings[13]=(Key="Turn", ActionScript="<font color='#FF9333'>滑鼠</font>")
+KeyToActionScriptBindings[14]=(Key="LookAround", ActionScript="<font color='#FF9333'>滑鼠</font>")
+KeyToActionScriptBindings[15]=(Key="RightMouseButton", ActionScript="<font color='#FF9333'>滑鼠右鍵</font>")
+KeyToActionScriptBindings[16]=(Key="LeftMouseButton", ActionScript="<font color='#FF9333'>滑鼠左鍵</font>")
+KeyToActionScriptBindings[17]=(Key="Q/MiddleMouseButton", ActionScript="<font color='#FF9333'>滑鼠中鍵</font>")
+KeyToActionScriptBindings[18]=(Key="BarrelRollDirection", ActionScript="<font color='#FF9333'>A, D</font>")
+[DemonwareRichPresence]
+DWPR_PartyLobby=隊伍大廳
+[HudText]
+Interact=按 B 與終端機互動

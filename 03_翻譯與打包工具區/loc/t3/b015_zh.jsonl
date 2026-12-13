@@ -1,0 +1,49 @@
+{"id": "TransGame.int:1300", "zh": "你在排行榜上超越了 `p"}
+{"id": "TransGame.int:1302", "zh": "`n 連續擊殺！"}
+{"id": "TransGame.int:1303", "zh": "`k 正創下 `n 連續擊殺！"}
+{"id": "TransGame.int:1307", "zh": "`k 終結了 `o 的連續擊殺"}
+{"id": "TransGame.int:1309", "zh": "多重擊殺！（3）"}
+{"id": "TransGame.int:1310", "zh": "狂暴擊殺！（5）"}
+{"id": "TransGame.int:1311", "zh": "究極擊殺！（7）"}
+{"id": "TransGame.int:1313", "zh": "`k 還差一次擊殺！"}
+{"id": "TransGame.int:1314", "zh": "`k 還差 `n 次擊殺！"}
+{"id": "TransGame.int:1316", "zh": "Mark-0 軌道信標已啟動"}
+{"id": "TransGame.int:1317", "zh": "敵方軌道偵察信標已啟動"}
+{"id": "TransGame.int:1319", "zh": "彈藥補充程序已啟動"}
+{"id": "TransGame.int:1327", "zh": "博派已佔領節點"}
+{"id": "TransGame.int:1328", "zh": "狂派已佔領節點"}
+{"id": "TransGame.int:1329", "zh": "節點爭奪中"}
+{"id": "TransGame.int:1330", "zh": "作用中節點已變更"}
+{"id": "TransGame.int:1332", "zh": "博派[Autobot]"}
+{"id": "TransGame.int:1333", "zh": "狂派[Decepticon]"}
+{"id": "TransGame.int:1334", "zh": "`k 奪取了 `f 旗幟"}
+{"id": "TransGame.int:1336", "zh": "`k 放下了 `f 旗幟"}
+{"id": "TransGame.int:1337", "zh": "`k 佔領了 `f 旗幟"}
+{"id": "TransGame.int:1338", "zh": "`f 旗幟已歸還"}
+{"id": "TransGame.int:1340", "zh": "雙倍傷害"}
+{"id": "TransGame.int:1341", "zh": "技能充能"}
+{"id": "TransGame.int:1342", "zh": "生命值回復"}
+{"id": "TransGame.int:1343", "zh": "經驗值加倍"}
+{"id": "TransGame.int:1344", "zh": "`k 拾取了雙倍傷害"}
+{"id": "TransGame.int:1345", "zh": "`k 拾取了技能充能"}
+{"id": "TransGame.int:1346", "zh": "`k 拾取了生命值回復"}
+{"id": "TransGame.int:1347", "zh": "`k 拾取了經驗值加倍"}
+{"id": "TransGame.int:1349", "zh": "新導航點已啟用"}
+{"id": "TransGame.int:1351", "zh": "第 `n 波開始"}
+{"id": "TransGame.int:1353", "zh": "`p 現在是 `l 級 `s"}
+{"id": "TransGame.int:1361", "zh": "佔領"}
+{"id": "TransGame.int:1362", "zh": "防守"}
+{"id": "TransGame.int:1366", "zh": "等待"}
+{"id": "TransGame.int:1367", "zh": "奪取"}
+{"id": "TransGame.int:1369", "zh": "擊殺"}
+{"id": "TransGame.int:1370", "zh": "歸還"}
+{"id": "TransGame.int:1371", "zh": "護送"}
+{"id": "TransGame.int:1381", "zh": "一決勝負"}
+{"id": "TransGame.int:1383", "zh": "作用中節點"}
+{"id": "TransGame.int:1385", "zh": "快來這裡！"}
+{"id": "TransGame.int:1387", "zh": "缺少武器，需在 TransContent.int 中加入項目"}
+{"id": "TransGame.int:1389", "zh": "`k 摧毀了 `o"}
+{"id": "TransGame.int:1543", "zh": "自訂滲透者"}
+{"id": "TransGame.int:1546", "zh": "自訂科學家"}
+{"id": "TransGame.int:1549", "zh": "自訂泰坦"}
+{"id": "TransGame.int:1552", "zh": "自訂毀滅者"}

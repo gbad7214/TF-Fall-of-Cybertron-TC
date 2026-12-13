@@ -1,0 +1,200 @@
+[UIDataProvider_OnlineFriends]
+OfflineText=離線
+OnlineText=線上
+AwayText=暫離
+BusyText=忙碌
+NickNameCol=名稱
+PresenceInfoCol=線上狀態
+bIsOnlineCol=已上線
+bIsPlayingCol=遊戲中
+bIsPlayingThisGameCol=正在玩此遊戲
+bIsJoinableCol=可加入
+bHasVoiceSupportCol=支援語音
+[DmgType_Suicided]
+DeathString=`o 失蹤了
+Suicide=`o 失蹤了
+[GameReplicationInfo]
+MessageOfTheDay=""
+[GameInfo]
+DefaultPlayerName=預設
+[Errors]
+NetHDSpace=你的硬碟空間不足，無法下載此套件。請釋放一些空間後再下載。
+NetOpen=開啟檔案失敗
+NetWrite=寫入檔案失敗
+NetRefused=伺服器拒絕傳送「%s」
+NetClose=關閉檔案失敗
+NetSize=檔案大小不符
+NetMove=移動檔案失敗
+NetInvalid=收到無效的檔案請求
+DownloadFailed=下載套件「%s」失敗：%s
+RequestDenied=伺服器要求待處理關卡的檔案：已拒絕
+LoadError=連線錯誤
+ConnectionFailed_Title=連線錯誤
+ConnectionFailed=與主機的連線已中斷。
+ConnectionFailedHostQuit=與主機的連線已中斷。
+ChAllocate=無法配置通道
+NetAlready=已在連線狀態
+NetListen=監聽失敗：沒有可用的連結器內容
+LoadEntry=無法載入項目：%s
+InvalidLink=連結無效：%s
+FailedBrowse=無法進入 %s：%s。請檢查日誌中的錯誤。
+Listen=監聽失敗：%s
+AbortToEntry=失敗；返回項目選單
+ServerOpen=伺服器無法開啟網路 URL
+ServerListen=專用伺服器無法監聽：%s
+Pending=連線至「%s」的待處理連線失敗；%s
+LoadPlayerClass=無法載入玩家職業
+ClientOutdated=你嘗試加入的對戰執行的是不相容的遊戲版本。請嘗試升級遊戲版本。
+ServerOutdated=伺服器版本已過舊
+FailedMapload_NotFound=在命令列指定的地圖「%s」找不到。要改為載入預設地圖嗎？
+DebuggerPresentError=遊戲偵測到你正在執行使用者模式或核心模式的除錯器，因此無法繼續。請關閉所有除錯工具並重新啟動遊戲。
+NetworkInit=網路層初始化失敗。
+CreateMatchError=建立對戰失敗
+UsedCheatCommands=使用了網路對戰不允許的主控台指令。你必須重新啟動遊戲才能建立對戰。
+ConnectionTimeout=與主機的連線逾時。
+NegativeDeltaTime=偵測到 CPU 時間漂移！請查閱版本說明以了解處理方式。
+CorruptDLCTitle=內容已損毀
+CorruptDLCMessage=某個內容套件似乎已損毀或無法讀取。請重新下載損毀的內容套件。
+LoadError=遊戲連線失敗
+InvalidUrl=你無法與遊戲建立連線。遊戲已滿或已不再開放。
+NoDownload=你沒有目前對戰使用的地圖，缺少地圖將無法進入對戰。
+FailedFindPackage=你沒有目前對戰使用的地圖，缺少地圖將無法進入對戰。
+[Progress]
+CancelledConnect=已取消連線嘗試
+RunningNet=%s：%s（%i 名玩家）
+NetReceiving=正在接收「%s」：%i/%i
+NetReceiveOk=成功接收「%s」
+NetSend=正在傳送「%s」
+NetSending=正在傳送「%s」：%i/%i
+Connecting=連線中……
+Listening=正在等待用戶端連線……
+Loading=載入中
+Saving=儲存中
+Paused=已被 %s 暫停
+ReceiveFile=正在接收「%s」（按 F10 取消）
+ReceiveOptionalFile=正在接收選用檔案「%s」（按 F10 略過）
+ReceiveSize=大小 %iK，完成 %3.1f%%
+ConnectingText=連線中（按 F10 取消）：
+Success=成功
+[GameViewportClient]
+LoadingMessage=載入中
+SavingMessage=儲存中
+ConnectingMessage=連線中
+PausedMessage=已暫停
+PrecachingMessage=預先快取中
+[PlayerController]
+QuickSaveString=快速儲存中
+NoPauseMessage=遊戲無法暫停
+ViewingFrom=目前視角來自
+OwnCamera=目前使用自己的攝影機視角
+[HUD]
+LoadingMessage=載入中
+SavingMessage=儲存中
+ConnectingMessage=連線中
+PausedMessage=已暫停
+[Inventory]
+PickupMessage=取得了一件物品。
+[LevelInfo]
+Title=未命名
+[Weapon]
+ItemName=武器
+[GameMessage]
+SwitchLevelMessage=切換關卡中
+LeftMessage= 離開了遊戲。
+FailedTeamMessage=無法為玩家找到隊伍
+FailedPlaceMessage=找不到起始位置
+FailedSpawnMessage=無法生成玩家
+EnteredMessage= 加入了遊戲。
+MaxedOutMessage=伺服器人數已滿。
+ArbitrationMessage=遊戲階段已經開始。
+OvertimeMessage=正規時間結束時分數相同。驟死延長賽！！！
+GlobalNameChange=將名稱變更為
+NewTeamMessage=現在效力於
+NoNameChange=名稱已被使用。
+VoteStarted=發起了投票。
+VotePassed=投票通過。
+MustHaveStats=必須啟用統計才能加入此伺服器。
+CantBeSpectator=抱歉，你目前無法成為觀戰者。
+CantBePlayer=抱歉，你目前無法成為參與中的玩家。
+BecameSpectator=成為了觀戰者。
+NewPlayerMessage=一名新玩家加入了遊戲。
+KickWarning=你即將因閒置而被踢出！
+NewSpecMessage=一名觀戰者進入了遊戲。
+SpecEnteredMessage= 以觀戰者身分加入。
+[DmgType_Telefragged]
+DeathString=`o 被 `k 傳送壓殺
+Suicide=`o 被 `k 傳送壓殺
+[DmgType_Fell]
+DeathString=`k 把 `o 推下邊緣。
+Suicide=`o 留下了一個小坑
+[FailedConnect]
+FailMessage[0]=無法加入遊戲。需要密碼。
+FailMessage[1]=無法加入遊戲。密碼錯誤。
+FailMessage[2]=無法加入遊戲。遊戲已經開始。
+FailMessage[3]=無法加入遊戲。
+[AccessControl]
+IPBanned=你的 IP 位址已遭此伺服器封鎖。
+WrongPassword=你輸入的密碼不正確。
+NeedPassword=你需要輸入密碼才能加入此遊戲。
+SessionBanned=你的 IP 位址已遭目前遊戲階段封鎖。
+KickedMsg=你已被強制移出遊戲。
+DefaultKickReason=你已被強制移出遊戲。
+IdleKickReason=因閒置而被踢出。
+StandbyKickReason=因網路連線遭竄改、疑似作弊而被踢出。
+BadPingKickReason=因網路連線遭竄改、疑似作弊而被踢出。
+ACDisplayText[0]=遊戲密碼
+ACDisplayText[1]=存取政策
+ACDisplayText[2]=管理員密碼
+ACDescText[0]=若設定此密碼，玩家必須輸入密碼才能加入此伺服器。
+ACDescText[1]=指定已封鎖的 IP 位址或位址範圍。
+ACDescText[2]=在此伺服器以管理員權限登入所需的密碼。
+[UIDataProvider_OnlineFriendMessages]
+SendingPlayerNameCol=寄件者名稱
+bIsFriendInviteCol=好友邀請
+bWasAcceptedCol=好友邀請已接受
+bWasDeniedCol=好友邀請已拒絕
+MessageCol=訊息
+[OnlineGameSettings]
+NumPublicConnections.FriendlyName=公開名額上限
+NumPrivateConnections.FriendlyName=私密名額上限
+NumOpenPublicConnections.FriendlyName=開放公開名額
+NumOpenPrivateConnections.FriendlyName=開放私密名額
+bShouldAdvertise.FriendlyName=公開顯示
+bIsLanMatch.FriendlyName=LAN 對戰
+bUsesStats.FriendlyName=使用統計
+bAllowJoinInProgress.FriendlyName=允許中途加入
+bAllowInvites.FriendlyName=允許邀請
+bUsesPresence.FriendlyName=啟用線上狀態
+bAllowJoinViaPresence.FriendlyName=允許透過線上狀態加入
+bUsesArbitration.FriendlyName=仲裁
+OwningPlayerName.FriendlyName=伺服器
+PingInMs.FriendlyName=延遲
+bIsDedicated.FriendlyName=專用伺服器
+bIsListPlay.FriendlyName=公開列表
+AverageSkillRating.FriendlyName=技巧評分
+[UIDataStore_OnlineStats]
+PlayerNickData.PlayerNickColumnName=名稱
+RankNameMetaData.RankColumnName=排名
+TeamNameMetaData.TeamColumnName=隊伍
+[PlayerReplicationInfo]
+Score.FriendlyName=分數
+Deaths.FriendlyName=死亡數
+PlayerName.FriendlyName=名稱
+PlayerAlias.FriendlyName=別名
+bAdmin.FriendlyName=管理員
+bIsSpectator.FriendlyName=觀戰者
+bOnlySpectator.FriendlyName=僅限觀戰
+bWaitingPlayer.FriendlyName=等待中
+bReadyToPlay.FriendlyName=準備就緒
+bOutOfLives.FriendlyName=生命次數用盡
+bBot.FriendlyName=機器人
+bHasFlag.FriendlyName=擁有力量密鑰
+bHasBeenWelcomed.FriendlyName=已受歡迎
+Kills.FriendlyName=擊殺數
+Ping.FriendlyName=延遲
+[TeamInfo]
+TeamName=隊伍
+TeamName.FriendlyName=名稱
+Size.FriendlyName=人數
+Score.FriendlyName=分數
+TeamIndex.FriendlyName=索引

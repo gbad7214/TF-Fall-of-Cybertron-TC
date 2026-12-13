@@ -1,0 +1,12 @@
+[FontLib]
+FontLib=Fonts_en.fonts_en
+[Fonts]
+TitleFont=Times New Roman,bold
+NormalFont=Arial Unicode MS,Normal
+SmallFont=Tahoma,Normal
+[IME]
+MoviePath=GFxIME.IME
+[Translation]
+Enable=1
+[Global]
+No Trigger=No Trigger!

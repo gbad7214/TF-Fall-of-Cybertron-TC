@@ -1,0 +1,78 @@
+{"id": "TransGame.int:2513", "zh": "散射爆破槍"}
+{"id": "TransGame.int:2514", "zh": "配備離子扭矩加速器的自動霰彈槍，具備高射速與凶猛的近距離制止力。"}
+{"id": "TransGame.int:2526", "zh": "音爆"}
+{"id": "TransGame.int:2527", "zh": "提升武器的射速"}
+{"id": "TransGame.int:2529", "zh": "火焰爆裂"}
+{"id": "TransGame.int:2530", "zh": "子彈有 25% 的機率使敵人著火"}
+{"id": "TransGame.int:2531", "zh": "子彈傷害較低，但會使敵人著火，持續造成更多傷害"}
+{"id": "TransGame.int:2533", "zh": "次音速連發槍"}
+{"id": "TransGame.int:2534", "zh": "搭載超頻新星後燃器的近距離衝鋒槍。裝備時移動速度更快。它仍是賽博坦上射速最快的武器。"}
+{"id": "TransGame.int:2536", "zh": "賽博光學"}
+{"id": "TransGame.int:2537", "zh": "提升武器精準度 50%"}
+{"id": "TransGame.int:2538", "zh": "提升武器精準度"}
+{"id": "TransGame.int:2544", "zh": "熄燈"}
+{"id": "TransGame.int:2545", "zh": "擊中敵人後提升武器精準度 50%"}
+{"id": "TransGame.int:2556", "zh": "渦輪增壓器"}
+{"id": "TransGame.int:2557", "zh": "每次命中都會短暫大幅提升機器人移動速度"}
+{"id": "TransGame.int:2559", "zh": "雷霆弩砲"}
+{"id": "TransGame.int:2560", "zh": "裝備此武器時移動速度更快"}
+{"id": "TransGame.int:2565", "zh": "岩漿抑制器"}
+{"id": "TransGame.int:2566", "zh": "縮短武器散射冷卻時間"}
+{"id": "TransGame.int:2568", "zh": "核子充能步槍"}
+{"id": "TransGame.int:2569", "zh": "配備 10 倍瞄準鏡的充能狙擊步槍。武器完全充能時傷害輸出最高。"}
+{"id": "TransGame.int:2581", "zh": "支配者"}
+{"id": "TransGame.int:2582", "zh": "快速連續擊殺可大幅縮短充能時間"}
+{"id": "TransGame.int:2584", "zh": "神準"}
+{"id": "TransGame.int:2585", "zh": "每次成功命中都能加快充能"}
+{"id": "TransGame.int:2587", "zh": "混沌裂隙燃燒器"}
+{"id": "TransGame.int:2588", "zh": "發射混沌大師炸彈，撞擊或手動引爆時會散射出多枚子彈。精準瞄準模式會顯示炸彈軌跡，方便精確瞄準。"}
+{"id": "TransGame.int:2603", "zh": "混沌引信"}
+{"id": "TransGame.int:2604", "zh": "增加撞擊時散射出的破片手榴彈數量"}
+{"id": "TransGame.int:2606", "zh": "軌道手槍"}
+{"id": "TransGame.int:2607", "zh": "以電子訊號標記敵人，揭露其位置並降低其裝甲。連續標記會強化裝甲削減效果。"}
+{"id": "TransGame.int:2612", "zh": "能量晶毒刺"}
+{"id": "TransGame.int:2613", "zh": "裝甲削減效果提升。"}
+{"id": "TransGame.int:2615", "zh": "軌道追蹤駭入"}
+{"id": "TransGame.int:2616", "zh": "延長敵人被標記的時間"}
+{"id": "TransGame.int:2618", "zh": "V32.Cybr 侵蝕器"}
+{"id": "TransGame.int:2619", "zh": "以毀滅晶片病毒入侵敵人的電路，使其攻擊自己的同伴。"}
+{"id": "TransGame.int:2628", "zh": "離子彈匣增壓器"}
+{"id": "TransGame.int:2634", "zh": "破片護盾"}
+{"id": "TransGame.int:2635", "zh": "可保護使用者抵擋來襲火力的手持護盾。"}
+{"id": "TransGame.int:2636", "zh": "可保護使用者抵擋來襲火力的手持護盾。適合用來分散敵人的注意力，掩護隊友。"}
+{"id": "TransGame.int:2638", "zh": "猛擊者"}
+{"id": "TransGame.int:2639", "zh": "使用護盾時提升移動速度"}
+{"id": "TransGame.int:2641", "zh": "蠻力"}
+{"id": "TransGame.int:2642", "zh": "護盾可吸收更多傷害"}
+{"id": "TransGame.int:2644", "zh": "防爆"}
+{"id": "TransGame.int:2645", "zh": "護盾會將傷害轉化為生命值"}
+{"id": "TransGame.int:2647", "zh": "腐蝕黏液加農砲"}
+{"id": "TransGame.int:2648", "zh": "發射會腐蝕金屬的黏液彈。爆炸時會形成致命的有毒黏液池。"}
+{"id": "TransGame.int:2649", "zh": "發射會腐蝕金屬的黏液彈。爆炸時，撞擊點附近的敵人會減速。"}
+{"id": "TransGame.int:2658", "zh": "宇宙鏽蝕散布器"}
+{"id": "TransGame.int:2659", "zh": "擴大減速區域半徑"}
+{"id": "TransGame.int:2660", "zh": "擴大黏液爆炸範圍"}
+{"id": "TransGame.int:2662", "zh": "腐蝕促進劑"}
+{"id": "TransGame.int:2663", "zh": "延長減速區域持續時間"}
+{"id": "TransGame.int:2664", "zh": "延長減速效果的持續時間"}
+{"id": "TransGame.int:2672", "zh": "中子突擊步槍"}
+{"id": "TransGame.int:2673", "zh": "可靠的自動步槍，每分鐘發射 600 發高穿透力的加熱中子彈。"}
+{"id": "TransGame.int:2688", "zh": "P.o.K.E. Beta 型"}
+{"id": "TransGame.int:2696", "zh": "自動重型手槍以極高精準度發射高度壓縮的岩漿彈。"}
+{"id": "TransGame.int:2714", "zh": "賭徒"}
+{"id": "TransGame.int:2715", "zh": "每個彈匣隨機將一發子彈注入合成毀滅金屬，射出毀滅性的震盪波彈。消耗兩倍彈藥"}
+{"id": "TransGame.int:2721", "zh": "彈匣的最後一發會射出超強力爆擊"}
+{"id": "TransGame.int:2723", "zh": "光子爆裂步槍"}
+{"id": "TransGame.int:2724", "zh": "配備瞄準鏡的半自動步槍，以三連發射擊充能光子。5 倍瞄準鏡可顯示敵人生命值。"}
+{"id": "TransGame.int:2725", "zh": "配備瞄準鏡的半自動步槍，以三連發射擊充能光子。"}
+{"id": "TransGame.int:2735", "zh": "瞄準鏡模式下移動速度提升 50%"}
+{"id": "TransGame.int:2737", "zh": "光子加速器"}
+{"id": "TransGame.int:2738", "zh": "縮短連發間隔並啟用自動射擊"}
+{"id": "TransGame.int:2740", "zh": "賽博戰術瞄準鏡"}
+{"id": "TransGame.int:2741", "zh": "精準瞄準時顯示敵人生命值"}
+{"id": "TransGame.int:2743", "zh": "X18 碎鐵製造者"}
+{"id": "TransGame.int:2744", "zh": "這把多管重型機槍較前幾代大幅改良，採用加特林式預轉後傾瀉火力。它曾是大名鼎鼎的 S.O.K.E. 原型機。"}
+{"id": "TransGame.int:2749", "zh": "落彈"}
+{"id": "TransGame.int:2750", "zh": "縮短武器的預轉時間"}
+{"id": "TransGame.int:2755", "zh": "能量晶疾行"}
+{"id": "TransGame.int:2756", "zh": "武器射擊時提升移動速度"}

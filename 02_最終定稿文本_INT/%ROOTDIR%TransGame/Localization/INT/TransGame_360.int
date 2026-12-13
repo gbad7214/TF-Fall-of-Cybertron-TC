@@ -1,0 +1,24 @@
+;TnInputCommandToBindingMapper must match the same number of elements as defined in DefaultInput.ini
+[TnInputCommandToBindingMapper]
+KeyToActionScriptBindings[0]=(Key="XboxTypeS_A", ActionScript="{ButtonA}")
+KeyToActionScriptBindings[1]=(Key="XboxTypeS_B", ActionScript="{ButtonB}")
+KeyToActionScriptBindings[2]=(Key="XboxTypeS_X", ActionScript="{ButtonX}")
+KeyToActionScriptBindings[3]=(Key="XboxTypeS_Y", ActionScript="{ButtonY}")
+KeyToActionScriptBindings[4]=(Key="XboxTypeS_LeftShoulder", ActionScript="{ButtonL1}")
+KeyToActionScriptBindings[5]=(Key="XboxTypeS_LeftTrigger", ActionScript="{ButtonL2}")
+KeyToActionScriptBindings[6]=(Key="XboxTypeS_LeftThumbstick", ActionScript="{ButtonL3}")
+KeyToActionScriptBindings[7]=(Key="XboxTypeS_RightShoulder", ActionScript="{ButtonR1}")
+KeyToActionScriptBindings[8]=(Key="XboxTypeS_RightTrigger", ActionScript="{ButtonR2}")
+KeyToActionScriptBindings[9]=(Key="XboxTypeS_RightThumbstick", ActionScript="{ButtonR3}")
+KeyToActionScriptBindings[10]=(Key="XboxTypeS_LeftX", ActionScript="{LStick}")
+KeyToActionScriptBindings[11]=(Key="XboxTypeS_RightX", ActionScript="{RStick}")
+KeyToActionScriptBindings[12]=(Key="XboxTypeS_DPad_Up", ActionScript="{DpadUp}")
+KeyToActionScriptBindings[13]=(Key="XboxTypeS_DPad_Down", ActionScript="{DpadDown}")
+KeyToActionScriptBindings[14]=(Key="XboxTypeS_DPad_Left", ActionScript="{DpadLeft}")
+KeyToActionScriptBindings[15]=(Key="XboxTypeS_DPad_Right", ActionScript="{DpadRight}")
+KeyToActionScriptBindings[16]=(Key="XboxTypeS_Start", ActionScript="{ButtonStart}")
+KeyToActionScriptBindings[17]=(Key="XboxTypeS_Back", ActionScript="{ButtonBack}")
+[DemonwareRichPresence]
+DWPR_PartyLobby=Party Lobby
+[HudText]
+Interact=Press B to Interact with the Terminals

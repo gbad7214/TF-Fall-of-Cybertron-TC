@@ -1,0 +1,162 @@
+{"id": "TransGame.int:784", "zh": "按 <<UseInteract>> 與 [FACF]博派士兵[/FACF] 交談"}
+{"id": "TransGame.int:785", "zh": "按 <<UseInteract>> 與 [FACF]飛輪[/FACF] 交談"}
+{"id": "TransGame.int:786", "zh": "按 <<UseInteract>> 與 [FACF]戰戟[/FACF] 交談"}
+{"id": "TransGame.int:787", "zh": "按 <<UseInteract>> 協助 [FACF]飛輪[/FACF]"}
+{"id": "TransGame.int:788", "zh": "按 <<UseInteract>> 穩定 [FACF]銀箭[/FACF] 的狀態"}
+{"id": "TransGame.int:789", "zh": "按 <<UseInteract>> 與 [FACF]斯偉伯[/FACF] 交談"}
+{"id": "TransGame.int:790", "zh": "按 <<UseInteract>> 與 [FACF]爵士[/FACF] 交談"}
+{"id": "TransGame.int:791", "zh": "按 <<UseInteract>> 協助 [FACF]感知器[/FACF]"}
+{"id": "TransGame.int:792", "zh": "按 <<UseInteract>> 協助 [FACF]跳崖者[/FACF]"}
+{"id": "TransGame.int:793", "zh": "按 <<UseInteract>> 命令士兵進入休眠艙"}
+{"id": "TransGame.int:794", "zh": "按 <<UseInteract>> 協助 [FACF]戰戟[/FACF]"}
+{"id": "TransGame.int:795", "zh": "按 <<UseInteract>> 與 [FACF]感知器[/FACF] 交談"}
+{"id": "TransGame.int:796", "zh": "按 <<UseInteract>> 與 [FACF]跳崖者[/FACF] 交談"}
+{"id": "TransGame.int:797", "zh": "按 <<UseInteract>> 看看老朋友"}
+{"id": "TransGame.int:798", "zh": "按住 <<Pickup>> 拾取 <font color='#00FFFF'>導徑爆破槍</font>"}
+{"id": "TransGame.int:799", "zh": "按 <<Fire>> 在倒地時射擊"}
+{"id": "TransGame.int:800", "zh": "按 <<Ability1>> 衝刺"}
+{"id": "TransGame.int:801", "zh": "先按 <<PressJump>>，再按 <<Ability1>> 進行跳躍衝刺"}
+{"id": "TransGame.int:802", "zh": "按 <<ChangeHandedness>> 交換持槍手"}
+{"id": "TransGame.int:803", "zh": "射擊爆裂物，傷害附近的敵人"}
+{"id": "TransGame.int:804", "zh": "利用 <font color=\"#00FFFF\">離子噴流</font> 抵達上層平台"}
+{"id": "TransGame.int:805", "zh": "射擊 [FACE]狂派跳躍者[/FACE] 的背部"}
+{"id": "TransGame.int:806", "zh": "按 <<Ability0>> 進入瞄準模式，再按 <<Confirm>> 指揮砲擊"}
+{"id": "TransGame.int:807", "zh": "<font color=\"#00FFFF\">砲擊系統上線</font>"}
+{"id": "TransGame.int:808", "zh": "<font color=\"#FFCC00\">砲擊系統離線</font>"}
+{"id": "TransGame.int:809", "zh": "剩餘 <font color=\"#FF6666\">3</font> 輛戰車"}
+{"id": "TransGame.int:810", "zh": "剩餘 <font color=\"#FF6666\">2</font> 輛戰車"}
+{"id": "TransGame.int:811", "zh": "剩餘 <font color=\"#FF6666\">1</font> 輛戰車"}
+{"id": "TransGame.int:812", "zh": "按 <<UseInteract>> 閱讀貨運清單"}
+{"id": "TransGame.int:813", "zh": "收件地址：十角廣場。內容物：一般彈藥。<font color=\"#FF6666\">急件！</font>"}
+{"id": "TransGame.int:814", "zh": "按 <<UseInteract>> 打開 [FACF]鋼鎖[/FACF] 的置物櫃"}
+{"id": "TransGame.int:815", "zh": "按 <<UseInteract>> 打開 [FACF]飛標[/FACF] 的置物櫃"}
+{"id": "TransGame.int:816", "zh": "按 <<UseInteract>> 打開 [FACF]鐵渣[/FACF] 的置物櫃"}
+{"id": "TransGame.int:817", "zh": "按 <<UseInteract>> 打開 [FACF]嚎叫[/FACF] 的置物櫃"}
+{"id": "TransGame.int:818", "zh": "按 <<UseInteract>> 打開 [FACF]淤泥[/FACF] 的置物櫃"}
+{"id": "TransGame.int:819", "zh": "按 <<UseInteract>> 切換頻道 \\n 按 <<SkipMatinee>> 取消"}
+{"id": "TransGame.int:820", "zh": "按 <<UseInteract>> 啟動 [FACF]飛標[/FACF] 的離子噴流"}
+{"id": "TransGame.int:821", "zh": "按 <<UseInteract>> 啟動 [FACF]飛標[/FACF] 的空中表演"}
+{"id": "TransGame.int:822", "zh": "按 <<UseInteract>> 打開 [FACF]鋼鎖[/FACF] 的武器架"}
+{"id": "TransGame.int:823", "zh": "按 <<UseInteract>> 開始閃電突擊隊入門武器測驗"}
+{"id": "TransGame.int:824", "zh": "測驗完成——你的評級：業餘"}
+{"id": "TransGame.int:825", "zh": "測驗完成——你的評級：新手"}
+{"id": "TransGame.int:826", "zh": "測驗完成——你的評級：專家"}
+{"id": "TransGame.int:827", "zh": "測驗完成——你的評級：完美！歡迎加入閃電突擊隊，博派！"}
+{"id": "TransGame.int:828", "zh": "按 <<OffensiveEquipment>> 朝敵人投擲次元殲滅者"}
+{"id": "TransGame.int:829", "zh": "按 <<DefensiveEquipment>> 放置繞射屏障"}
+{"id": "TransGame.int:833", "zh": "按 <<Ability0>> 進入瞄準模式，再按 <<Confirm>> 指揮 [FACF]猛大帥[/FACF] 攻擊"}
+{"id": "TransGame.int:834", "zh": "<font color=\"#00FFFF\">猛大帥上線</font>"}
+{"id": "TransGame.int:835", "zh": "<font color=\"#FFCC00\">猛大帥離線</font>"}
+{"id": "TransGame.int:836", "zh": "按 <<Ability0>> 指揮 [FACF]猛大帥[/FACF]"}
+{"id": "TransGame.int:837", "zh": "按 <<Jump>> 從 [FACF]猛大帥[/FACF] 的手上跳下"}
+{"id": "TransGame.int:838", "zh": "按住 <<Boost>> 加速"}
+{"id": "TransGame.int:839", "zh": "按住 <<Ability1>> 衝刺"}
+{"id": "TransGame.int:840", "zh": "使用 <<Boost>> 衝撞敵人"}
+{"id": "TransGame.int:841", "zh": "瞄準敵人進行鎖定，再按 <<Fire>> 發射追蹤火箭"}
+{"id": "TransGame.int:842", "zh": "按 <<UseInteract>> 抵抗"}
+{"id": "TransGame.int:843", "zh": "按 <<Melee>> 摧毀 [FACE]密卡登[/FACE]"}
+{"id": "TransGame.int:844", "zh": "<font color=\"#FFCC00\">系統故障</font>"}
+{"id": "TransGame.int:845", "zh": "按 <<Ability0>> 隱形"}
+{"id": "TransGame.int:846", "zh": "躲在通風管內會啟動戰術感測器"}
+{"id": "TransGame.int:847", "zh": "按 <<UseInteract>> 倒一杯酒致意"}
+{"id": "TransGame.int:848", "zh": "按 <<UseInteract>> 抬起殘骸"}
+{"id": "TransGame.int:849", "zh": "按 <<PressJump>> 跳躍"}
+{"id": "TransGame.int:850", "zh": "按 <<UseInteract>> 護送炸彈"}
+{"id": "TransGame.int:851", "zh": "按 <<UseInteract>> 閱讀艙門刻文"}
+{"id": "TransGame.int:852", "zh": "IX……XVII……MCMLXXXIV"}
+{"id": "TransGame.int:853", "zh": "裝備核子充能步槍"}
+{"id": "TransGame.int:854", "zh": "按 <<UseInteract>> 啟動測試艙"}
+{"id": "TransGame.int:855", "zh": "裝備突擊 T.E.C.H.</font>"}
+{"id": "TransGame.int:856", "zh": "按 <<OffensiveEquipment>> 放置熱能感應地雷"}
+{"id": "TransGame.int:857", "zh": "按 <<Confirm>> 繼續前往爵士關卡。"}
+{"id": "TransGame.int:858", "zh": "按住 <<Boost>> 加速前進，進入飛行模式"}
+{"id": "TransGame.int:859", "zh": "按 <<Ability0>> 在機器人型態下使用鉤索技能"}
+{"id": "TransGame.int:860", "zh": "破壞脆弱的門以繼續前進"}
+{"id": "TransGame.int:861", "zh": "按 <<Transform>> 切換機器人型態與載具型態"}
+{"id": "TransGame.int:862", "zh": "按 <<Ability0>> 在機器人型態下發動震波技能"}
+{"id": "TransGame.int:863", "zh": "按 <<NextWeapon>> 切換武器"}
+{"id": "TransGame.int:864", "zh": "按 <<Ability0>> 並按住 <<MoveBind1>>（左或右）閃避"}
+{"id": "TransGame.int:865", "zh": "按住 <<Ascend>> 上升"}
+{"id": "TransGame.int:866", "zh": "按住 <<Descend>> 下降"}
+{"id": "TransGame.int:867", "zh": "靠近後在機器人型態下按 <<UseInteract>> 破壞執法者"}
+{"id": "TransGame.int:868", "zh": "用鉤索技能 <<Ability0>> 扯下大門"}
+{"id": "TransGame.int:869", "zh": "駕駛時按 <<Ability0>> 可瞬間加速"}
+{"id": "TransGame.int:870", "zh": "按 <<Ability1>> 向左傾斜，或按 <<Ability0>> 向右傾斜"}
+{"id": "TransGame.int:871", "zh": "按 <<Ability1>> 向左傾斜"}
+{"id": "TransGame.int:872", "zh": "按 <<Ability0>> 向右傾斜"}
+{"id": "TransGame.int:873", "zh": "按 <<Confirm>> 繼續前往混天豹關卡"}
+{"id": "TransGame.int:874", "zh": "按 <<Melee>> 近戰攻擊，按 <<Fire>> 使用火焰噴射器"}
+{"id": "TransGame.int:875", "zh": "按 <<Ability0>> 使用音波痛苦波攻擊"}
+{"id": "TransGame.int:876", "zh": "按住 <<Block>> 舉起護盾"}
+{"id": "TransGame.int:877", "zh": "按住 <<Block>> 再按 <<Melee>> 施展盾擊"}
+{"id": "TransGame.int:878", "zh": "按 <<UseInteract>> 重建 [FACF]密卡登[/FACF]"}
+{"id": "TransGame.int:879", "zh": "按 <<UseInteract>> 從 [FACF]轟隆隆[/FACF] 取回武器"}
+{"id": "TransGame.int:880", "zh": "按 <<UseInteract>> 嘲諷博派"}
+{"id": "TransGame.int:881", "zh": "按 <<UseInteract>> 互動"}
+{"id": "TransGame.int:882", "zh": "按 <<Ability0>> 盤旋"}
+{"id": "TransGame.int:883", "zh": "按 <<Ability0>> 重擊"}
+{"id": "TransGame.int:884", "zh": "按 <<Transform>> 變形"}
+{"id": "TransGame.int:885", "zh": "按 <<Ability0>> 彈出 [FACF]雷射鷹[/FACF]"}
+{"id": "TransGame.int:886", "zh": "按 <<Ability0>> 指揮 [FACF]轟隆隆[/FACF]"}
+{"id": "TransGame.int:887", "zh": "按 <<Ability0>> 彈出 [FACF]迷亂[/FACF]"}
+{"id": "TransGame.int:888", "zh": "按 <<UseInteract>> 與 [FACF]音波[/FACF] 交談"}
+{"id": "TransGame.int:889", "zh": "按 <<UseInteract>> 與 [FACF]震盪波[/FACF] 交談"}
+{"id": "TransGame.int:890", "zh": "按 <<UseInteract>> 與 [FACF]狂派士兵[/FACF] 交談"}
+{"id": "TransGame.int:891", "zh": "按 <<Ability0>> 指揮 [FACF]雷射鷹[/FACF]"}
+{"id": "TransGame.int:892", "zh": "按 <<UseInteract>> 接上密卡登的頭部"}
+{"id": "TransGame.int:893", "zh": "使用 E.D.K. 電弧裂解砲為組裝系統供電"}
+{"id": "TransGame.int:894", "zh": "在能量晶循環達到高峰時，將手臂連接到插槽"}
+{"id": "TransGame.int:895", "zh": "按 <<UseInteract>> 與 [FACF]轟天雷[/FACF] 交談"}
+{"id": "TransGame.int:896", "zh": "按 <<Transform>> 讓 [FACF]天王星[/FACF] 閉嘴"}
+{"id": "TransGame.int:897", "zh": "按 <<UseInteract>> 與 [FACF]突擊[/FACF] 交談"}
+{"id": "TransGame.int:898", "zh": "按 <<UseInteract>> 與 [FACF]旋風[/FACF] 交談"}
+{"id": "TransGame.int:899", "zh": "按 <<UseInteract>> <font color=\"#FFCC00\">甦醒</font>"}
+{"id": "TransGame.int:900", "zh": "按 <<Melee>> 掙脫"}
+{"id": "TransGame.int:901", "zh": "安裝密卡登的腦部模組"}
+{"id": "TransGame.int:902", "zh": "進入運輸艦"}
+{"id": "TransGame.int:903", "zh": "按 <<UseInteract>> 與 [FACF]轟隆隆[/FACF] 交談"}
+{"id": "TransGame.int:904", "zh": "按 <<UseInteract>> 摸摸 [FACF]雷射鷹[/FACF]"}
+{"id": "TransGame.int:905", "zh": "按 <<UseInteract>> <<NextWeapon>> <<ChangeHandedness>> <<PressJump>> ？？？"}
+{"id": "TransGame.int:906", "zh": "按 <<UseInteract>> 向 [FACF]混天豹[/FACF] 發信號"}
+{"id": "TransGame.int:907", "zh": "按 <<UseInteract>> 向 [FACF]震盪波[/FACF] 發信號"}
+{"id": "TransGame.int:908", "zh": "按 <<UseInteract>> 向 [FACF]音波[/FACF] 發信號"}
+{"id": "TransGame.int:909", "zh": "按 <<UseInteract>> 放置熱核炸藥包"}
+{"id": "TransGame.int:910", "zh": "已駭入 1/5 座哨戒砲"}
+{"id": "TransGame.int:911", "zh": "已駭入 2/5 座哨戒砲"}
+{"id": "TransGame.int:912", "zh": "已駭入 3/5 座哨戒砲"}
+{"id": "TransGame.int:913", "zh": "已駭入 4/5 座哨戒砲"}
+{"id": "TransGame.int:914", "zh": "已駭入 5/5 座哨戒砲"}
+{"id": "TransGame.int:915", "zh": "連續按 <<Melee>> 進行近戰攻擊"}
+{"id": "TransGame.int:916", "zh": "按住 <<Melee>> 時用 <<MoveBind0>> 決定近戰攻擊方向"}
+{"id": "TransGame.int:918", "zh": "按住 <<Block>> 時按 <<Melee>> 施展盾擊"}
+{"id": "TransGame.int:919", "zh": "按 <<Execute>> 施展衝鋒處決"}
+{"id": "TransGame.int:920", "zh": "處決可回復生命值"}
+{"id": "TransGame.int:921", "zh": "按 <<Grab>> 抓取物件與敵人"}
+{"id": "TransGame.int:922", "zh": "按 <<Grab>> 投擲物件與敵人"}
+{"id": "TransGame.int:923", "zh": "按 <<Grab>> 抓取物件與敵人，再按 <<Grab>> 投擲"}
+{"id": "TransGame.int:924", "zh": "按住 <<Ability1>> 衝刺"}
+{"id": "TransGame.int:925", "zh": "怒氣值全滿時，按 <<Ability0>> 變身為恐龍型態"}
+{"id": "TransGame.int:926", "zh": "按 <<Ability0>> 變身為恐龍型態"}
+{"id": "TransGame.int:928", "zh": "按住 <<Fire>> 使用火焰噴射器"}
+{"id": "TransGame.int:929", "zh": "按住 <<Ability1>> 奔踏衝鋒"}
+{"id": "TransGame.int:931", "zh": "按 <<Ability1>> 衝刺，閃避 [FACE]重裝兵[/FACE] 的衝鋒"}
+{"id": "TransGame.int:932", "zh": "用恐龍模式摧毀能量節點"}
+{"id": "TransGame.int:933", "zh": "用恐龍模式摧毀能量節點"}
+{"id": "TransGame.int:934", "zh": "按 <<UseInteract>> 回應 [FACF]天王星[/FACF] 並扮演 [FACE]鋼鎖[/FACE]"}
+{"id": "TransGame.int:935", "zh": "按 <<Melee>> 掙扎"}
+{"id": "TransGame.int:936", "zh": "按 <<Fire>> 抓住 [FACF]天王星[/FACF]"}
+{"id": "TransGame.int:937", "zh": "按 <<Fire>> 投擲 [FACF]天王星[/FACF]"}
+{"id": "TransGame.int:938", "zh": "按 <<UseInteract>> 降下 [FACE]飛標[/FACE] 的力場"}
+{"id": "TransGame.int:939", "zh": "按 <<UseInteract>> 推倒柱子"}
+{"id": "TransGame.int:940", "zh": "按 <<UseInteract>> 遊玩《超級鋼鎖任務 <font face='$NumberFontWide'>64</font>》"}
+{"id": "TransGame.int:941", "zh": "按 <<UseInteract>> 使用電腦終端機"}
+{"id": "TransGame.int:942", "zh": "按 <<UseInteract>> 與 [FACF]嚎叫[/FACF] 交談"}
+{"id": "TransGame.int:943", "zh": "按 <<UseInteract>> 打開防爆護盾"}
+{"id": "TransGame.int:946", "zh": "按 <<Grab>> 抓住 [FACE]硬殼[/FACE]"}
+{"id": "TransGame.int:947", "zh": "按 <<UseInteract>> 坐下來休息"}
+{"id": "TransGame.int:948", "zh": "按 <<UseInteract>> <font color=\"#FFCC00\">重新啟動</font>"}
+{"id": "TransGame.int:949", "zh": "按 <<Ability0>> 解除隱形並扮演 [FACF]天王星[/FACF]"}
+{"id": "TransGame.int:950", "zh": "按 <<Melee>> 近戰攻擊"}
+{"id": "TransGame.int:951", "zh": "按 <<Melee>> 咬 [FACE]震盪波[/FACE]"}
+{"id": "TransGame.int:952", "zh": "按 <<XButton>> 與 [FACF]飛標[/FACF] 對話"}
+{"id": "TransGame.int:953", "zh": "按 <<XButton>> 與 [FACF]嚎叫[/FACF] 對話"}

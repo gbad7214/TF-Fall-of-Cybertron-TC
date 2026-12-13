@@ -1,0 +1,162 @@
+{"id": "TransGame.int:3257", "zh": "滾出去"}
+{"id": "TransGame.int:3258", "zh": "你擊殺了正試圖佔領征服據點的敵人。"}
+{"id": "TransGame.int:3260", "zh": "我拿兩個，你一個都沒有"}
+{"id": "TransGame.int:3261", "zh": "你擊殺了攜帶 1 個火種的敵人"}
+{"id": "TransGame.int:3263", "zh": "看看我撿到什麼"}
+{"id": "TransGame.int:3264", "zh": "你擊殺了攜帶 2 個火種的敵人"}
+{"id": "TransGame.int:3266", "zh": "早該先交出去的"}
+{"id": "TransGame.int:3267", "zh": "你擊殺了攜帶 3 個火種的敵人"}
+{"id": "TransGame.int:3269", "zh": "這下還得撿回來……"}
+{"id": "TransGame.int:3270", "zh": "你擊殺了攜帶 4 個火種的敵人"}
+{"id": "TransGame.int:3272", "zh": "下火種雨吧！"}
+{"id": "TransGame.int:3273", "zh": "你擊殺了攜帶 5 個以上火種的敵人"}
+{"id": "TransGame.int:3275", "zh": "捅捅捅"}
+{"id": "TransGame.int:3276", "zh": "你以近戰攻擊擊殺了敵人。"}
+{"id": "TransGame.int:3278", "zh": "折翼"}
+{"id": "TransGame.int:3281", "zh": "險象環生"}
+{"id": "TransGame.int:3284", "zh": "砸砸砸"}
+{"id": "TransGame.int:3287", "zh": "豐收"}
+{"id": "TransGame.int:3288", "zh": "你在一次生命內用能量晶收割者吸取了大量生命值"}
+{"id": "TransGame.int:3290", "zh": "先知"}
+{"id": "TransGame.int:3291", "zh": "你在一次生命內用軌道手槍標記了多名敵人；"}
+{"id": "TransGame.int:3293", "zh": "黏答答"}
+{"id": "TransGame.int:3294", "zh": "你用黏液加農砲一發命中兩名敵人"}
+{"id": "TransGame.int:3296", "zh": "黏液終結者"}
+{"id": "TransGame.int:3297", "zh": "你在一次生命內讓多名敵人沾上黏液"}
+{"id": "TransGame.int:3299", "zh": "我和我的好夥伴"}
+{"id": "TransGame.int:3300", "zh": "你藉由隊友傳遞脈衝星加農砲的彈體擊殺了敵人"}
+{"id": "TransGame.int:3303", "zh": "你替隊友傳遞脈衝星加農砲的彈體，擊殺了敵人"}
+{"id": "TransGame.int:3305", "zh": "雙重鏽蝕"}
+{"id": "TransGame.int:3306", "zh": "你與一名隊友疊加鏽蝕效果，合力摧毀敵人"}
+{"id": "TransGame.int:3308", "zh": "三重鏽蝕"}
+{"id": "TransGame.int:3309", "zh": "你與兩名隊友疊加鏽蝕效果，合力摧毀敵人"}
+{"id": "TransGame.int:3311", "zh": "四重鏽蝕"}
+{"id": "TransGame.int:3312", "zh": "你與三名隊友疊加鏽蝕效果，合力摧毀敵人"}
+{"id": "TransGame.int:3314", "zh": "見習生"}
+{"id": "TransGame.int:3315", "zh": "在多人對戰中存活 `g 秒且未被擊殺"}
+{"id": "TransGame.int:3317", "zh": "黑馬"}
+{"id": "TransGame.int:3318", "zh": "擊殺 `g 名等級高於你的對手"}
+{"id": "TransGame.int:3320", "zh": "能量湧現"}
+{"id": "TransGame.int:3321", "zh": "使用主動技能 `g 次"}
+{"id": "TransGame.int:3324", "zh": "在多人對戰中拿下首殺 `g 次"}
+{"id": "TransGame.int:3326", "zh": "犧牲"}
+{"id": "TransGame.int:3327", "zh": "在多人對戰中成為第一個陣亡者 `g 次"}
+{"id": "TransGame.int:3329", "zh": "擊殺助攻"}
+{"id": "TransGame.int:3330", "zh": "在多人對戰中取得 `g 次擊殺助攻"}
+{"id": "TransGame.int:3332", "zh": "亂槍打鳥"}
+{"id": "TransGame.int:3333", "zh": "在不使用精準瞄準的情況下消滅 `g 名對手"}
+{"id": "TransGame.int:3335", "zh": "鷹眼"}
+{"id": "TransGame.int:3336", "zh": "使用精準瞄準消滅 `g 名對手"}
+{"id": "TransGame.int:3338", "zh": "車痴"}
+{"id": "TransGame.int:3339", "zh": "在載具型態下累計 `g 秒"}
+{"id": "TransGame.int:3341", "zh": "入門試煉"}
+{"id": "TransGame.int:3342", "zh": "累計消滅 `g 名敵人"}
+{"id": "TransGame.int:3344", "zh": "旗幟守衛"}
+{"id": "TransGame.int:3345", "zh": "歸還己方旗幟 `g 次"}
+{"id": "TransGame.int:3347", "zh": "持旗手"}
+{"id": "TransGame.int:3348", "zh": "奪取敵方旗幟 `g 次"}
+{"id": "TransGame.int:3350", "zh": "攻勢凌厲"}
+{"id": "TransGame.int:3351", "zh": "佔領征服據點 `g 次"}
+{"id": "TransGame.int:3353", "zh": "節點守衛"}
+{"id": "TransGame.int:3354", "zh": "消滅 `g 名正在奪取己方征服據點的敵人"}
+{"id": "TransGame.int:3356", "zh": "火種全歸我"}
+{"id": "TransGame.int:3357", "zh": "繳交 `g 個收集到的火種"}
+{"id": "TransGame.int:3359", "zh": "你掉了東西"}
+{"id": "TransGame.int:3360", "zh": "消滅 `g 名攜帶火種的敵人"}
+{"id": "TransGame.int:3362", "zh": "對稱大師"}
+{"id": "TransGame.int:3363", "zh": "在多人對戰中取得 `g 次多重擊殺"}
+{"id": "TransGame.int:3365", "zh": "殺戮機器"}
+{"id": "TransGame.int:3366", "zh": "在 `g 場團隊死鬥中名列隊伍第一"}
+{"id": "TransGame.int:3368", "zh": "連續擊殺"}
+{"id": "TransGame.int:3369", "zh": "在未陣亡的情況下消滅 `g 名敵人"}
+{"id": "TransGame.int:3372", "zh": "以近戰攻擊消滅 `g 名敵人"}
+{"id": "TransGame.int:3374", "zh": "媽，我沒有輪子！"}
+{"id": "TransGame.int:3375", "zh": "在多人對戰中衝刺 `g 公尺"}
+{"id": "TransGame.int:3377", "zh": "滲透者掠襲"}
+{"id": "TransGame.int:3378", "zh": "以滲透者身分用散射爆破槍消滅 `g 名對手"}
+{"id": "TransGame.int:3380", "zh": "長距離殺手"}
+{"id": "TransGame.int:3381", "zh": "以滲透者身分用核子充能步槍消滅 `g 名對手"}
+{"id": "TransGame.int:3383", "zh": "獵鳥人"}
+{"id": "TransGame.int:3384", "zh": "以滲透者身分用核子充能步槍擊落 `g 架敵方戰機"}
+{"id": "TransGame.int:3386", "zh": "燒得漂亮"}
+{"id": "TransGame.int:3387", "zh": "以滲透者身分用散射爆破槍的火焰爆裂升級點燃並消滅 `g 名敵人"}
+{"id": "TransGame.int:3389", "zh": "次音速剋星"}
+{"id": "TransGame.int:3390", "zh": "以滲透者身分用次音速連發槍消滅 `g 名敵人"}
+{"id": "TransGame.int:3392", "zh": "邊跑邊打"}
+{"id": "TransGame.int:3393", "zh": "以滲透者身分用次音速連發槍消滅 `g 名敵方滲透者"}
+{"id": "TransGame.int:3395", "zh": "導徑爆破槍專家"}
+{"id": "TransGame.int:3396", "zh": "以滲透者身分用導徑爆破槍消滅 `g 名敵人"}
+{"id": "TransGame.int:3398", "zh": "彈道大師"}
+{"id": "TransGame.int:3399", "zh": "以滲透者身分用導徑爆破槍爆頭消滅 `g 名敵人"}
+{"id": "TransGame.int:3401", "zh": "輪上死神"}
+{"id": "TransGame.int:3402", "zh": "用車輛武器消滅 `g 名對手"}
+{"id": "TransGame.int:3404", "zh": "公路之旅"}
+{"id": "TransGame.int:3405", "zh": "累計行駛 `g 公尺"}
+{"id": "TransGame.int:3407", "zh": "砰砰"}
+{"id": "TransGame.int:3408", "zh": "用 EMP 手榴彈暈眩 `g 名對手"}
+{"id": "TransGame.int:3410", "zh": "載具爆破"}
+{"id": "TransGame.int:3411", "zh": "消滅 `g 輛被 EMP 手榴彈暈眩的敵方載具"}
+{"id": "TransGame.int:3413", "zh": "暗影突襲"}
+{"id": "TransGame.int:3414", "zh": "解除隱形後短時間內消滅 `g 名對手"}
+{"id": "TransGame.int:3416", "zh": "瀕死體驗"}
+{"id": "TransGame.int:3417", "zh": "在生命值低於 100 時用隱形逃過一死 `g 次"}
+{"id": "TransGame.int:3419", "zh": "駭客任務"}
+{"id": "TransGame.int:3420", "zh": "以科學家身分用中子突擊步槍消滅 `g 名對手"}
+{"id": "TransGame.int:3422", "zh": "腦葉切除"}
+{"id": "TransGame.int:3423", "zh": "以科學家身分用中子突擊步槍取得 `g 次爆頭"}
+{"id": "TransGame.int:3425", "zh": "爆裂步槍專家"}
+{"id": "TransGame.int:3426", "zh": "以科學家身分用光子爆裂步槍消滅 `g 名對手"}
+{"id": "TransGame.int:3428", "zh": "爆裂步槍神射手"}
+{"id": "TransGame.int:3429", "zh": "以科學家身分在精準瞄準下用光子爆裂步槍消滅 `g 名對手"}
+{"id": "TransGame.int:3431", "zh": "齒輪粉碎機專家"}
+{"id": "TransGame.int:3432", "zh": "以科學家身分用齒輪粉碎機消滅 `g 名對手"}
+{"id": "TransGame.int:3434", "zh": "擦板射擊"}
+{"id": "TransGame.int:3435", "zh": "以科學家身分用彈跳的齒輪粉碎機刀刃消滅 `g 名對手"}
+{"id": "TransGame.int:3438", "zh": "用軌道手槍標記對手後，取得 `g 次擊殺或擊殺助攻"}
+{"id": "TransGame.int:3440", "zh": "線人"}
+{"id": "TransGame.int:3441", "zh": "在一次生命內標記 `g 名不同敵人"}
+{"id": "TransGame.int:3443", "zh": "出發吧"}
+{"id": "TransGame.int:3444", "zh": "以戰機型態飛行 `g 公尺"}
+{"id": "TransGame.int:3446", "zh": "紅男爵"}
+{"id": "TransGame.int:3447", "zh": "在戰機型態下擊落 `g 架戰機"}
+{"id": "TransGame.int:3450", "zh": "用部署的哨戒砲塔消滅 `g 名敵人"}
+{"id": "TransGame.int:3452", "zh": "想去哪？"}
+{"id": "TransGame.int:3453", "zh": "消滅 `g 名被鏽蝕哨戒砲減速的對手"}
+{"id": "TransGame.int:3455", "zh": "我也幫上忙了！"}
+{"id": "TransGame.int:3456", "zh": "用治療光束技能累計治療 `g 點生命值"}
+{"id": "TransGame.int:3458", "zh": "戰鬥醫護兵"}
+{"id": "TransGame.int:3459", "zh": "在治療光束的戰鬥醫護兵傷害增益下消滅 `g 名對手"}
+{"id": "TransGame.int:3461", "zh": "X18 神射手"}
+{"id": "TransGame.int:3462", "zh": "以泰坦身分用 X18 碎鐵製造者消滅 `g 名對手"}
+{"id": "TransGame.int:3464", "zh": "X18 決鬥者"}
+{"id": "TransGame.int:3465", "zh": "用 X18 碎鐵製造者消滅 `g 名敵方泰坦"}
+{"id": "TransGame.int:3467", "zh": "能量晶收割者專家"}
+{"id": "TransGame.int:3468", "zh": "用能量晶收割者消滅 `g 名對手"}
+{"id": "TransGame.int:3470", "zh": "沒醫護兵也沒問題"}
+{"id": "TransGame.int:3471", "zh": "用能量晶收割者治療自己累計 `g 點生命值"}
+{"id": "TransGame.int:3473", "zh": "腐蝕黏液加農砲專家"}
+{"id": "TransGame.int:3474", "zh": "用腐蝕黏液加農砲減速 `g 名對手"}
+{"id": "TransGame.int:3476", "zh": "黏液連擊"}
+{"id": "TransGame.int:3477", "zh": "用腐蝕黏液加農砲以外的武器或技能消滅 `g 名被減速的對手"}
+{"id": "TransGame.int:3479", "zh": "電弧裂解砲專家"}
+{"id": "TransGame.int:3480", "zh": "用 E.D.K. 電弧裂解砲消滅 `g 名對手"}
+{"id": "TransGame.int:3482", "zh": "逃不掉的"}
+{"id": "TransGame.int:3483", "zh": "用 E.D.K. 電弧裂解砲消滅 `g 名敵方滲透者"}
+{"id": "TransGame.int:3485", "zh": "戰車指揮官"}
+{"id": "TransGame.int:3486", "zh": "用戰車砲消滅 `g 名敵人"}
+{"id": "TransGame.int:3488", "zh": "防空"}
+{"id": "TransGame.int:3489", "zh": "用戰車砲擊落 `g 架敵方戰機"}
+{"id": "TransGame.int:3491", "zh": "切切切"}
+{"id": "TransGame.int:3492", "zh": "用旋風消滅 `g 名對手"}
+{"id": "TransGame.int:3494", "zh": "旋風連擊"}
+{"id": "TransGame.int:3495", "zh": "用一次旋風攻擊消滅 `g 名對手"}
+{"id": "TransGame.int:3497", "zh": "碰不到我"}
+{"id": "TransGame.int:3498", "zh": "用護盾技能吸收 `g 點傷害"}
+{"id": "TransGame.int:3500", "zh": "致命分心"}
+{"id": "TransGame.int:3501", "zh": "在敵人射擊你的護盾時取得 `g 次擊殺助攻"}
+{"id": "TransGame.int:3503", "zh": "暴亂加農砲專家"}
+{"id": "TransGame.int:3504", "zh": "以毀滅者身分用暴亂加農砲消滅 `g 名對手"}
+{"id": "TransGame.int:3506", "zh": "正義之槌"}
+{"id": "TransGame.int:3507", "zh": "以毀滅者身分用暴亂加農砲消滅 `g 名敵方毀滅者"}
+{"id": "TransGame.int:3509", "zh": "繼續卡車衝鋒！"}
+{"id": "TransGame.int:3510", "zh": "用卡車武器消滅 `g 名對手"}

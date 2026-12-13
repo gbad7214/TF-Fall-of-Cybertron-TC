@@ -1,0 +1,12 @@
+[General]
+Start=變形金剛（啟動中）
+Exit=變形金剛（結束中）
+Run=變形金剛（執行中）
+Product=變形金剛：賽博坦殞落
+[Errors]
+Error_RemoteDesktop=本遊戲無法在遠端桌面連線下以 3D 圖形執行。
+Error_ParentalControls=目前的家庭監護層級不允許你執行本遊戲。
+Error_ResolutionTooLow=目前解析度過低，無法執行本遊戲。
+Error_NotMinSpec=你的硬體未達最低需求。要繼續嗎？
+Error_ModifiedCode=不允許修改過的執行檔程式碼。請重新安裝遊戲。
+Error_GameAlreadyRunning=遊戲已有另一個執行個體在執行。

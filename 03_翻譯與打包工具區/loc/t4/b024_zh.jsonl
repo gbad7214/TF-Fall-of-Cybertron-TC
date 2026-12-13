@@ -1,0 +1,147 @@
+{"id": "Engine.int:4", "zh": "暫離"}
+{"id": "Engine.int:5", "zh": "忙碌"}
+{"id": "Engine.int:7", "zh": "線上狀態"}
+{"id": "Engine.int:8", "zh": "已上線"}
+{"id": "Engine.int:9", "zh": "遊戲中"}
+{"id": "Engine.int:10", "zh": "正在玩此遊戲"}
+{"id": "Engine.int:11", "zh": "可加入"}
+{"id": "Engine.int:12", "zh": "支援語音"}
+{"id": "Engine.int:14", "zh": "`o 失蹤了"}
+{"id": "Engine.int:21", "zh": "你的硬碟空間不足，無法下載此套件。請釋放一些空間後再下載。"}
+{"id": "Engine.int:22", "zh": "開啟檔案失敗"}
+{"id": "Engine.int:23", "zh": "寫入檔案失敗"}
+{"id": "Engine.int:24", "zh": "伺服器拒絕傳送「%s」"}
+{"id": "Engine.int:25", "zh": "關閉檔案失敗"}
+{"id": "Engine.int:26", "zh": "檔案大小不符"}
+{"id": "Engine.int:27", "zh": "移動檔案失敗"}
+{"id": "Engine.int:28", "zh": "收到無效的檔案請求"}
+{"id": "Engine.int:29", "zh": "下載套件「%s」失敗：%s"}
+{"id": "Engine.int:30", "zh": "伺服器要求待處理關卡的檔案：已拒絕"}
+{"id": "Engine.int:33", "zh": "與主機的連線已中斷。"}
+{"id": "Engine.int:35", "zh": "無法配置通道"}
+{"id": "Engine.int:36", "zh": "已在連線狀態"}
+{"id": "Engine.int:37", "zh": "監聽失敗：沒有可用的連結器內容"}
+{"id": "Engine.int:38", "zh": "無法載入項目：%s"}
+{"id": "Engine.int:39", "zh": "連結無效：%s"}
+{"id": "Engine.int:40", "zh": "無法進入 %s：%s。請檢查日誌中的錯誤。"}
+{"id": "Engine.int:41", "zh": "監聽失敗：%s"}
+{"id": "Engine.int:42", "zh": "失敗；返回項目選單"}
+{"id": "Engine.int:43", "zh": "伺服器無法開啟網路 URL"}
+{"id": "Engine.int:44", "zh": "專用伺服器無法監聽：%s"}
+{"id": "Engine.int:45", "zh": "連線至「%s」的待處理連線失敗；%s"}
+{"id": "Engine.int:46", "zh": "無法載入玩家職業"}
+{"id": "Engine.int:47", "zh": "你嘗試加入的對戰執行的是不相容的遊戲版本。請嘗試升級遊戲版本。"}
+{"id": "Engine.int:48", "zh": "伺服器版本已過舊"}
+{"id": "Engine.int:49", "zh": "在命令列指定的地圖「%s」找不到。要改為載入預設地圖嗎？"}
+{"id": "Engine.int:50", "zh": "遊戲偵測到你正在執行使用者模式或核心模式的除錯器，因此無法繼續。請關閉所有除錯工具並重新啟動遊戲。"}
+{"id": "Engine.int:51", "zh": "網路層初始化失敗。"}
+{"id": "Engine.int:52", "zh": "建立對戰失敗"}
+{"id": "Engine.int:53", "zh": "使用了網路對戰不允許的主控台指令。你必須重新啟動遊戲才能建立對戰。"}
+{"id": "Engine.int:54", "zh": "與主機的連線逾時。"}
+{"id": "Engine.int:55", "zh": "偵測到 CPU 時間漂移！請查閱版本說明以了解處理方式。"}
+{"id": "Engine.int:56", "zh": "內容已損毀"}
+{"id": "Engine.int:57", "zh": "某個內容套件似乎已損毀或無法讀取。請重新下載損毀的內容套件。"}
+{"id": "Engine.int:58", "zh": "遊戲連線失敗"}
+{"id": "Engine.int:59", "zh": "你無法與遊戲建立連線。遊戲已滿或已不再開放。"}
+{"id": "Engine.int:60", "zh": "你沒有目前對戰使用的地圖，缺少地圖將無法進入對戰。"}
+{"id": "Engine.int:63", "zh": "已取消連線嘗試"}
+{"id": "Engine.int:64", "zh": "%s：%s（%i 名玩家）"}
+{"id": "Engine.int:65", "zh": "正在接收「%s」：%i/%i"}
+{"id": "Engine.int:66", "zh": "成功接收「%s」"}
+{"id": "Engine.int:67", "zh": "正在傳送「%s」"}
+{"id": "Engine.int:68", "zh": "正在傳送「%s」：%i/%i"}
+{"id": "Engine.int:69", "zh": "連線中……"}
+{"id": "Engine.int:70", "zh": "正在等待用戶端連線……"}
+{"id": "Engine.int:72", "zh": "儲存中"}
+{"id": "Engine.int:73", "zh": "已被 %s 暫停"}
+{"id": "Engine.int:74", "zh": "正在接收「%s」（按 F10 取消）"}
+{"id": "Engine.int:75", "zh": "正在接收選用檔案「%s」（按 F10 略過）"}
+{"id": "Engine.int:76", "zh": "大小 %iK，完成 %3.1f%%"}
+{"id": "Engine.int:77", "zh": "連線中（按 F10 取消）："}
+{"id": "Engine.int:81", "zh": "儲存中"}
+{"id": "Engine.int:82", "zh": "連線中"}
+{"id": "Engine.int:83", "zh": "已暫停"}
+{"id": "Engine.int:84", "zh": "預先快取中"}
+{"id": "Engine.int:86", "zh": "快速儲存中"}
+{"id": "Engine.int:87", "zh": "遊戲無法暫停"}
+{"id": "Engine.int:88", "zh": "目前視角來自"}
+{"id": "Engine.int:89", "zh": "目前使用自己的攝影機視角"}
+{"id": "Engine.int:96", "zh": "取得了一件物品。"}
+{"id": "Engine.int:98", "zh": "未命名"}
+{"id": "Engine.int:100", "zh": "武器"}
+{"id": "Engine.int:102", "zh": "切換關卡中"}
+{"id": "Engine.int:103", "zh": "離開了遊戲。"}
+{"id": "Engine.int:104", "zh": "無法為玩家找到隊伍"}
+{"id": "Engine.int:105", "zh": "找不到起始位置"}
+{"id": "Engine.int:106", "zh": "無法生成玩家"}
+{"id": "Engine.int:107", "zh": "加入了遊戲。"}
+{"id": "Engine.int:108", "zh": "伺服器人數已滿。"}
+{"id": "Engine.int:109", "zh": "遊戲階段已經開始。"}
+{"id": "Engine.int:110", "zh": "正規時間結束時分數相同。驟死延長賽！！！"}
+{"id": "Engine.int:111", "zh": "將名稱變更為"}
+{"id": "Engine.int:112", "zh": "現在效力於"}
+{"id": "Engine.int:113", "zh": "名稱已被使用。"}
+{"id": "Engine.int:114", "zh": "發起了投票。"}
+{"id": "Engine.int:115", "zh": "投票通過。"}
+{"id": "Engine.int:116", "zh": "必須啟用統計才能加入此伺服器。"}
+{"id": "Engine.int:117", "zh": "抱歉，你目前無法成為觀戰者。"}
+{"id": "Engine.int:118", "zh": "抱歉，你目前無法成為參與中的玩家。"}
+{"id": "Engine.int:119", "zh": "成為了觀戰者。"}
+{"id": "Engine.int:120", "zh": "一名新玩家加入了遊戲。"}
+{"id": "Engine.int:121", "zh": "你即將因閒置而被踢出！"}
+{"id": "Engine.int:122", "zh": "一名觀戰者進入了遊戲。"}
+{"id": "Engine.int:123", "zh": "以觀戰者身分加入。"}
+{"id": "Engine.int:125", "zh": "`o 被 `k 傳送壓殺"}
+{"id": "Engine.int:128", "zh": "`k 把 `o 推下邊緣。"}
+{"id": "Engine.int:129", "zh": "`o 留下了一個小坑"}
+{"id": "Engine.int:131", "zh": "無法加入遊戲。需要密碼。"}
+{"id": "Engine.int:132", "zh": "無法加入遊戲。密碼錯誤。"}
+{"id": "Engine.int:133", "zh": "無法加入遊戲。遊戲已經開始。"}
+{"id": "Engine.int:134", "zh": "無法加入遊戲。"}
+{"id": "Engine.int:136", "zh": "你的 IP 位址已遭此伺服器封鎖。"}
+{"id": "Engine.int:137", "zh": "你輸入的密碼不正確。"}
+{"id": "Engine.int:138", "zh": "你需要輸入密碼才能加入此遊戲。"}
+{"id": "Engine.int:139", "zh": "你的 IP 位址已遭目前遊戲階段封鎖。"}
+{"id": "Engine.int:140", "zh": "你已被強制移出遊戲。"}
+{"id": "Engine.int:142", "zh": "因閒置而被踢出。"}
+{"id": "Engine.int:143", "zh": "因網路連線遭竄改、疑似作弊而被踢出。"}
+{"id": "Engine.int:145", "zh": "遊戲密碼"}
+{"id": "Engine.int:146", "zh": "存取政策"}
+{"id": "Engine.int:147", "zh": "管理員密碼"}
+{"id": "Engine.int:148", "zh": "若設定此密碼，玩家必須輸入密碼才能加入此伺服器。"}
+{"id": "Engine.int:149", "zh": "指定已封鎖的 IP 位址或位址範圍。"}
+{"id": "Engine.int:150", "zh": "在此伺服器以管理員權限登入所需的密碼。"}
+{"id": "Engine.int:152", "zh": "寄件者名稱"}
+{"id": "Engine.int:153", "zh": "好友邀請"}
+{"id": "Engine.int:154", "zh": "好友邀請已接受"}
+{"id": "Engine.int:155", "zh": "好友邀請已拒絕"}
+{"id": "Engine.int:156", "zh": "訊息"}
+{"id": "Engine.int:158", "zh": "公開名額上限"}
+{"id": "Engine.int:159", "zh": "私密名額上限"}
+{"id": "Engine.int:160", "zh": "開放公開名額"}
+{"id": "Engine.int:161", "zh": "開放私密名額"}
+{"id": "Engine.int:162", "zh": "公開顯示"}
+{"id": "Engine.int:163", "zh": "LAN 對戰"}
+{"id": "Engine.int:164", "zh": "使用統計"}
+{"id": "Engine.int:165", "zh": "允許中途加入"}
+{"id": "Engine.int:166", "zh": "允許邀請"}
+{"id": "Engine.int:167", "zh": "啟用線上狀態"}
+{"id": "Engine.int:168", "zh": "允許透過線上狀態加入"}
+{"id": "Engine.int:169", "zh": "仲裁"}
+{"id": "Engine.int:170", "zh": "伺服器"}
+{"id": "Engine.int:172", "zh": "專用伺服器"}
+{"id": "Engine.int:173", "zh": "公開列表"}
+{"id": "Engine.int:174", "zh": "技巧評分"}
+{"id": "Engine.int:178", "zh": "隊伍"}
+{"id": "Engine.int:183", "zh": "別名"}
+{"id": "Engine.int:184", "zh": "管理員"}
+{"id": "Engine.int:185", "zh": "觀戰者"}
+{"id": "Engine.int:186", "zh": "僅限觀戰"}
+{"id": "Engine.int:187", "zh": "等待中"}
+{"id": "Engine.int:188", "zh": "準備就緒"}
+{"id": "Engine.int:189", "zh": "生命次數用盡"}
+{"id": "Engine.int:190", "zh": "機器人"}
+{"id": "Engine.int:191", "zh": "擁有力量密鑰"}
+{"id": "Engine.int:192", "zh": "已受歡迎"}
+{"id": "Engine.int:198", "zh": "人數"}
+{"id": "Engine.int:200", "zh": "索引"}

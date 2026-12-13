@@ -1,0 +1,8 @@
+批次	Tier	檔案	條目	累計	Error	Warning	完成時間
+b001	T1	UIText.int	180	180	0	0	2026-11-19 23:52
+b002	T1	UIText.int	180	360	0	0	2026-11-20 20:40
+b003	T1	UIText.int	180	540	0	0	2026-11-20 20:52
+b004	T1	UIText.int	180	720	0	0	2026-11-20 21:05
+b005	T1	UIText.int	180	900	0	0	2026-11-20 21:20
+b006	T1	UIText.int / UIText_PC / Launch	107	1007	0	0	2026-11-20 21:35
+b007	T2	TransContent / DLCMaps / OnlineSubsystem	82	1089	0	0	2026-11-20 21:48

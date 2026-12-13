@@ -1,0 +1,122 @@
+[TnTeamInfoDecepticons]
+TeamName = 狂派
+[TnTeamInfoAutobots]
+TeamName = 博派
+[TnGameLobbyGameCoop]
+AiTeammateFormatString = 隊友 `t
+;---PRIMARY WEAPONS---
+[TnWeaponChainBeam]
+ItemName=<font color="#00FFFF"><b>E.D.K. 電弧裂解砲</b></font>
+[TnWeaponSniperRifle]
+ItemName=<font color='#00FFFF'>核子充能步槍</font>
+[TnWeaponAssaultRifle]
+ItemName=<font color='#00FFFF'>中子突擊步槍</font>
+[TnWeaponHeavyPistol]
+ItemName=<font color='#00FFFF'>導徑爆破槍</font>
+[TnWeaponBurstRifle]
+ItemName=<font color='#00FFFF'>光子爆裂步槍</font>
+[TnWeaponShotgun]
+ItemName=<font color='#00FFFF'>散射爆破槍</font>
+[TnWeaponBazooka]
+ItemName=<font color='#00FFFF'>暴亂加農砲</font>
+[TnWeaponIonBlaster]
+ItemName=<font color='#00FFFF'>次音速連發槍</font>
+[TnWeaponRetroTorqueRifle]
+ItemName=<font color='#00FFFF'>電磁弩砲</font>
+[TnWeaponRetroScopedPistol]
+ItemName=<font color='#00FFFF'>復古爆破槍</font>
+;---HEAVY WEAPONS---
+[TnWeaponSawBlade]
+ItemName=<font color='#FFCC00'>齒輪粉碎機</font>
+[TnWeaponHeavyMG]
+ItemName=<font color="#FFCC00">X18 碎鐵製造者</font>
+[TnWeaponSysCorruptor]
+ItemName=<font color="#FFCC00">V32.Cybr 侵蝕器</font>
+[TnWeaponDrainGun]
+ItemName=<font color="#FFCC00">能量晶收割者</font>
+[TnWeaponGrenadeLauncher]
+ItemName=<font color="#FFCC00">A-4 脈衝星加農砲</font>
+[TnWeaponRocketLauncher]
+ItemName=<font color="#FFCC00">熱導飛彈發射器</font>
+[TnWeaponClusterCannon]
+ItemName=<font color="#FFCC00">混沌裂隙燃燒器</font>
+[TnWeaponShockwaveGun]
+ItemName=<font color="#FFCC00">震波彈弓砲</font>
+[TnWeaponAoESlow]
+ItemName=<font color="#FFCC00">腐蝕黏液加農砲</font>
+[TnWeaponRetroBlaster]
+ItemName=<font color="#FFCC00">脆化瓦斯砲</font>
+[TnWeaponDualHeavyMG]
+ItemName=<font color="#FFCC00">S.O.K.E.</font>
+[TnWeaponPlasmaCannon]
+ItemName=電漿加農砲
+[TnWeaponRepairRay]
+ItemName=能量晶修復射線
+[TnWeaponOptimusFuse]
+ItemName=分子保險絲
+[TnAmmoCratePickupHeavy]
+ItemName=重型彈藥
+[TnWeaponFuse]
+ItemName=分子保險絲
+[TnEquipmentPickupMinePooper]
+ItemName=熱能感應地雷（<<OffensiveEquipment>> 熱追蹤）
+[TnEquipmentPickupFastAbilityCooldown]
+ItemName=冷卻器（<<DefensiveEquipment>> 技能速度）
+MpItemName=冷卻器（<<OffensiveEquipment>> 技能速度）
+[TnEquipmentPickupHealthRegen]
+ItemName=能量晶充能器（<<DefensiveEquipment>> 生命回復）
+MpItemName=能量晶充能器（<<OffensiveEquipment>> 生命回復）
+[TnEquipmentPickupSpawnAmmoCrate]
+ItemName=超能核心（<<DefensiveEquipment>> 彈藥／裝甲）
+MpItemName=超能核心（<<OffensiveEquipment>> 彈藥／攻擊）
+[TnEquipmentPickupBarrier]
+ItemName=繞射屏障（<<DefensiveEquipment>> 護盾）
+[TnEquipmentPickupRollerSphereGravityAura]
+ItemName=次元殲滅者（<<OffensiveEquipment>> 重力炸彈）
+[TnEquipmentPickupAttackDrone]
+ItemName=C.L.U.T.C.H.（<<OffensiveEquipment>> 攻擊無人機）
+[TnEquipmentPickupORB]
+ItemName=Mark-0 軌道信標（<<OffensiveEquipment>> 傷害提升）
+[TnCampaignGameOverMessage]
+YouDiedMessage=離線
+TeammateDiedMessage=`p 已被摧毀
+TeamDownMessage=離線
+[TnVersusGameOverMessage]
+YouWinMessage=你的隊伍獲勝
+YouLoseMessage=你的隊伍落敗
+ForfeitMessage=敵隊棄權
+TieMessage=平手
+[TnSurvivalGameOverMessage]
+Message=你存活到第 `r 波
+[TnPickupWeaponUpgrade]
+ItemName=武器升級
+[TnSurvivalTimeMessage]
+;	STMT_None,
+;	STMT_WaveBeginsIn,
+;	STMT_InFive,
+;	STMT_InFour,
+;	STMT_InThree,
+;	STMT_InTwo,
+;	STMT_InOne,
+;	STMT_WaveComplete,
+;	STMT_WaveFailed,
+;	STMT_OneRemaining,
+;	STMT_ThreeRemaining,
+DisplayMessages[0]=NULL
+DisplayMessages[1]=第 `n 波即將開始……
+DisplayMessages[2]=五……
+DisplayMessages[3]=四……
+DisplayMessages[4]=三……
+DisplayMessages[5]=二……
+DisplayMessages[6]=一……
+DisplayMessages[7]=第 `n 波完成
+DisplayMessages[8]=第 `n 波失敗，重新開始該波
+DisplayMessages[9]=剩一名敵人
+DisplayMessages[10]=剩三名敵人
+[TnSurvivalWeaponUpgradeMessage]
+DisplayMessage=武器已升級至等級 `n
+[TnContextualCommandWeaponUpgradeConsole]
+Description[0]=彈藥容量
+Description[1]=快速裝填
+Description[2]=效率
+Description[3]=特殊

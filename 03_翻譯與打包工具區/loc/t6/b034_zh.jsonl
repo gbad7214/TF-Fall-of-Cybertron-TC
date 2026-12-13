@@ -1,0 +1,95 @@
+{"id":"Switchboard.int:807","zh":"蒼蠅拍！"}
+{"id":"Switchboard.int:808","zh":"死神！"}
+{"id":"Switchboard.int:809","zh":"復仇！"}
+{"id":"Switchboard.int:810","zh":"完全壓制！"}
+{"id":"Switchboard.int:813","zh":"帽子戲法！"}
+{"id":"Switchboard.int:814","zh":"雙殺！"}
+{"id":"Switchboard.int:815","zh":"三殺！"}
+{"id":"Switchboard.int:816","zh":"四殺！"}
+{"id":"Switchboard.int:817","zh":"9 連續擊殺"}
+{"id":"Switchboard.int:818","zh":"12 連續擊殺"}
+{"id":"Switchboard.int:819","zh":"15 連續擊殺"}
+{"id":"Switchboard.int:820","zh":"20 連續擊殺"}
+{"id":"Switchboard.int:821","zh":"我們輸了比賽！"}
+{"id":"Switchboard.int:822","zh":"我們輸了這一回合！"}
+{"id":"Switchboard.int:823","zh":"我方已佔領 B"}
+{"id":"Switchboard.int:824","zh":"我方已佔領 C"}
+{"id":"Switchboard.int:825","zh":"我方已佔領 D"}
+{"id":"Switchboard.int:826","zh":"我方已佔領 E"}
+{"id":"Switchboard.int:827","zh":"我方正在失去 A"}
+{"id":"Switchboard.int:828","zh":"我方正在失去 B"}
+{"id":"Switchboard.int:829","zh":"我方正在失去 C"}
+{"id":"Switchboard.int:830","zh":"我方正在失去 D"}
+{"id":"Switchboard.int:831","zh":"我方正在失去 E"}
+{"id":"Switchboard.int:832","zh":"我方已失去 A"}
+{"id":"Switchboard.int:833","zh":"我方已失去 B"}
+{"id":"Switchboard.int:834","zh":"我方已失去 C"}
+{"id":"Switchboard.int:835","zh":"我方已失去 D"}
+{"id":"Switchboard.int:836","zh":"我方已失去 E"}
+{"id":"Switchboard.int:837","zh":"剩餘 1 次擊殺！"}
+{"id":"Switchboard.int:838","zh":"剩餘 3 次擊殺！"}
+{"id":"Switchboard.int:839","zh":"你取得了領先"}
+{"id":"Switchboard.int:840","zh":"你失去了領先！"}
+{"id":"Switchboard.int:842","zh":"佔領能量晶節點"}
+{"id":"Switchboard.int:843","zh":"我方已佔領 A"}
+{"id":"Switchboard.int:844","zh":"剩餘 5 次擊殺！"}
+{"id":"Switchboard.int:845","zh":"剩餘 10 次擊殺！"}
+{"id":"Switchboard.int:846","zh":"博派即將獲勝！"}
+{"id":"Switchboard.int:847","zh":"狂派即將獲勝！"}
+{"id":"Switchboard.int:848","zh":"博派勝利在望"}
+{"id":"Switchboard.int:849","zh":"狂派勝利在望"}
+{"id":"Switchboard.int:850","zh":"時間快到了！"}
+{"id":"Switchboard.int:851","zh":"我方正在佔領 A"}
+{"id":"Switchboard.int:852","zh":"我方正在佔領 B"}
+{"id":"Switchboard.int:853","zh":"我方正在佔領 C"}
+{"id":"Switchboard.int:854","zh":"我方正在佔領 D"}
+{"id":"Switchboard.int:855","zh":"我方正在佔領 E"}
+{"id":"Switchboard.int:856","zh":"冷卻器已取得"}
+{"id":"Switchboard.int:858","zh":"核子震波加農砲已取得"}
+{"id":"Switchboard.int:859","zh":"核子震波加農砲已裝備"}
+{"id":"Switchboard.int:860","zh":"能量晶充能器已取得"}
+{"id":"Switchboard.int:861","zh":"電磁脈衝已取得"}
+{"id":"Switchboard.int:862","zh":"我方技能受到干擾！"}
+{"id":"Switchboard.int:863","zh":"敵方技能受到干擾！"}
+{"id":"Switchboard.int:864","zh":"軌道信標已取得！"}
+{"id":"Switchboard.int:865","zh":"軌道信標已上線"}
+{"id":"Switchboard.int:866","zh":"軌道信標 2.0 已啟動"}
+{"id":"Switchboard.int:867","zh":"敵方信標已上線！"}
+{"id":"Switchboard.int:869","zh":"密卡登，住手！"}
+{"id":"Switchboard.int:870","zh":"這根本沒必要！我們只想離開！"}
+{"id":"Switchboard.int:871","zh":"不！"}
+{"id":"Switchboard.int:872","zh":"感知器，我快到中子砲控制裝置了。路上只有幾個狂派……"}
+{"id":"Switchboard.int:873","zh":"感知器，鐵皮說得對。我們時間不多了。"}
+{"id":"Switchboard.int:874","zh":"飛輪，我快到側門了。把門準備好！"}
+{"id":"Switchboard.int:875","zh":"現在，飛輪！關上防爆門！"}
+{"id":"Switchboard.int:876","zh":"快到了——！"}
+{"id":"Switchboard.int:877","zh":"戰戟，報告狀況！"}
+{"id":"Switchboard.int:878","zh":"堅守陣地，博派！"}
+{"id":"Switchboard.int:879","zh":"鐵皮，救援馬上到！"}
+{"id":"Switchboard.int:880","zh":"我馬上到！"}
+{"id":"Switchboard.int:881","zh":"今天不行！"}
+{"id":"Switchboard.int:882","zh":"我來處理，感知器！"}
+{"id":"Switchboard.int:883","zh":"感知器，我找到中子砲控制裝置了。"}
+{"id":"Switchboard.int:884","zh":"撐住，老朋友。"}
+{"id":"Switchboard.int:885","zh":"鐵皮，我抓到你的距離了。"}
+{"id":"Switchboard.int:886","zh":"不對勁……中子砲沒有反應！"}
+{"id":"Switchboard.int:887","zh":"門自己關上了。"}
+{"id":"Switchboard.int:888","zh":"感知器，你只能相信我了。"}
+{"id":"Switchboard.int:889","zh":"不管你是誰——我能透過母體感受到你的存在。"}
+{"id":"Switchboard.int:890","zh":"別緊張，感知器——他是自己人。"}
+{"id":"Switchboard.int:891","zh":"猛大帥，你必須摧毀城市外圍的狂派次元扭曲砲！"}
+{"id":"Switchboard.int:892","zh":"那就出發吧！"}
+{"id":"Switchboard.int:893","zh":"猛大帥，前往鐵堡的廢墟！我會盡量跟上！"}
+{"id":"Switchboard.int:894","zh":"猛大帥，我看到第一門次元扭曲砲了，但前面的橋斷了。"}
+{"id":"Switchboard.int:895","zh":"猛大帥——摧毀那門次元扭曲砲！"}
+{"id":"Switchboard.int:896","zh":"猛大帥，我還連著你的瞄準電腦！只要重新同步，我就能替你指定目標！"}
+{"id":"Switchboard.int:897","zh":"摧毀那門次元扭曲砲，猛大帥！"}
+{"id":"Switchboard.int:898","zh":"目標已標記！"}
+{"id":"Switchboard.int:899","zh":"正在鎖定目標。"}
+{"id":"Switchboard.int:900","zh":"猛大帥，開火！"}
+{"id":"Switchboard.int:901","zh":"猛大帥，前面的橋斷了——我過不去。能幫我一把嗎？"}
+{"id":"Switchboard.int:902","zh":"感知器——方舟就在前面。感謝母體，它還在。"}
+{"id":"Switchboard.int:903","zh":"收到。"}
+{"id":"Switchboard.int:904","zh":"等我們活著出去再稱讚吧。"}
+{"id":"Switchboard.int:905","zh":"狂派，這都是你們自找的。"}
+{"id":"Switchboard.int:906","zh":"我會回報你們的。"}

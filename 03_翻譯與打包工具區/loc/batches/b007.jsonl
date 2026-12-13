@@ -1,0 +1,82 @@
+{"id": "TransContent.int:2", "zh": "狂派"}
+{"id": "TransContent.int:4", "zh": "博派"}
+{"id": "TransContent.int:6", "zh": "隊友 `t"}
+{"id": "TransContent.int:9", "zh": "<font color=\"#00FFFF\"><b>E.D.K. 電弧裂解砲</b></font>"}
+{"id": "TransContent.int:11", "zh": "<font color='#00FFFF'>核子充能步槍</font>"}
+{"id": "TransContent.int:13", "zh": "<font color='#00FFFF'>中子突擊步槍</font>"}
+{"id": "TransContent.int:15", "zh": "<font color='#00FFFF'>導徑爆破槍</font>"}
+{"id": "TransContent.int:17", "zh": "<font color='#00FFFF'>光子爆裂步槍</font>"}
+{"id": "TransContent.int:19", "zh": "<font color='#00FFFF'>散射爆破槍</font>"}
+{"id": "TransContent.int:21", "zh": "<font color='#00FFFF'>暴亂加農砲</font>"}
+{"id": "TransContent.int:23", "zh": "<font color='#00FFFF'>次音速連發槍</font>"}
+{"id": "TransContent.int:25", "zh": "<font color='#00FFFF'>電磁弩砲</font>"}
+{"id": "TransContent.int:27", "zh": "<font color='#00FFFF'>復古爆破槍</font>"}
+{"id": "TransContent.int:30", "zh": "<font color='#FFCC00'>齒輪粉碎機</font>"}
+{"id": "TransContent.int:32", "zh": "<font color=\"#FFCC00\">X18 碎鐵製造者</font>"}
+{"id": "TransContent.int:34", "zh": "<font color=\"#FFCC00\">V32.Cybr 侵蝕器</font>"}
+{"id": "TransContent.int:36", "zh": "<font color=\"#FFCC00\">能量晶收割者</font>"}
+{"id": "TransContent.int:38", "zh": "<font color=\"#FFCC00\">A-4 脈衝星加農砲</font>"}
+{"id": "TransContent.int:40", "zh": "<font color=\"#FFCC00\">熱導飛彈發射器</font>"}
+{"id": "TransContent.int:42", "zh": "<font color=\"#FFCC00\">混沌裂隙燃燒器</font>"}
+{"id": "TransContent.int:44", "zh": "<font color=\"#FFCC00\">震波彈弓砲</font>"}
+{"id": "TransContent.int:46", "zh": "<font color=\"#FFCC00\">腐蝕黏液加農砲</font>"}
+{"id": "TransContent.int:48", "zh": "<font color=\"#FFCC00\">脆化瓦斯砲</font>"}
+{"id": "TransContent.int:50", "zh": "<font color=\"#FFCC00\">S.O.K.E.</font>"}
+{"id": "TransContent.int:52", "zh": "電漿加農砲"}
+{"id": "TransContent.int:54", "zh": "能量晶修復射線"}
+{"id": "TransContent.int:56", "zh": "分子保險絲"}
+{"id": "TransContent.int:58", "zh": "重型彈藥"}
+{"id": "TransContent.int:60", "zh": "分子保險絲"}
+{"id": "TransContent.int:62", "zh": "熱能感應地雷（<<OffensiveEquipment>> 追熱）"}
+{"id": "TransContent.int:64", "zh": "冷卻器（<<DefensiveEquipment>> 技能速度）"}
+{"id": "TransContent.int:65", "zh": "冷卻器（<<OffensiveEquipment>> 技能速度）"}
+{"id": "TransContent.int:67", "zh": "能量晶充能器（<<DefensiveEquipment>> 生命回復）"}
+{"id": "TransContent.int:68", "zh": "能量晶充能器（<<OffensiveEquipment>> 生命回復）"}
+{"id": "TransContent.int:70", "zh": "超能核心（<<DefensiveEquipment>> 彈藥／裝甲）"}
+{"id": "TransContent.int:71", "zh": "超能核心（<<OffensiveEquipment>> 彈藥／攻擊）"}
+{"id": "TransContent.int:73", "zh": "繞射屏障（<<DefensiveEquipment>> 護盾）"}
+{"id": "TransContent.int:75", "zh": "次元殲滅者（<<OffensiveEquipment>> 重力炸彈）"}
+{"id": "TransContent.int:77", "zh": "C.L.U.T.C.H.（<<OffensiveEquipment>> 攻擊無人機）"}
+{"id": "TransContent.int:79", "zh": "Mark-0 軌道信標（<<OffensiveEquipment>> 傷害提升）"}
+{"id": "TransContent.int:81", "zh": "離線"}
+{"id": "TransContent.int:82", "zh": "`p 已被摧毀"}
+{"id": "TransContent.int:83", "zh": "離線"}
+{"id": "TransContent.int:85", "zh": "你的隊伍獲勝"}
+{"id": "TransContent.int:86", "zh": "你的隊伍落敗"}
+{"id": "TransContent.int:87", "zh": "敵隊棄權"}
+{"id": "TransContent.int:88", "zh": "平手"}
+{"id": "TransContent.int:90", "zh": "你存活到第 `r 波"}
+{"id": "TransContent.int:92", "zh": "武器升級"}
+{"id": "TransContent.int:106", "zh": "第 `n 波即將開始……"}
+{"id": "TransContent.int:107", "zh": "五……"}
+{"id": "TransContent.int:108", "zh": "四……"}
+{"id": "TransContent.int:109", "zh": "三……"}
+{"id": "TransContent.int:110", "zh": "二……"}
+{"id": "TransContent.int:111", "zh": "一……"}
+{"id": "TransContent.int:112", "zh": "第 `n 波完成"}
+{"id": "TransContent.int:113", "zh": "第 `n 波失敗，重新開始該波"}
+{"id": "TransContent.int:114", "zh": "剩一名敵人"}
+{"id": "TransContent.int:115", "zh": "剩三名敵人"}
+{"id": "TransContent.int:117", "zh": "武器已升級至等級 `n"}
+{"id": "TransContent.int:119", "zh": "彈藥容量"}
+{"id": "TransContent.int:120", "zh": "快速裝填"}
+{"id": "TransContent.int:121", "zh": "效率"}
+{"id": "TransContent.int:122", "zh": "特殊"}
+{"id": "DLCMaps__TransGame.int:2", "zh": "堡壘"}
+{"id": "DLCMaps__TransGame.int:4", "zh": "浩劫"}
+{"id": "DLCMaps__TransGame.int:6", "zh": "遺棄之地"}
+{"id": "DLCMaps__TransGame.int:8", "zh": "街區"}
+{"id": "DLCMaps__TransGame.int:10", "zh": "堡壘"}
+{"id": "DLCMaps__TransGame.int:11", "zh": "浩劫"}
+{"id": "DLCMaps__TransGame.int:12", "zh": "遺棄之地"}
+{"id": "DLCMaps__TransGame.int:13", "zh": "街區"}
+{"id": "DLCMaps__TransGame.int:15", "zh": "以關閉洩洪閘"}
+{"id": "DLCMaps__TransGame.int:16", "zh": "以啟動斷路器"}
+{"id": "DLCMaps__TransGame.int:17", "zh": "以啟動離子哨戒"}
+{"id": "DLCMaps__TransGame.int:18", "zh": "以啟動火箭哨戒"}
+{"id": "DLCMaps__TransGame.int:19", "zh": "以啟動維修哨戒"}
+{"id": "DLCMaps__TransGame.int:20", "zh": "以啟動重型離子砲塔"}
+{"id": "DLCMaps__TransGame.int:21", "zh": "以啟動核子震波加農砲"}
+{"id": "DLCMaps__TransGame.int:22", "zh": "以啟動雷射防禦網"}
+{"id": "OnlineSubsystemDemonware.int:2", "zh": "變形金剛：賽博坦隕落"}
+{"id": "OnlineSubsystemDemonware.int:4", "zh": "個人檔案"}

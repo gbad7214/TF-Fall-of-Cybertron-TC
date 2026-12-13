@@ -1,0 +1,128 @@
+{
+  "files": [
+    "UIText.int",
+    "UIText_PC.int",
+    "Launch.int",
+    "TransGame.int",
+    "TransGame_PC.int",
+    "TransContent.int",
+    "DLCMaps__TransGame.int",
+    "Engine.int",
+    "Subtitles.int",
+    "Switchboard.int",
+    "GFxUI.int",
+    "OnlineSubsystemDemonware.int"
+  ],
+  "excluded": [
+    "UIText_360.int",
+    "UIText_PS3.int",
+    "TransGame_360.int",
+    "TransGame_PS3.int",
+    "Engine_360.int",
+    "Engine_PS3.int",
+    "Descriptions.int"
+  ],
+  "translatable_units": 7621,
+  "kept_spans": 19,
+  "unique_sources": 6198,
+  "duplicate_occurrences": 2160,
+  "per_file": {
+    "UIText.int": {
+      "lines": 1040,
+      "trailing_crlf": true,
+      "translatable": 995,
+      "kept": 5,
+      "unique": 924,
+      "sections": 36
+    },
+    "UIText_PC.int": {
+      "lines": 3,
+      "trailing_crlf": false,
+      "translatable": 2,
+      "kept": 0,
+      "unique": 2,
+      "sections": 1
+    },
+    "Launch.int": {
+      "lines": 12,
+      "trailing_crlf": true,
+      "translatable": 10,
+      "kept": 0,
+      "unique": 10,
+      "sections": 2
+    },
+    "TransGame.int": {
+      "lines": 3706,
+      "trailing_crlf": true,
+      "translatable": 2684,
+      "kept": 3,
+      "unique": 1823,
+      "sections": 920
+    },
+    "TransGame_PC.int": {
+      "lines": 25,
+      "trailing_crlf": false,
+      "translatable": 21,
+      "kept": 0,
+      "unique": 20,
+      "sections": 3
+    },
+    "TransContent.int": {
+      "lines": 122,
+      "trailing_crlf": false,
+      "translatable": 64,
+      "kept": 1,
+      "unique": 62,
+      "sections": 44
+    },
+    "DLCMaps__TransGame.int": {
+      "lines": 22,
+      "trailing_crlf": false,
+      "translatable": 16,
+      "kept": 0,
+      "unique": 12,
+      "sections": 6
+    },
+    "Engine.int": {
+      "lines": 200,
+      "trailing_crlf": true,
+      "translatable": 177,
+      "kept": 1,
+      "unique": 160,
+      "sections": 22
+    },
+    "Subtitles.int": {
+      "lines": 96,
+      "trailing_crlf": false,
+      "translatable": 95,
+      "kept": 0,
+      "unique": 95,
+      "sections": 1
+    },
+    "Switchboard.int": {
+      "lines": 3595,
+      "trailing_crlf": true,
+      "translatable": 3555,
+      "kept": 0,
+      "unique": 3231,
+      "sections": 40
+    },
+    "GFxUI.int": {
+      "lines": 12,
+      "trailing_crlf": false,
+      "translatable": 0,
+      "kept": 9,
+      "unique": 0,
+      "sections": 3
+    },
+    "OnlineSubsystemDemonware.int": {
+      "lines": 4,
+      "trailing_crlf": true,
+      "translatable": 2,
+      "kept": 0,
+      "unique": 2,
+      "sections": 2
+    }
+  },
+  "generated": "2026-12-13T18:27:51"
+}

@@ -1,0 +1,107 @@
+{"id": "UIText.int:943", "zh": "全螢幕模式"}
+{"id": "UIText.int:944", "zh": "畫質"}
+{"id": "UIText.int:945", "zh": "鋼鎖"}
+{"id": "UIText.int:946", "zh": "載具鏡頭"}
+{"id": "UIText.int:947", "zh": "L3／R3 按鈕延遲"}
+{"id": "UIText.int:948", "zh": "LS／RS 按鈕延遲"}
+{"id": "UIText.int:949", "zh": "高"}
+{"id": "UIText.int:950", "zh": "按住"}
+{"id": "UIText.int:951", "zh": "反轉"}
+{"id": "UIText.int:952", "zh": "低"}
+{"id": "UIText.int:953", "zh": "中"}
+{"id": "UIText.int:954", "zh": "音樂音量"}
+{"id": "UIText.int:955", "zh": "正常"}
+{"id": "UIText.int:956", "zh": "關"}
+{"id": "UIText.int:957", "zh": "開"}
+{"id": "UIText.int:958", "zh": "解析度"}
+{"id": "UIText.int:959", "zh": "機器人鏡頭"}
+{"id": "UIText.int:960", "zh": "機器人"}
+{"id": "UIText.int:961", "zh": "安全框"}
+{"id": "UIText.int:962", "zh": "移動箭頭調整安全框，使其符合你的螢幕。"}
+{"id": "UIText.int:963", "zh": "選擇儲存裝置"}
+{"id": "UIText.int:964", "zh": "類比搖桿"}
+{"id": "UIText.int:965", "zh": "字幕"}
+{"id": "UIText.int:966", "zh": "切換"}
+{"id": "UIText.int:967", "zh": "切換載具加速"}
+{"id": "UIText.int:968", "zh": "載具"}
+{"id": "UIText.int:969", "zh": "垂直同步"}
+{"id": "UIText.int:970", "zh": "隊伍配色模式"}
+{"id": "UIText.int:971", "zh": "鍵盤／滑鼠配置"}
+{"id": "UIText.int:972", "zh": "目前遊戲控制"}
+{"id": "UIText.int:973", "zh": "鍵盤／滑鼠"}
+{"id": "UIText.int:974", "zh": "控制器"}
+{"id": "UIText.int:975", "zh": "滑鼠靈敏度"}
+{"id": "UIText.int:976", "zh": "選擇配置"}
+{"id": "UIText.int:977", "zh": "檢視配置"}
+{"id": "UIText.int:979", "zh": "技能"}
+{"id": "UIText.int:980", "zh": "成就"}
+{"id": "UIText.int:981", "zh": "> `t 進攻中"}
+{"id": "UIText.int:982", "zh": "博派"}
+{"id": "UIText.int:983", "zh": "章節"}
+{"id": "UIText.int:984", "zh": "選擇角色"}
+{"id": "UIText.int:985", "zh": "正在檢查儲存裝置……"}
+{"id": "UIText.int:986", "zh": "選擇角色"}
+{"id": "UIText.int:987", "zh": "選擇陣營"}
+{"id": "UIText.int:988", "zh": "自訂角色"}
+{"id": "UIText.int:989", "zh": "狂派"}
+{"id": "UIText.int:990", "zh": "> `t 防守中"}
+{"id": "UIText.int:991", "zh": "能量晶"}
+{"id": "UIText.int:992", "zh": "`g 於 `m"}
+{"id": "UIText.int:993", "zh": "手榴彈"}
+{"id": "UIText.int:994", "zh": "邀請好友"}
+{"id": "UIText.int:995", "zh": "載入中"}
+{"id": "UIText.int:996", "zh": "無"}
+{"id": "UIText.int:997", "zh": "離線"}
+{"id": "UIText.int:998", "zh": "遊戲中取得"}
+{"id": "UIText.int:999", "zh": "離開對戰"}
+{"id": "UIText.int:1000", "zh": "第 `r 回合，共 `t 回合"}
+{"id": "UIText.int:1001", "zh": "回合開始倒數"}
+{"id": "UIText.int:1002", "zh": "設定"}
+{"id": "UIText.int:1003", "zh": "已尋回能量晶碎片"}
+{"id": "UIText.int:1004", "zh": "教學"}
+{"id": "UIText.int:1005", "zh": "第 `r 波，共 `t 波"}
+{"id": "UIText.int:1006", "zh": "武器"}
+{"id": "UIText.int:1007", "zh": "對戰"}
+{"id": "UIText.int:1008", "zh": "隊友"}
+{"id": "UIText.int:1009", "zh": "敵人"}
+{"id": "UIText.int:1010", "zh": "已尋回語音紀錄"}
+{"id": "UIText.int:1011", "zh": "已尋回藍圖"}
+{"id": "UIText.int:1013", "zh": "已取得"}
+{"id": "UIText.int:1014", "zh": "升級"}
+{"id": "UIText.int:1015", "zh": "購買 DLC"}
+{"id": "UIText.int:1016", "zh": "社群評分"}
+{"id": "UIText.int:1017", "zh": "消耗品"}
+{"id": "UIText.int:1018", "zh": "按鈕使用一次"}
+{"id": "UIText.int:1019", "zh": "按鈕使用一次"}
+{"id": "UIText.int:1020", "zh": "輔助 T.E.C.H."}
+{"id": "UIText.int:1021", "zh": "DLC"}
+{"id": "UIText.int:1022", "zh": "裝備"}
+{"id": "UIText.int:1023", "zh": "已裝備"}
+{"id": "UIText.int:1024", "zh": "重型武器"}
+{"id": "UIText.int:1025", "zh": "新增"}
+{"id": "UIText.int:1026", "zh": "突擊 T.E.C.H."}
+{"id": "UIText.int:1027", "zh": "永久"}
+{"id": "UIText.int:1028", "zh": "升級在整個戰役期間持續生效"}
+{"id": "UIText.int:1029", "zh": "個人評分"}
+{"id": "UIText.int:1030", "zh": "主要武器"}
+{"id": "UIText.int:1031", "zh": "購買"}
+{"id": "UIText.int:1032", "zh": "評分"}
+{"id": "UIText.int:1033", "zh": "技能強化"}
+{"id": "UIText.int:1034", "zh": "升級"}
+{"id": "UIText.int:1035", "zh": "購買此武器其餘的升級即可解鎖。"}
+{"id": "UIText.int:1037", "zh": "進度"}
+{"id": "UIText.int:1038", "zh": "已開啟軍械補給箱 `c/`t"}
+{"id": "UIText.int:1039", "zh": "升級戰點數已花費 `c/`t"}
+{"id": "UIText.int:1040", "zh": "已解鎖藍圖 `c/`t"}
+{"id": "UIText_PC.int:2", "zh": "需要重新啟動遊戲"}
+{"id": "UIText_PC.int:3", "zh": "紋理品質設定需要重新啟動遊戲才能生效。"}
+{"id": "Launch.int:2", "zh": "變形金剛（啟動中）"}
+{"id": "Launch.int:3", "zh": "變形金剛（結束中）"}
+{"id": "Launch.int:4", "zh": "變形金剛（執行中）"}
+{"id": "Launch.int:5", "zh": "變形金剛：賽博坦隕落"}
+{"id": "Launch.int:7", "zh": "本遊戲無法在遠端桌面連線下以 3D 圖形執行。"}
+{"id": "Launch.int:8", "zh": "目前的家庭監護層級不允許你執行本遊戲。"}
+{"id": "Launch.int:9", "zh": "目前解析度過低，無法執行本遊戲。"}
+{"id": "Launch.int:10", "zh": "你的硬體未達最低需求。要繼續嗎？"}
+{"id": "Launch.int:11", "zh": "不允許修改過的執行檔程式碼。請重新安裝遊戲。"}
+{"id": "Launch.int:12", "zh": "遊戲已有另一個執行個體在執行。"}

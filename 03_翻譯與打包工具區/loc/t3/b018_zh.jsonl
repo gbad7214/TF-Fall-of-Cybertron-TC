@@ -1,0 +1,149 @@
+{"id": "TransGame.int:2255", "zh": "成功命中後移動速度提升"}
+{"id": "TransGame.int:2257", "zh": "隱形"}
+{"id": "TransGame.int:2258", "zh": "在戰場上幾乎完全隱形"}
+{"id": "TransGame.int:2260", "zh": "幽影"}
+{"id": "TransGame.int:2261", "zh": "延長隱形持續時間"}
+{"id": "TransGame.int:2263", "zh": "隱形冷卻器"}
+{"id": "TransGame.int:2264", "zh": "讓隱形技能資源恢復得更快"}
+{"id": "TransGame.int:2266", "zh": "暗影潛行者"}
+{"id": "TransGame.int:2267", "zh": "攻擊後可維持短暫隱形"}
+{"id": "TransGame.int:2269", "zh": "偽裝"}
+{"id": "TransGame.int:2270", "zh": "讓敵人以為你是隊友。"}
+{"id": "TransGame.int:2272", "zh": "偽裝大師"}
+{"id": "TransGame.int:2273", "zh": "中彈後偽裝仍會維持。"}
+{"id": "TransGame.int:2275", "zh": "友軍誤擊"}
+{"id": "TransGame.int:2276", "zh": "失去偽裝後提升傷害。"}
+{"id": "TransGame.int:2278", "zh": "追蹤者"}
+{"id": "TransGame.int:2279", "zh": "提升熱能感應地雷的搜尋半徑。"}
+{"id": "TransGame.int:2281", "zh": "次元殲滅者"}
+{"id": "TransGame.int:2282", "zh": "具破壞性的重力炸彈會在時空結構上撕出破洞，並暈眩較大型的敵人。"}
+{"id": "TransGame.int:2284", "zh": "核子震波加農砲"}
+{"id": "TransGame.int:2285", "zh": "生成一座可使用的火箭砲塔。"}
+{"id": "TransGame.int:2287", "zh": "核子震波加農砲已生成。"}
+{"id": "TransGame.int:2289", "zh": "冷卻器"}
+{"id": "TransGame.int:2290", "zh": "暫時加速特殊技能的冷卻時間，並提升移動速度。"}
+{"id": "TransGame.int:2292", "zh": "冷卻器已啟動"}
+{"id": "TransGame.int:2295", "zh": "戰鬥哨戒砲已部署"}
+{"id": "TransGame.int:2296", "zh": "戰鬥哨戒砲"}
+{"id": "TransGame.int:2297", "zh": "戰鬥哨戒砲會自動轟擊視野內的任何敵人。"}
+{"id": "TransGame.int:2298", "zh": "戰鬥哨戒砲會自動轟擊視野內的任何敵人。請重新部署以獲得最大防禦支援。"}
+{"id": "TransGame.int:2300", "zh": "空中極限機"}
+{"id": "TransGame.int:2302", "zh": "攻擊無人機。賽博坦連線超戰術戰鬥助手（C.L.U.T.C.H.）會盡職地跟隨使用者深入戰場。"}
+{"id": "TransGame.int:2304", "zh": "提升傷害"}
+{"id": "TransGame.int:2305", "zh": "提升所有武器的傷害。"}
+{"id": "TransGame.int:2307", "zh": "傷害提升已啟動"}
+{"id": "TransGame.int:2309", "zh": "衝刺"}
+{"id": "TransGame.int:2310", "zh": "朝任意方向快速衝刺。"}
+{"id": "TransGame.int:2312", "zh": "燃料效率"}
+{"id": "TransGame.int:2313", "zh": "能量晶燃料壓縮器可增加衝刺距離。"}
+{"id": "TransGame.int:2315", "zh": "標記目標"}
+{"id": "TransGame.int:2316", "zh": "以電磁脈衝標記敵人，削弱其裝甲並揭露位置。"}
+{"id": "TransGame.int:2318", "zh": "瞄準晶片"}
+{"id": "TransGame.int:2319", "zh": "被標記的目標受到的傷害提升。"}
+{"id": "TransGame.int:2321", "zh": "復仇"}
+{"id": "TransGame.int:2322", "zh": "標記目標的持續時間延長。"}
+{"id": "TransGame.int:2324", "zh": "超能核心"}
+{"id": "TransGame.int:2325", "zh": "定時定點的固定信標，使用者待在作用範圍內時可補充彈藥並提升 50% 裝甲。"}
+{"id": "TransGame.int:2326", "zh": "每隔一段時間為附近隊友補充目前所持武器的彈藥。可用來守住戰線，或撐過最後防線。"}
+{"id": "TransGame.int:2328", "zh": "超能核心已啟動"}
+{"id": "TransGame.int:2331", "zh": "手榴彈補給器"}
+{"id": "TransGame.int:2332", "zh": "彈藥信標會為每名隊友生成一枚手榴彈。"}
+{"id": "TransGame.int:2334", "zh": "導徑爆破槍"}
+{"id": "TransGame.int:2335", "zh": "當使用者與隊友站在彈藥信標附近且計量表全滿時，會生成一座離子位移砲塔。"}
+{"id": "TransGame.int:2337", "zh": "連環重擊"}
+{"id": "TransGame.int:2338", "zh": "使用旋風技能時提升移動速度。"}
+{"id": "TransGame.int:2340", "zh": "P.o.K.E. Alpha 型"}
+{"id": "TransGame.int:2341", "zh": "提升旋風技能的傷害。"}
+{"id": "TransGame.int:2343", "zh": "能量晶吸收器"}
+{"id": "TransGame.int:2344", "zh": "施展旋風期間受到的傷害降低"}
+{"id": "TransGame.int:2346", "zh": "銳利射擊"}
+{"id": "TransGame.int:2347", "zh": "降低所有武器的散射。"}
+{"id": "TransGame.int:2349", "zh": "治療光束"}
+{"id": "TransGame.int:2350", "zh": "讓使用者能治療隊友"}
+{"id": "TransGame.int:2351", "zh": "讓使用者能治療受傷的隊友。修復傷害會累積自我治療計量表。請隨時注意隊友的生命值。"}
+{"id": "TransGame.int:2353", "zh": "戰鬥醫護兵"}
+{"id": "TransGame.int:2354", "zh": "治療隊友達到一定量後，治療者會獲得暫時的傷害增益"}
+{"id": "TransGame.int:2356", "zh": "能量晶充能"}
+{"id": "TransGame.int:2357", "zh": "治療隊友達到一定量後，治療者會獲得生命值增益"}
+{"id": "TransGame.int:2359", "zh": "強化光束"}
+{"id": "TransGame.int:2360", "zh": "治療隊友時，治療者消耗的資源大幅降低"}
+{"id": "TransGame.int:2362", "zh": "鏽蝕哨戒砲"}
+{"id": "TransGame.int:2363", "zh": "哨戒砲會發射光束使目標減速"}
+{"id": "TransGame.int:2365", "zh": "能量核心"}
+{"id": "TransGame.int:2366", "zh": "提升哨戒砲傷害。"}
+{"id": "TransGame.int:2368", "zh": "資源回收器"}
+{"id": "TransGame.int:2369", "zh": "哨戒砲除非受損，否則不消耗資源"}
+{"id": "TransGame.int:2371", "zh": "未使用"}
+{"id": "TransGame.int:2372", "zh": "格擋攻擊時可回復生命值。"}
+{"id": "TransGame.int:2376", "zh": "殉道"}
+{"id": "TransGame.int:2377", "zh": "被擊殺時掉落庫存中的熱能感應地雷。"}
+{"id": "TransGame.int:2380", "zh": "佈下一整排爆炸，按 RT 可引爆大爆炸"}
+{"id": "TransGame.int:2384", "zh": "旋風"}
+{"id": "TransGame.int:2385", "zh": "賦予施展旋風近戰攻擊的能力。"}
+{"id": "TransGame.int:2387", "zh": "懸浮重擊"}
+{"id": "TransGame.int:2388", "zh": "賦予在空中懸浮並施展震地重擊的能力"}
+{"id": "TransGame.int:2390", "zh": "俯衝轟炸"}
+{"id": "TransGame.int:2391", "zh": "懸浮震地重擊的半徑增加"}
+{"id": "TransGame.int:2393", "zh": "撤退"}
+{"id": "TransGame.int:2394", "zh": "提升懸浮速度"}
+{"id": "TransGame.int:2396", "zh": "空中伏擊者"}
+{"id": "TransGame.int:2397", "zh": "原地懸浮時不消耗技能資源"}
+{"id": "TransGame.int:2400", "zh": "擊退敵人並造成傷害。"}
+{"id": "TransGame.int:2402", "zh": "能量晶風暴"}
+{"id": "TransGame.int:2403", "zh": "提升震波造成的傷害。"}
+{"id": "TransGame.int:2405", "zh": "斥力增幅器"}
+{"id": "TransGame.int:2406", "zh": "提升震波的半徑。"}
+{"id": "TransGame.int:2410", "zh": "繞射屏障"}
+{"id": "TransGame.int:2411", "zh": "可部署的屏障。使用者可從屏障內射擊，同時受到保護，阻擋所有來襲火力。"}
+{"id": "TransGame.int:2413", "zh": "纏繞"}
+{"id": "TransGame.int:2414", "zh": "穿過屏障的敵人會減速"}
+{"id": "TransGame.int:2416", "zh": "單向屏障"}
+{"id": "TransGame.int:2417", "zh": "屏障只有背面是透明的"}
+{"id": "TransGame.int:2419", "zh": "加固"}
+{"id": "TransGame.int:2420", "zh": "延長屏障的作用時間"}
+{"id": "TransGame.int:2422", "zh": "衝刺"}
+{"id": "TransGame.int:2423", "zh": "賦予衝刺的能力。"}
+{"id": "TransGame.int:2425", "zh": "能量晶充能器"}
+{"id": "TransGame.int:2426", "zh": "暫時提升生命值回復速度，讓使用者幾乎無堅不摧。"}
+{"id": "TransGame.int:2428", "zh": "能量晶充能器已啟動"}
+{"id": "TransGame.int:2430", "zh": "P.O.K.E. 2.0 型"}
+{"id": "TransGame.int:2435", "zh": "P.O.K.E. 2.0 已啟動"}
+{"id": "TransGame.int:2436", "zh": "敵方 P.O.K.E. 2.0 已啟動"}
+{"id": "TransGame.int:2438", "zh": "增援干擾"}
+{"id": "TransGame.int:2440", "zh": "敵方重生時間增加"}
+{"id": "TransGame.int:2442", "zh": "重生時間增加"}
+{"id": "TransGame.int:2444", "zh": "生命矩陣 2.0"}
+{"id": "TransGame.int:2446", "zh": "Mark-0 軌道信標"}
+{"id": "TransGame.int:2447", "zh": "標記附近敵人並暫時削弱其裝甲。"}
+{"id": "TransGame.int:2450", "zh": "軌道信標已啟動"}
+{"id": "TransGame.int:2451", "zh": "敵方軌道信標已啟動"}
+{"id": "TransGame.int:2453", "zh": "軌道信標 2.0"}
+{"id": "TransGame.int:2455", "zh": "軌道信標 2.0 已啟動"}
+{"id": "TransGame.int:2457", "zh": "敵方軌道信標 2.0 已啟動"}
+{"id": "TransGame.int:2459", "zh": "熱能感應地雷"}
+{"id": "TransGame.int:2460", "zh": "啟動一整套熱追蹤地雷。"}
+{"id": "TransGame.int:2462", "zh": "熱能感應地雷已部署"}
+{"id": "TransGame.int:2463", "zh": "敵方熱能感應地雷重生器已啟動"}
+{"id": "TransGame.int:2465", "zh": "A-4 脈衝星加農砲"}
+{"id": "TransGame.int:2466", "zh": "發射速度緩慢但具爆炸性的電漿彈，擁有極大的傷害半徑。彈體可隨時手動引爆。"}
+{"id": "TransGame.int:2468", "zh": "增幅套件"}
+{"id": "TransGame.int:2469", "zh": "增加備用彈藥量"}
+{"id": "TransGame.int:2471", "zh": "離子彈匣"}
+{"id": "TransGame.int:2472", "zh": "增加單一彈匣的彈藥量"}
+{"id": "TransGame.int:2474", "zh": "超級連結器"}
+{"id": "TransGame.int:2475", "zh": "重新裝填時間縮短 50%"}
+{"id": "TransGame.int:2476", "zh": "加快重新裝填速度"}
+{"id": "TransGame.int:2478", "zh": "超空間彈道"}
+{"id": "TransGame.int:2479", "zh": "提升發射彈體的速度"}
+{"id": "TransGame.int:2481", "zh": "賽博熱能破片"}
+{"id": "TransGame.int:2482", "zh": "提升發射彈體的爆炸半徑"}
+{"id": "TransGame.int:2484", "zh": "熱導飛彈發射器"}
+{"id": "TransGame.int:2485", "zh": "配備最新 Holomaster 鎖定技術的熱追蹤火箭發射器。由於火箭極不穩定，彈藥有限。"}
+{"id": "TransGame.int:2490", "zh": "超光速發射器"}
+{"id": "TransGame.int:2491", "zh": "精準瞄準模式下移動速度提升 50%"}
+{"id": "TransGame.int:2497", "zh": "歐米茄脈衝充能"}
+{"id": "TransGame.int:2498", "zh": "縮短鎖定時間"}
+{"id": "TransGame.int:2500", "zh": "P.o.K.E. Beta 型"}
+{"id": "TransGame.int:2501", "zh": "實驗性能量晶刀刃使近戰傷害提升 75%"}
+{"id": "TransGame.int:2506", "zh": "量子穩定器"}
+{"id": "TransGame.int:2507", "zh": "完全消除武器後座力"}

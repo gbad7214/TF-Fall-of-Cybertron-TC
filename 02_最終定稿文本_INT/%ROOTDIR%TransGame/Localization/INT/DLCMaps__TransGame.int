@@ -1,0 +1,22 @@
+[MP_KON_Fortress_BASE_m TnDataProvider_MapInfo]
+FriendlyName=堡壘
+[MP_ORB_Havoc_BASE_m TnDataProvider_MapInfo]
+FriendlyName=浩劫
+[MP_ESC_Tranquillity_BASE_m TnDataProvider_MapInfo]
+FriendlyName=遺棄之地
+[MP_ESC_District_BASE_m TnDataProvider_MapInfo]
+FriendlyName=街區
+[DemonwareRichPresence]
+DWPR_DLCMAP01=堡壘
+DWPR_DLCMAP02=浩劫
+DWPR_DLCMAP03=遺棄之地
+DWPR_DLCMAP04=街區
+[SurvivalGeneratorNames]
+FloodgateGenerator=關閉洩洪閘
+BreakerGenerator=啟動斷路器
+IonSentryGenerator= 啟動離子哨戒 
+RocketSentryGenerator= 啟動火箭哨戒
+RepairSentryGenerator= 啟動維修哨戒
+HeavyIonTurretGenerator= 啟動重型離子砲塔
+ShockCannonTurretGenerator= 啟動核子震波加農砲 
+LaserDefenseGridGenerator= 啟動雷射防禦網

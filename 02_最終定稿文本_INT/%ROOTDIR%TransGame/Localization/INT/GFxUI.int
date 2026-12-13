@@ -1,0 +1,12 @@
+[FontLib]
+FontLib=UI_GFxFonts_p.Fonts_EFIGS_GFX
+[Fonts]
+TitleFont=RegisterMedium
+HeaderFont=RegisterLight
+NormalFont=RegisterDemiBold
+NumberFont=Energon Numbers
+NumberFontWide=Energon Numbers Wide
+GlyphFont=Cybertron Glyphs Autobot
+GlyphFontBold=Cybertron Glyphs Autobot Bold
+[Translation]
+Enable=1

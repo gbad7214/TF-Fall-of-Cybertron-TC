@@ -1,0 +1,17 @@
+01_英文原版_INT/
+EN原檔/
+04_紀錄救援原始檔/
+能玩的最重要兩個/
+*.xxx
+*.upk
+*.u
+*.bik
+*.zip
+*.7z
+*.rar
+*.bak
+*.tmp
+*.log
+*.pyc
+__pycache__/
+Thumbs.db
