@@ -62,3 +62,7 @@
 | **ChatGPT** | 語氣潤飾、術語校對、名詞查詢 |
 | **Gemini** | 動嘴 QA 監工、寫咒語使喚大肥魚、抓翻譯蟲 |
 | **DeepSeek Harness（大肥魚）** | 頭號翻譯苦力、全檔安檢、搶救炸開的檔案 |
+
+### 使用工具
+* **UDK (Unreal Development Kit)**：點陣字型貼圖生成
+* **UPK Explorer**：`.xxx` 封包解包、字庫與貼圖物件重組
