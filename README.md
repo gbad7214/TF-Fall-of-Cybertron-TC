@@ -1,6 +1,8 @@
 # 《變形金剛：賽博坦殞落》PC 版繁體中文補丁
 **Transformers: Fall of Cybertron — Traditional Chinese Localization Patch**
 
+**目前是初版，還有一大堆問題尚未修好，真的要玩是可以但別抱太大期待。**
+
 ## 📥 玩家下載與安裝方式
 
 1. **下載補丁**：點擊本頁面右側欄位的 **[Releases](https://github.com/gbad7214/TF-Fall-of-Cybertron-TC/releases)**，下載最新版本的 `TFOC_TC_Patch_v1.0.zip` 並解壓縮。
